@@ -1,75 +1,22 @@
-# Automated Research & Kernel Funnel (2026-12-07)
+# Automated Research & Kernel Funnel (2026-12-08)
 
 > Automated daily CI/CD snapshot indexing fresh Pre-training, Post-training, and GPU Kernel Optimizations.
 
 ## Attention & Sequence Kernels
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [StereoViT: Stereo Vision Transformer for Robust Robot Manipulation](http://arxiv.org/abs/2612.07985v1) | Dingxi Zhang | 2026-12-04 | Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet... |
-| [Tensor diagrams and Ward identities in unitary matrix models](http://arxiv.org/abs/2612.07961v1) | Alexei Morozov | 2026-12-04 | We present a detailed study of correlation functions in unitary matrix models with Itzykson-Zuber (IZ) and Brezin-Gross-Witten (BGW) measures. We explore severa... |
-| [Transverse momentum dependent distributions: phenomenology](http://arxiv.org/abs/2612.07954v1) | Alexei Prokudin | 2026-12-04 | This chapter reviews the present status of the phenomenology of transverse momentum dependent parton distribution and fragmentation functions (TMD PDFs and FFs)... |
-| [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](http://arxiv.org/abs/2612.07885v1) | Yi-Chia Chen | 2026-12-04 | We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run withou... |
-| [Operon-aware graph models for bacterial stress dynamics, epistasis, and cross-species benchmarking](http://arxiv.org/abs/2612.07818v1) | Asmidisha Ghosh | 2026-12-04 | Forecasting how bacteria remodel gene expression across unseen environments and newly se- quenced genomes remains difficult because prokaryotic regulation coupl... |
-| [Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies](http://arxiv.org/abs/2612.07812v1) | Xuefeng Jiang | 2026-12-04 | Visual Geometry Grounded Transformer (VGGT) delivers strong Performance across multi-view 3D geometric perception tasks, yet its quadratic global attention over... |
-| [Effect of Eu(III) complex incorporation on the terahertz dielectric response of PMMA films](http://arxiv.org/abs/2612.07759v1) | Raiane S. de Araújo | 2026-12-04 | Poly(methyl methacrylate) (PMMA) doped with luminescent lanthanide complexes combines visible transparency and red emission with the low terahertz (THz) losses ... |
-| [High Dynamic Range Video Quality Assessment: A Large Scale Benchmark Dataset and a Full-reference Method](http://arxiv.org/abs/2612.07663v1) | Zhaoyi Tian | 2026-12-04 | Existing HDR VQA datasets suffer from limited scale and incomplete distortion coverage, as they mainly focus on distribution-stage degradations while neglecting... |
-| [The Corrupted Yardstick: Clean References Can Mislead Head Attribution under Audio-Pipeline Corruption](http://arxiv.org/abs/2612.07640v1) | Tu Vo | 2026-12-04 | Frozen contrastive audio-text models lose accuracy under acoustic noise, motivating training-free repairs that modify selected attention heads. Such methods dep... |
-| [Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text](http://arxiv.org/abs/2612.07618v1) | Yao Wang | 2026-12-04 | Beyond surface-level comprehension, reliable multi-step reasoning over text is central to advanced language understanding: models must compose nonlocal evidence... |
-| [Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving](http://arxiv.org/abs/2612.07603v1) | Runguo Li | 2026-12-04 | Hybrid language models replace most attention layers with linear-attention or state-space layers that carry a fixed-size recurrent state. In serving, this state... |
-| [PRISM: Rethinking the Imputation Pipeline for Irregular Multivariate Time Series Forecasting](http://arxiv.org/abs/2612.07577v1) | Longjun Qian | 2026-12-04 | Irregular multivariate time series are characterized by observations at non-uniform intervals and pervasive variable-wise missingness, limiting the direct appli... |
-| [Bi-directed graph models for multivariate distributions with Pareto margins](http://arxiv.org/abs/2612.07526v1) | Carlo Gaetan | 2026-12-04 | There is growing interest in modeling data with power-law tails, in particular in applications such as finance and climate science, when we want to quantify the... |
-| [Ambulance Dispatching Under Urban Flooding: An integrated simulation framework and MIP-Inspired Sequential Heuristic](http://arxiv.org/abs/2612.07477v1) | Yunxuan Li | 2026-12-04 | Urban flooding severely disrupts road networks, undermining the operational assumptions on which emergency medical service (EMS) dispatching is built. As longer... |
-| [FlexPT: Learning Flexible Poin Transformers with FlexBuckets](http://arxiv.org/abs/2612.07476v1) | Qinghe Liu | 2026-12-04 | Local point-cloud attention must preserve meaningful geometric context across varying densities. Fixed-cardinality patches regularize computation, but cover les... |
-| [Spatially Adaptive Convolutions via Attention-Routed Expert Mixtures](http://arxiv.org/abs/2612.07446v1) | Saeshwaran Arul Murugan | 2026-12-04 | Convolutional autoencoders have been widely used for image reconstruction due to the local receptive fields and inductive biases of convolutional operators. How... |
-| [Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies](http://arxiv.org/abs/2612.07426v1) | Etienne Khan | 2026-12-04 | Demand for inconspicuous IP addresses has fueled the growth of residential proxy (RESIP) providers, which relay customer traffic through end-user devices (exits... |
-| [PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents](http://arxiv.org/abs/2612.07418v1) | Haoxiang Lei | 2026-12-04 | Graphical user interface (GUI) agents powered by vision-language models use high-resolution screenshots to operate mobile, desktop, and web interfaces. The resu... |
-| [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](http://arxiv.org/abs/2612.07395v1) | Xunhao Lai | 2026-12-04 | Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On... |
-| [RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference](http://arxiv.org/abs/2612.07388v1) | Haoran Wang | 2026-12-04 | Large language model (LLM) inference serves ever longer contexts. In decoding, every new token reads all weights and the keys and values of all earlier tokens, ... |
-| [Directed Multi-Relational GCNs for Premise Selection in Lean](http://arxiv.org/abs/2612.07376v1) | Shu Miao | 2026-12-04 | Premise selection is a central bottleneck for interactive theorem proving over large formal libraries. Semantic similarity can miss syntactic roles that govern ... |
-| [Autoregressive-to-Block-Diffusion Transfer Needs Its Anchor](http://arxiv.org/abs/2612.07364v1) | Haibo Feng | 2026-12-04 | Block-diffusion (BD) language models have recently emerged as a promising paradigm for parallel language generation without a fixed token-by-token order. In thi... |
-| [Embedding Metagenomes via Parameter-Efficient Fine-Tuning](http://arxiv.org/abs/2612.07352v1) | Theo Karaboghossian | 2026-12-04 | Predicting clinical conditions from metagenomes typically relies on heuristic pipelines that reconstruct species-level abundance tables from raw reads against D... |
-| [Multi-Evidence Attention for Autonomous Driving Planners](http://arxiv.org/abs/2612.07348v1) | Lechen Hu | 2026-12-04 | Autonomous driving planning is inherently a multi-evidence decision-making problem, where safety depends on the joint consideration of multiple traffic factors.... |
-| [Compact Transformer Models for Muon Hit Filtering](http://arxiv.org/abs/2612.07334v1) | Nadezhda Dobreva | 2026-12-04 | A typical experiment in high-energy physics requires the reconstruction of particle trajectories and the identification of particles. This process often starts ... |
-| [Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models](http://arxiv.org/abs/2612.07331v1) | Keuntae Kim | 2026-12-04 | That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its ... |
-| [A Spectral View on Statistical Boosting with Shrunk Optimal Step Lengths](http://arxiv.org/abs/2612.07325v1) | Alexandra Daub | 2026-12-04 | Component-wise gradient boosting algorithms are a popular alternative to classical estimation approaches for fitting statistical models. Recently, shrunk optima... |
+_No new tracked entries for this section in the latest batch._
 
 ## MoE (Mixture of Experts) & Routing
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [Just-in-Time Physics Adaptation: Regime-Adaptive PINNs](http://arxiv.org/abs/2612.07495v1) | Lefei Zhang | 2026-12-04 | Physics-informed learning enforces governing equations as inductive biases in neural models, enabling data-efficient solution of differential equations. Many ap... |
-| [AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models](http://arxiv.org/abs/2612.07450v1) | Shichao Fan | 2026-12-04 | Vision-language-action (VLA) models provide general-purpose capabilities for robotic manipulation. However, adapting them to downstream sensory configurations d... |
-| [On the Limits of Synthetic Compositionality Benchmarks for Morphological Generalization](http://arxiv.org/abs/2612.07431v1) | Kätriin Kukk | 2026-12-04 | Investigations into the ability of neural networks to generalize compositionally have led to wildly differing findings. For natural language in particular, conc... |
+_No new tracked entries for this section in the latest batch._
 
 ## GEMM, Tensor Cores & Low-Precision
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [Metal and Aperture Integral Equations for Fast Full-Wave Analysis of Shielded Planar Superconducting Circuits](http://arxiv.org/abs/2612.07521v1) | Diletta Badaile | 2026-12-04 | Qubit frequencies and couplings in superconducting quantum circuits depend on the electromagnetic environment of the Josephson junctions. Impedance-based quanti... |
+_No new tracked entries for this section in the latest batch._
 
 ## Kernel Compilers & DSLs (Triton, TileLang, CUDA)
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights](http://arxiv.org/abs/2612.07945v1) | Heyuan Li | 2026-12-04 | Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization... |
-| [Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements](http://arxiv.org/abs/2612.07891v1) | Duong The Do | 2026-12-04 | Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationall... |
-| [Robust Bayesian Time-Delay Inference through Posterior Repartitioning](http://arxiv.org/abs/2612.07861v1) | Alex Drane | 2026-12-04 | Measuring the time delays for multiply-imaged quasars with quantified uncertainty is a crucial part of time-delay cosmography. Bayesian frameworks for this prob... |
-| [A Scenario-Based Comparative Analysis of Forecasting Methods for Multivariate Time Series](http://arxiv.org/abs/2612.07826v1) | Matteo Vezzoli | 2026-12-04 | This study presents a comprehensive comparison of econometric, machine learning and deep learning models for multivariate time series forecasting. A unified eva... |
-| [Comment on "Circular acceleration in Minkowski spacetime: thermality versus finite size"](http://arxiv.org/abs/2612.07745v1) | Ricardo A. Mosna | 2026-12-04 | Bunney and Louko studied the response of a derivative-coupled detector on a circular orbit inside a Dirichlet disk. Their numerical estimates for the vacuum and... |
-| [Pseudo-Entropy in Non-Local Gaussian Quantum Systems: Quench Dynamics, Rényi Measures, and Thermofield-Double States](http://arxiv.org/abs/2612.07740v1) | Reza Pirmoradian | 2026-12-04 | We study how non-locality shapes the pseudo-entropy and the multipartite pseudo-information of transition matrices in Gaussian systems. For ground states of a n... |
-| [One Parametric CAD for a Whole Part Family: Training-Free Joint 6D Pose and Continuous Dimension Estimation from RGB-D for Industrial Sorting and Depalletizing](http://arxiv.org/abs/2612.07733v1) | Jinpeng Han | 2026-12-04 | Many industrial objects form part families that share one topology and differ only in a few dimensions, such as bolts of different lengths or cartons of continu... |
-| [DriftKaller: Drift-Aware PoC Migration to Downstream Linux Kernels](http://arxiv.org/abs/2612.07666v1) | Kun Hu | 2026-12-04 | Downstream Linux kernels inherit upstream vulnerabilities. Verifying their triggerability requires migrating proof-of-concept (PoC) programs and adapting their ... |
-| [Twisted Dirac Zero Modes on T^*CP2 and on the Canonical Bundle of the Flag Manifold](http://arxiv.org/abs/2612.07615v1) | Kirill Krasnov | 2026-12-04 | We determine the complete square-integrable kernels of the naturally twisted Dirac operators on two complete eight-manifolds of special holonomy with isometry g... |
-| [The Euler Bracket and \texorpdfstring{$\Proj$}{Proj}](http://arxiv.org/abs/2612.07590v1) | Geoffrey Mboya | 2026-12-04 | The Euler bracket of a graded commutative algebra gives products in unequal degrees. We recover equal-degree products by cancellation against a lifted homogeneo... |
-| [Large values of short and long character sums at prescribed endpoints](http://arxiv.org/abs/2612.07525v1) | Zikang Dong | 2026-12-04 | We give lower bounds for ordinary Dirichlet character sums at prescribed endpoints. For every large prime modulus we enlarge the smoothness cutoff in Munsch's s... |
-| [Euler Lie algebras of section rings and their Hom twists](http://arxiv.org/abs/2612.07513v1) | Geoffrey Mboya | 2026-12-04 | Let $W(R)$ be the Lie algebra of multiples of the Euler derivation of a connected commutative graded domain over $\mathbb{C}$ with primitive nonnegative grading... |
-| [Missing $L_3$-Shell Electron Capture of $^{123}$Te and the Breakdown of Lepton-Nucleus Factorization](http://arxiv.org/abs/2612.07488v1) | M. Cadeddu | 2026-12-04 | Ratios of electron-capture rates from different atomic shells are usually regarded as free of nuclear-structure uncertainties, because a single nuclear matrix e... |
-| [Rate, class, and the missing conserved quantity in language models](http://arxiv.org/abs/2612.07486v1) | Ron Yellin Bergovoy | 2026-12-04 | A local rule sets a rate; a structural property sets the growth class; improving the rate never changes the class. We state this at three levels and argue that ... |
-| [Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4](http://arxiv.org/abs/2612.07467v1) | Leo Brunswic | 2026-12-04 | As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certifi... |
-| [SKS: Speculative Kernel Search with Budget-Aware Backup Valuation](http://arxiv.org/abs/2612.07459v1) | Yifan Wu | 2026-12-04 | LLM-driven GPU kernel optimization must explore interacting transformations under a finite budget. Individual edits provide intermediate feedback, but strictly ... |
-| [Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm](http://arxiv.org/abs/2612.07445v1) | Chaitanya Manem | 2026-12-04 | Reproducing a published machine-learning result requires reconstructing a scientific protocol from evidence scattered across a paper, its appendices and associa... |
-| [Integro-differential integrable equations for random matrices and directed polymers](http://arxiv.org/abs/2612.07346v1) | Thomas Bothner | 2026-12-04 | We investigate a finite temperature generalisation of the GUE Hermite kernel and derive connections with integrable systems for the corresponding Fredholm deter... |
+_No new tracked entries for this section in the latest batch._
 
 ## Pre-training & Distributed Infrastructure
 
@@ -77,6 +24,4 @@ _No new tracked entries for this section in the latest batch._
 
 ## Post-training, Alignment & RL
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [PairFlow: Joint Distribution-Guided Dataset Distillation for Image Restoration](http://arxiv.org/abs/2612.07327v1) | Hwalmin Lee | 2026-12-04 | Dataset distillation compresses a large training dataset into a compact synthetic set to reduce the computational cost of training deep networks. While this par... |
+_No new tracked entries for this section in the latest batch._
