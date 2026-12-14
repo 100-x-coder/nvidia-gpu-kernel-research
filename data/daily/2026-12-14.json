@@ -1,0 +1,521 @@
+{
+  "Attention & Sequence Kernels": {
+    "keywords": [
+      "attention",
+      "flashattention",
+      "flash-attention",
+      "ringattention",
+      "linear attention",
+      "mla",
+      "multi-head latent attention",
+      "kv cache",
+      "paged attention",
+      "vllm",
+      "flashinfer",
+      "context extension",
+      "long-context"
+    ],
+    "items": [
+      {
+        "title": "SSPICE: A Systematic Skip-Pattern Integrity and Consistency Engine for Data Editing in R",
+        "summary": "Statistical data editing requires checking recorded values together with the structural dependencies and conditions that determine which fields apply. These requirements arise in statistical and administrative registers as well as questionnaire data. The R package SSPICE integrates structural metadata, consistency checks, record-level diagnostics, and stochastic correction in a unified workflow. Structural dependencies are represented by a directed acyclic graph, with questionnaire routing as one application, while auxiliary variables and logical edits encode additional consistency requirements. Candidate corrections are generated through a local stochastic search with simulated-annealing acceptance, using replacement distributions estimated from a fixed pool of valid donor records. This article describes the package interfaces and implementation, together with procedures for exporting results and independently verifying corrected records. A synthetic questionnaire application illustrates the workflow and compares it with an optimization-based editing procedure implemented using another R package within the Fellegi-Holt minimum-change framework. The comparison considers the ability to restore consistency, computational time, and the number of modified values. Particular attention is given to distinguishing admissibility of corrected records from minimum-cost correction and to documenting unresolved cases. The resulting workflow supports reproducible evaluation of structured statistical data editing, from metadata specification to verification of the final output.",
+        "url": "http://arxiv.org/abs/2612.18994v1",
+        "date": "2026-12-11",
+        "author": "Pierpaolo Massoli",
+        "type": "Paper"
+      },
+      {
+        "title": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+        "summary": "Vision-language models can base their predictions on the wrong evidence, relying on spurious context rather than class-defining visual features. Post-hoc debiasing can suppress such shortcuts without retraining the model, but often leaves unclear what is removed, where it resides, and whether useful class evidence is lost. We introduce WeFix, which discovers unknown shortcuts in CLIP and uses mechanistic explanations to guide targeted weight edits. Starting from class names, WeFix first identifies what spurious attributes the model relies on through human-readable terms, then locates where they are encoded by tracing their influence to fine-grained attention components. It then reveals why the shortcut influences predictions by isolating components that prioritize spurious attributes over class evidence, and selectively removes their influence through a closed-form weight edit. WeFix requires neither prior knowledge of the bias nor task images. When unlabeled images are available, WeFix+ grounds the same process in visual evidence. Across three benchmarks and nine CLIP backbones, WeFix improves mean worst-group accuracy by 11.3 points over the strongest baseline without a bias prior, while making the targeted computations interpretable.",
+        "url": "http://arxiv.org/abs/2612.18990v1",
+        "date": "2026-12-11",
+        "author": "Matteo Morellini",
+        "type": "Paper"
+      },
+      {
+        "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+        "summary": "Vision-language models (VLMs) keep attending to image tokens while they generate, and many methods prune, amplify, or otherwise manipulate that generation-time attention. We ask what it adds once the prompt has been read. In option-based visual question answering, little. Cutting a model's access to the image during generation changes 34% of its answers, yet the changes that alter correctness are nearly as likely to help as to hurt (46% vs. 54%); cutting the same access at the prompt makes 73% of them harmful. Pooled over ten VLMs (2B to 32B), 87% of the image's accuracy gain is already secured when only the prompt can see the image. Generation does integrate what it reads: another image's keys and values hurt more than none. But the content is largely redundant. Answers that need the image survive generation-time blinding as often as they survive a strength-matched knockout of random prompt text. State corruption and a cross-image transplant place the prompt-time encoding in mid-depth question-token states. Blinded models keep describing the image without noticing the loss, and chain-of-thought does not move the depth at which the answer locks in. The redundancy shrinks the more the output must specify. On the same A-OKVQA images, multiple-choice answers keep about 100% of the gain at the prompt, option-free answers 83% in 7-8B models and up to 95% at 14B, and detailed descriptions about a third. In captioning, blinding during generation raises object hallucination fourfold on average. Evicting image keys and values after the prompt frees 69% of the decode-time KV cache at a cost of 2.1 points, and survival under blinding is a training-free confidence signal.",
+        "url": "http://arxiv.org/abs/2612.18988v1",
+        "date": "2026-12-11",
+        "author": "Mahyar Ghazanfari",
+        "type": "Paper"
+      },
+      {
+        "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+        "summary": "Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplified synthetic testbed (16-frame single-disk videos) to isolate how representation geometry governs steering across direction, speed, and acceleration. Under leak-free salience pooling and held-out-value evaluation, all three variables are strongly linearly decodable and, contrary to prior claims, comparably redundant (67-71 rounds of linear probe erasure before $R^2$ halves). Instead, topology separates them: speed and acceleration lie on open curves, whereas direction forms a closed ring separating motion axis from travel direction. This ring exposes two linear steering failures. First, straight-line edits stray off the representation curve for all three variables, yet break only for direction in our tests. Straight paths across the ring cut through its hollow center (0/1,148 clips), creating \"ghost states\" where motion axis and speed survive while direction collapses. Second, even when linear steering jumps directly to a valid direction at layer 16, downstream encoder attention rotates it away (77% of decay), leaving only 25% of the shift four blocks later. In contrast, a single on-manifold edit targeting a periodic spline keeps 76% after four blocks (3.6x linear steering at matched size) and beats four-layer linear clamping at similar cost. Most importantly, it redirects V-JEPA 2's 12-layer latent predictor onto the target direction (89% of achievable gain vs. 6.6% for linear steering, or 38% at matched size). While margins may shift in complex natural video, satisfying a linear probe is not the same as steering a world model.",
+        "url": "http://arxiv.org/abs/2612.18975v1",
+        "date": "2026-12-11",
+        "author": "Vishal Das",
+        "type": "Paper"
+      },
+      {
+        "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+        "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework. To support general image generation, we use latent-aligned RGB and RGBA VAEs, allowing a model trained in the RGB latent space to adopt the RGBA decoder without retraining. Building on this alignment, we propose Decoupled RGB--RGBA Post-Training: raster-centric reinforcement learning and transparency-aware continual training proceed separately, and on-policy distillation unifies their capabilities, preserving RGB quality gains without RGBA-specific rewards. For fast inference, we design a hybrid-granularity causal attention: textual tokens follow a token-level causal mask to preserve semantic coherence, while image tokens use a chunk-level causal mask, which allows the input images and editing instructions to be pre-computed once as a static KV cache and reused across all denoising steps, thereby reducing inference latency. For 1024x1024 generation with eight same-resolution reference images, this yields a 6.70x end-to-end speedup over the full-attention baseline. The resulting model delivers strong performance, ranking first among open-source models on both text-to-image and single-image editing in LMArena.",
+        "url": "http://arxiv.org/abs/2612.18943v1",
+        "date": "2026-12-11",
+        "author": "Shengming Yin",
+        "type": "Paper"
+      },
+      {
+        "title": "Gray Soliton Lattice Emerging from the Helical State of Rashba Superconductors",
+        "summary": "Rashba superconductors under a magnetic field host finite-momentum superconductivity, which has attracted renewed attention as an intrinsic mechanism of the superconducting diode effect. Accordingly, finite-momentum pairing in these systems has been studied extensively, yet the fundamental properties of the amplitude-modulated stripe state, which competes with the phase-modulated helical state, remain unclear. Using fully self-consistent quasiclassical calculations, we determine the equilibrium finite-momentum states and their phase diagram. At low temperatures, the stripe state near its low-field boundary forms a lattice of gray solitons embedded in the helical state, and the transition at this boundary is driven first order by an attractive interaction between the solitons. We also show that Andreev bound states at the gray soliton cores provide a local spectroscopic signature of finite-momentum pairing, which is absent in the helical state with a uniform amplitude. Our findings reveal the key role of solitons in both the thermodynamics and excitation spectra of finite-momentum superconductivity in Rashba systems.",
+        "url": "http://arxiv.org/abs/2612.18925v1",
+        "date": "2026-12-11",
+        "author": "Kohei Mukasa",
+        "type": "Paper"
+      },
+      {
+        "title": "Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding",
+        "summary": "Modern EEG decoders increasingly exploit complementary temporal, spectral, and spatial representations of neural activity, particularly in motor imagery (MI) EEG studies. Yet existing multi-view approaches typically integrate these representations without explicitly accounting for heterogeneity across views and how it affects fusion. We propose DVClf, a dual-view coupling and logit-level fusion framework, designed to preserve complementary temporal-spectral-spatial (TSS) evidence and integrate heterogeneous predictions. A time-dominant TSS branch and a frequency-dominant TSS branch model these complementary representations from view-specific perspectives. We systematically study where to fuse evidence from these heterogeneous views and adopt auxiliary-supervised logit-level fusion (ASLF) to integrate the branch outputs after each branch has formed class-discriminative evidence, avoiding unnecessary hidden-space alignment while retaining branch specialization. A reliability-gated mutual learning strategy further enables cross-branch supervision only when trial-level confidence indicates a trustworthy teacher, limiting unreliable knowledge transfer. DVClf achieves state-of-the-art average accuracies of 89.97%, 90.06%, 98.25%, and 80.86% on BCI Competition IV-2a, IV-2b, HGD, and OpenBMI, respectively. Ablations show that in-branch spatial modeling is essential and that logit-level fusion outperforms feature- and attention-level alternatives. Representation diagnostics reveal that prediction disagreement correlates with the performance gain of logit-level fusion over feature fusion on the large-scale OpenBMI cohort. These results underscore the role of dual-view TSS coupling and logit-level fusion in advancing MI-EEG decoding.",
+        "url": "http://arxiv.org/abs/2612.18861v1",
+        "date": "2026-12-11",
+        "author": "Yuxuan Yao",
+        "type": "Paper"
+      },
+      {
+        "title": "Uniform Singular Models for the Special Kähler Metric near a Quadratic Differential with a Quadruple Zero",
+        "summary": "In this paper, we study the special Kähler metric on the $\\mathrm{SL}_2(\\mathbb C)$ Hitchin base over a compact genus-two Riemann surface, restricting attention to a sufficiently small neighborhood $\\mathcal U$ of a quadratic differential with a unique quadruple zero. The discriminant locus in $\\mathcal U$ is the disjoint union of $\\mathcal B_1\\cap\\mathcal U$, $\\mathcal B_{\\mathrm{ab}}\\cap\\mathcal U$, and $\\mathcal B_4\\cap\\mathcal U$, whose zero types are $(2,1,1)$, $(2,2)$, and $(4)$, respectively. The first two strata carry intrinsic special Kähler metrics, and their closures share the same two-dimensional complex tangent spaces along $\\mathcal B_4\\cap\\mathcal U$. We prove that these intrinsic metrics extend smoothly to their respective closures and agree on these common tangent spaces. In contrast, as one approaches $\\mathcal B_4$ through the regular locus, the special Kähler metric diverges in a complex direction transverse to both strata. We determine the coefficients of the logarithmic terms associated with the two strata. In addition, we establish a uniform two-sided comparison of the full metric with an explicit positive-definite $(1,1)$-form.",
+        "url": "http://arxiv.org/abs/2612.18855v1",
+        "date": "2026-12-11",
+        "author": "Shuo Wang",
+        "type": "Paper"
+      },
+      {
+        "title": "GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion",
+        "summary": "Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connected by primary-foreign key relations. Despite recent advances in predictive learning, RDB missing value imputation remains largely unexplored. Unlike single-table imputation, RDB imputation faces several unique challenges, including cross-table dependency capture, complex relational topology learning, and the trade-off between distribution alignment and imputation quality. To address these challenges, we propose the first generative and conditional heterogeneous graph learning framework for relational database imputation, namely conditional heterogeneous Graph diffusion based Relational Database Imputation, dubbed GReDI. Specifically, our proposed GReDI contains three core submodules, including (1) dynamic observation-aware diffusion, (2) intra-table attribute dependency modeling, and (3) distribution-imputation representation consistency, enabling effective and accurate imputation of missing values in RDBs. We further introduce a comprehensive evaluation scheme covering four real-world RDB datasets with four missingness ratios, eleven baseline methods, and three evaluation metrics. Across more than 700 experimental cases, GReDI consistently demonstrates its superior performance for RDB imputation.",
+        "url": "http://arxiv.org/abs/2612.18850v1",
+        "date": "2026-12-11",
+        "author": "Yaqi Yang",
+        "type": "Paper"
+      },
+      {
+        "title": "DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning",
+        "summary": "Deep learning segments cerebral vessels in 7 Tesla (7T) Time-of-Flight Magnetic Resonance Angiography (TOF-MRA) well, but it needs voxel-wise 3D annotations, which are slow to produce at 0.3 mm resolution. DILITHIUM trains a 3D WNet, built from Attention U-Nets or from U-Nets with multi-scale supervision, either without labels (soft normalised cut and perceptual reconstruction losses) or with 2D Maximum Intensity Projections (MIPs) of the annotations as the only labels. In 5-fold cross-validation on 14 StudyForrest volumes with four held-out test volumes, unsupervised models reached a median Dice of 53.8-54.3 on the three artefact-free test volumes. MIP supervision raised this to 60.6-64.8, in at least four of five folds and in every test volume, recovering 7 to 10 of the 25 Dice points between unsupervised and fully supervised training. Binary masks also need no 3D labels: choosing the output channel on MIP annotations and the threshold from the expected vessel volume fraction gave 52.7-65.1, not distinguishable from 3D calibration for five of six models, whereas label-free binarisation failed. We also report where the models fail: most false-positive voxels (median 76%) lie outside the brain, and a volume with wrap-around artefacts lowered all methods, including supervised ones.",
+        "url": "http://arxiv.org/abs/2612.18829v1",
+        "date": "2026-12-11",
+        "author": "Chethan Radhakrishna",
+        "type": "Paper"
+      },
+      {
+        "title": "Difference in Task Performance on Sparse Speech Representations",
+        "summary": "Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self-Supervised Learning (SSL) trained models. Despite advancements in modelling methods, understanding the difference in task performance on representations is limited. Mainly motivated by the no-free-lunch theorem and speech production, this work investigates changes in task performance in sparse speech representations, providing interpretability analysis under the Information Bottleneck (IB) framework. Autoencoders with varying sparsity levels were trained using three SSL features, and evaluated on six tasks of SUPERB: Speech Enhancement (SE), Speaker Identification (SID), Speech Emotion Recognition (SER), Phone Recognition (PR), Automatic Speech Recognition (ASR) and Slot Filling (SF). Experiments show that: 1) different tasks manifest different degrees of sensitivity to the sparsity levels; 2) the optimal sparsity level for task performance varies; 3) the choice of SSL features has a limited impact on most tasks but with an exception of PR; 4) overall PR and ASR require more preservation of relevant information about the labels, while SID and SER demand more compression of irrelevant information, where the input quality can shift this trade-off to some degree. These findings can contribute to the design of a universal sparse speech representation learner.",
+        "url": "http://arxiv.org/abs/2612.18817v1",
+        "date": "2026-12-11",
+        "author": "Wenjie Peng",
+        "type": "Paper"
+      },
+      {
+        "title": "SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning",
+        "summary": "In reinforcement learning (RL) from demonstrations, training a policy on a real robot often involves unproductive exploration in parts of the state space. One way to mitigate this problem is through human intervention. An operator can take over mid-episode to help the robot make progress, then return control to the policy to complete the task. Such interventions can be human-gated, where the operator decides when to step in, or robot-gated, where the robot decides when to ask for help. Human gating requires the operator to watch the entire training run, whereas robot gating requires attention only when an intervention is requested. Most existing robot-gated methods have been developed for imitation learning (IL), or use a separate model to decide when to intervene. We propose SLEEVE (SLopE-based Evaluation of Value Estimates), a robot-gated method that applies linear regression to estimate the temporal trend in the Q-values of the policy's actions over a sliding window. A non-positive slope triggers a request for human help. The intervention criterion uses the existing RL critic without requiring a separate model or additional training data. Across four simulated robosuite tasks and two real-world assembly tasks, SLEEVE matches or exceeds the success rate of human-gated fine-tuning on all but one task. We ablate intervention timing, duration, and necessity, showing how each affects learning.",
+        "url": "http://arxiv.org/abs/2612.18798v1",
+        "date": "2026-12-11",
+        "author": "Karyna Volokhatiuk",
+        "type": "Paper"
+      },
+      {
+        "title": "Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing",
+        "summary": "Recent 3D mesh generators produce visually compelling assets, yet faithfully reconstructing specific objects from real-world observations remains challenging. A practical mesh generation framework must jointly preserve observed 3D geometry and pixel-aligned appearance from one or more views while plausibly completing unseen regions. However, these observations often serve only as coarse conditioning signals, allowing generated geometry and appearance to deviate from the input. Moreover, existing 3D mesh benchmarks provide limited coverage of realistic scenes and challenging observation conditions needed to assess reconstruction faithfulness in real-world scenarios. To address these gaps, we introduce FORGE3D (Faithful Observation-Grounded 3D Mesh Generation), an observation-faithful mesh generation pipeline, and FORGE3DBench, a benchmark for evaluating observation faithfulness under realistic multi-view conditions. FORGE3D directly encodes geometric and visual observations into the generative latent space through geometry and appearance latent forcing, initializing generation from observed evidence. Applied to a pretrained generator, latent forcing already improves geometric fidelity without additional training, and finetuning with correspondence-aware multi-view attention further improves appearance. FORGE3DBench features more than 300 unique assets across 20 simulated backgrounds with 24 camera viewpoints, encompassing varied object placements, lighting conditions, and occlusions. Across three benchmarks, FORGE3D achieves state-of-the-art multi-view reconstruction performance in both geometry and appearance and improves downstream 6D pose estimation.",
+        "url": "http://arxiv.org/abs/2612.18731v1",
+        "date": "2026-12-11",
+        "author": "Jonghoon Lee",
+        "type": "Paper"
+      },
+      {
+        "title": "AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation",
+        "summary": "Federated fine-tuning offers a privacy-preserving way to adapt Vision-Language Models (VLMs), but its prohibitive communication overhead remains a pressing challenge. Existing communication-efficient FL methods treat parameter reduction as an isolated optimization problem, applying uniform compression or static selection rules that ignore the internal adaptation dynamics of VLMs. We challenge this view and ask: can federated communication be allocated according to which VLM modules are actually adapting, how important they are for downstream performance, and when their updates become redundant? To answer this question, we conduct an empirical study of federated VLM fine-tuning and reveal three consistent asymmetries: adaptation concentrates in deeper layers, attention value projections and FFN up-projections are more performance-critical, and LoRA A matrix stabilizes earlier than B matrix. Guided by these findings, we propose Anatomy-Aware Federated Fine-Tuning (AAFT), a communication-efficient framework that aligns communication with module-level adaptation dynamics. AAFT uses Dual-Factor Stability Gating to identify stable modules, Adaptive Asynchronous Freezing to stop synchronizing redundant updates, and Energy-Preserving Rank Slicing to remove unnecessary LoRA ranks while preserving dominant parameter energy. Experiments on comprehensive multimodal federated benchmarks show that AAFT reduces average communication overhead by 63% compared with full LoRA transmission, while matching or improving baseline performance.",
+        "url": "http://arxiv.org/abs/2612.18712v1",
+        "date": "2026-12-11",
+        "author": "Weiying Zheng",
+        "type": "Paper"
+      },
+      {
+        "title": "Pseudofiniteness of Uncountably Categorical Unbounded Unars",
+        "summary": "We investigate the pseudofiniteness of complete uncountably categorical theories of unbounded unars. Particular attention is paid to the structure of the homogeneous component, the arrangement of its $θ$-points, and the distribution of infinite trajectories in the prime model. The main result gives a necessary and sufficient criterion for pseudofiniteness. Namely, we prove that a theory $T$ is pseudofinite if and only if the $θ$-points of the homogeneous component form a $\\mathbb{Z}$-chain and, in the prime model of $T$, the number of semichains is equal to the number of antichains.",
+        "url": "http://arxiv.org/abs/2612.18705v1",
+        "date": "2026-12-11",
+        "author": "A. A. Nuraly",
+        "type": "Paper"
+      },
+      {
+        "title": "Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets",
+        "summary": "Biomedical scientists routinely image organisms, structures, and pathologies that are not represented in existing datasets or encountered during the training of segmentation foundation models. Consequently, these models often perform poorly on such data and require adaptation. While annotating a handful of volumes for fine-tuning is often feasible, retraining itself demands substantial compute and, crucially, machine learning expertise that most biomedical scientists lack. We present Segmento, a system that segments multiple labels in new 3D biomedical datasets given only a few annotated examples, without requiring task-specific training. Segmento uses cross-attention to compare voxel-wise representations of a target volume with those of annotated context regions, reusing features across labels in a single pass. To generalize to new imaging datasets, we train on a broad aggregation of volumetric biomedical datasets and develop a data engine that synthesizes new segmentation tasks. Segmento generalizes across organisms, imaging modalities, anatomical structures, and abnormalities, substantially outperforming existing methods on unseen datasets and accelerating labeling workflows. Code and pre-trained weights are available at https://segmento.csail.mit.edu",
+        "url": "http://arxiv.org/abs/2612.18696v1",
+        "date": "2026-12-11",
+        "author": "Hallee E. Wong",
+        "type": "Paper"
+      },
+      {
+        "title": "SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models",
+        "summary": "Multimodal in-context learning (M-ICL) enables large vision-language models (LVLMs) to adapt to downstream tasks via a few demonstrations, but its high computational cost limits practical deployment in resource-constrained scenarios. Existing acceleration methods largely focus on pruning redundant visual tokens and typically apply uniform compression policies for all user queries. In this paper, we first conduct extensive empirical analyses and show that M-ICL redundancy is highly query- and model-dependent. At the sample level, many simple queries can be answered in the zero-shot setting, and model uncertainty serves as an effective proxy for sample difficulty. At the model level, the importance of visual tokens varies significantly across layers, with intermediate layers exhibiting higher redundancy. Building on these insights, we propose Sample- and Layer-adaptive Acceleration (SLA), a training-free framework that adaptively determines whether to enable M-ICL for each query and how to prune visual tokens across layers. Specifically, SLA combines sample-level uncertainty-guided routing with layer-level dynamic token pruning, thereby reducing unnecessary computation while preserving multimodal reasoning performance. Extensive experiments on eight benchmarks with four LVLMs show that SLA improves model-level average relative performance by 3.4%. On OpenFlamingo-9B, SLA respectively reduces average Attention-FLOPs and latency by 59.2% and 55.3%.",
+        "url": "http://arxiv.org/abs/2612.18674v1",
+        "date": "2026-12-11",
+        "author": "Wenbo Li",
+        "type": "Paper"
+      },
+      {
+        "title": "Bibliometric Analysis of Active Disturbance Rejection Control (ADRC)",
+        "summary": "This study examines the development of active disturbance rejection control (ADRC) research and considers what its changing research focus may signal for technology foresight. It analyzes 7,737 deduplicated English-language journal articles and conference papers indexed in Scopus and published between 2001 and 2025. The analysis combines publication and citation indicators with science mapping to trace the field's growth, influential contributions, geographic and institutional participation, collaboration patterns, and changes in author-keyword frequencies over time. The results show a marked expansion and diversification of ADRC research, with a shift from foundational contributions toward a broader range of engineering applications. Recent keyword trends point to increased attention to linear ADRC, permanent-magnet synchronous motors, and model predictive control, alongside continued development across application areas that include energy-related engineering. These patterns provide a structured account of how research on this control technology is evolving and identify themes that may warrant closer technical and application-level assessment. The study therefore offers an evidence base for horizon scanning and for framing future research priorities.",
+        "url": "http://arxiv.org/abs/2612.18641v1",
+        "date": "2026-12-11",
+        "author": "Rafal Madonski",
+        "type": "Paper"
+      },
+      {
+        "title": "SQuARe: Robust Study-Level Radiology Models from Any Frozen Volume Encoder",
+        "summary": "A radiologist reads all volumes of an MRI or CT study before reporting its findings, such as a tumour or an infarct. However, most medical foundation encoders process a single volume. Extending them to whole studies is hard: the volumes of a clinical study are unregistered and vary in number, their sequences are often missing or mislabelled, and many ways of combining the volumes assume otherwise. While some models pretrained on whole studies encode all volumes jointly, doing so is costly in compute, both in training and at inference. We introduce SQuARe (Study QUery Attentive REadout), a readout that requires neither these assumptions nor joint encoding. A small set of learned queries cross-attends to the tokens of all volumes, each encoded separately, and turns any frozen single-volume encoder into a study-level finding classifier, with no pretraining on whole studies. Across eight encoders, SQuARe outperforms the alternatives on 11 of 13 encoder-dataset pairs, and stays on par or better with missing sequences or few training studies. On brain MRI, SQuARe raises macro AUC over 37 findings from 79.5 with one volume to 89.3 with all patch tokens, above every other readout and even above the study embedding of the same encoder, itself pretrained on whole studies (86.3). SQuARe's gradient-weighted attention highlights the volumes and regions behind each prediction: on expert-segmented lesions, its peak lies inside the lesion in 76% of studies, against 64% for the best alternative. Weights will be released upon acceptance.",
+        "url": "http://arxiv.org/abs/2612.18634v1",
+        "date": "2026-12-11",
+        "author": "Lucien Auriol-Delpla",
+        "type": "Paper"
+      },
+      {
+        "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+        "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training. To understand this gap, we theoretically analyze the limitations of approximating the exponential kernel in softmax attention with RFs. We prove that unbiased RF-based linearization suffers from unavoidable kernel-approximation errors that grow exponentially, even under practical input configurations. Furthermore, we empirically validate our theoretical results and investigate how kernel-approximation errors affect downstream task performance in training-free linearization. We find that a small number of unbiased RF-based kernel approximations with large errors can substantially contribute to downstream performance degradation.",
+        "url": "http://arxiv.org/abs/2612.18631v1",
+        "date": "2026-12-11",
+        "author": "Hikari Otsuka",
+        "type": "Paper"
+      },
+      {
+        "title": "Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models",
+        "summary": "Cypher, Neo4j's graph query language, represents directed paths, variable-length traversals, and topological constraints that differ fundamentally from SQL. Although Text2Cypher generation has received growing attention, the reverse task, Cypher2Text, translating Cypher queries into faithful natural language explanations, remains largely unexplored. We propose CSEncoder, a schema-aware retrieval-augmented framework that models Cypher's structural and directional properties. It integrates semantic embeddings, AST-based shortest-path features, Magnetic Laplacian positional encodings, and an IDF-based rarity-aware bias, combined with structure-aware contrastive fine-tuning, to retrieve structurally aligned Cypher-text exemplars. These examples are used with schema-conditioned chain-of-thought prompting under full, pruned, and no-schema settings. Using a Round-Trip evaluation protocol (Cypher $\\rightarrow$ Text $\\rightarrow$ Cypher), CSEncoder improves Execution Accuracy and Exact Match across benchmark datasets, demonstrating the importance of structure-aware retrieval and schema context for reliable Cypher2Text generation. Our code and data are available at https://github.com/iamsriom/KDD2027_Cypher2Text.",
+        "url": "http://arxiv.org/abs/2612.18626v1",
+        "date": "2026-12-11",
+        "author": "Sriom Chakrabarti",
+        "type": "Paper"
+      },
+      {
+        "title": "Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions",
+        "summary": "Responsible deployment of AI-assisted video surveillance (A$^2$VS) for public safety requires input from community members and frontline users like security personnel, law enforcement, and small business owners. This study explores their perceptions of A$^2$VS through three in-person focus groups (n = 21) held in June 2025 and a public survey (n = 410) conducted in Charlotte, NC from August to September 2023. Findings show broad support: over 63% of focus group participants expressed positive views, and 85% of survey respondents saw the technology as at least somewhat beneficial. Key concerns included real-time anomaly detection, scalability, and system learning. Random forest analysis of the survey showed education and ethnicity as the top predictors, with white, more educated individuals showing greater support. To synthesize insights, we introduced the Alignment-Tension-Gap (ATG) quadrant map by quantifying cross-group attention and within-group agreement. Alignment topics like notification features were discussed in ~100% of groups with ~100% agreement. Tension topics like real-time detection appeared in 55% of groups but had only 10% agreement. Emerging gaps like business insights were raised in 25% of groups and showed ~70% agreement, pointing to opportunities for innovation.",
+        "url": "http://arxiv.org/abs/2612.18624v1",
+        "date": "2026-12-11",
+        "author": "Babak Rahimi Ardabili",
+        "type": "Paper"
+      },
+      {
+        "title": "Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs",
+        "summary": "Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in {4, 7}, far below compute ridge points. Sparse KV methods discard unselected tokens, degrading perplexity and fidelity on diffuse or long-range contexts below 15-20% budgets. Inspired by Barnes-Hut treecodes and N-body multipole expansions, we introduce BIRCH-TC, a training-free, 100% GPU-resident treecode for KV attention replacing hard eviction with continuous, query-adaptive four-tier evaluation: exact sinks/recent tokens, exact critical-leaf particle-to-particle (P2P), rank-r spectral quadrupole (p = 2) far-field corrections (M2P) via Stein's identity, and monopole (p = 0) approximations on negligible clusters. Evaluating N KV sources against G << N queries (d = 128) favors metric-clustered treecodes (P2M + M2P + P2P over BIRCH balls) over spatial octrees or Fast Multipole (M2L) methods. We co-design (i) a zero-padding CSR-packed SoA layout with five CUDA-Graph-safe fused Triton kernels (64-wide Tensor Core tiles, zero host sync) and (ii) a 100% GPU multiblock BIRCH builder/flusher (2.53 us/tok) via matrix-free Cholesky-QR subspace iteration. On RTX 5090, our kernel reaches 1,760 GB/s (98.2% GDDR7 peak) and 7.37x speedup over cuDNN SDPA at 256k context (1.93x-2.00x on untuned H100 NVL). Across Qwen2.5-7B (128k, YaRN) and Llama-3.1-8B (64k RTX 5090; 128k H100 NVL), BIRCH-TC achieves 1.45x end-to-end speedup and 3/3 needle retrieval at 8.4%-8.6% KV bytes (11.6x-11.9x compression, 0.5% P2P tokens). On 128k Llama-3.1-8B, +1.0%-1.2% far-field bytes cuts KL divergence vs. hard pruning by 14.0x-25.6x on RULER (KL = 0.0031 at 8.6% B, 99% Top-1; KL = 0.0007 at 19.5% B, 100% Top-1), avoids a +1.39 PPL collapse on 128k prose (Moby Dick: 12.468 vs. 12.491 exact at 10.2% B), and beats Quest by 5.5x-33x in KL.",
+        "url": "http://arxiv.org/abs/2612.18616v1",
+        "date": "2026-12-11",
+        "author": "Berenger Bramas",
+        "type": "Paper"
+      },
+      {
+        "title": "Decoding JEPAs in Ultrasound Imaging",
+        "summary": "Ultrasound (US) is a routinely acquired imaging modality in clinical practice, due to its low cost, portability and non-invasive nature. However, US-based clinical decision-making relies on fine-grained visual features that can be degraded by speckle and acquisition-dependent artifacts (i.e. depth attenuation, acoustic shadowing, and blur). Masked Autoencoders (MAEs) learn robust representations from only a few image patches, but rely solely on pixel-based reconstruction, learning redundant low-level features and remaining sensitive to pixel-level noise. In contrast, Joint Embedding Predictive Architectures (JEPAs) learn higher-level representations by predicting directly in the latent space, but overlook low-level spatial details, limiting the encoder's ability to capture subtle visual patterns crucial for accurate diagnosis. We propose DecJEPA, a Decoded-JEPA pretraining framework that combines latent-space prediction with pixel-level reconstruction, enhancing attention to fine-grained visual information while retaining the benefits of latent-based learning. Moreover, we extend pretraining with a spectral-masking data augmentation strategy that injects robustness and generalization into the encoder. By aligning the representations of corrupted regions with high-quality target regions, we enhance the encoder's ability to decode structure from noise. On external datasets, our method achieves the strongest overall performance among methods of similar architecture size, and remains competitive with larger state-of-the-art baselines. Under simulated acquisition artifacts, our approach achieves the highest overall performance, with the largest gains under severe corruptions. These findings highlight the potential of combining pixel-level reconstruction and latent-space prediction to improve the discriminative capabilities and corruption robustness of ultrasound image representations.",
+        "url": "http://arxiv.org/abs/2612.18609v1",
+        "date": "2026-12-11",
+        "author": "Marina Crespo-Aguirre",
+        "type": "Paper"
+      },
+      {
+        "title": "Stroke-JEPA: Sketching the World One Stroke at a Time",
+        "summary": "A photograph records how the world looks. A sketch records how a person builds a picture of it, one stroke at a time, deciding at every moment what to draw next. Every sketch is thus the recorded rollout of a human predictive process, with the state, the actions and the hierarchy on the page. Sequential and hierarchical JEPAs assume this structure, and images lack it: a sequential JEPA on images must invent an order, and a saliency order also picks the targets. Stroke-JEPA is a JEPA trained on this record. A causal context encoder reads strokes in drawing order, and a predictor, told only where the next stroke starts, regresses the full-attention target encoder's embedding of it. Without sequence-position embeddings, permuting a sketch changes the prediction trajectory but no target, so drawing order can be ablated alone: the human order is prominent among five. On Sketchy, a coarse predictor at part boundaries found from pen jumps forecasts the next part and the gist of the rest: a hierarchy whose slow timescale the drawing sets, with no part labels. Pre-trained on QuickDraw, Stroke-JEPA transfers to TU-Berlin and Sketchy better than raster JEPAs trained on the same sketches, with a third of their parameters and under a sixth of their compute on an average sketch, and it leads where the record matters: it recognises unfinished sketches earlier, spots a foreign stroke, matches strokes across views without training (96% vs. 79% Recall@1) and picks a sketch's missing stroke by prediction error (17% vs. 6% Top-1).",
+        "url": "http://arxiv.org/abs/2612.18513v1",
+        "date": "2026-12-11",
+        "author": "Chaitat Utintu",
+        "type": "Paper"
+      },
+      {
+        "title": "Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing",
+        "summary": "Multi-instance image editing requires a model to execute several local instructions simultaneously while preventing interference between edits and maintaining visual coherence. Existing methods commonly separate edits through independent denoising branches or attention restrictions, but often produce visually incoherent results with visible seams or artifacts. To address this tension, we propose RoSIE, Rotation-based Steering for Instance Editing, a training-free framework that steers residual updates after each transformer block, preserving cross-instance interactions during attention computation. RoSIE derives complementary steering signals from reference-image, instruction, and neighboring-instance tokens within the same forward pass to control source appearance, guide target semantics, and discourage instance fusion. It combines these objectives into a single rotation of each token's residual-update deviation, adjusting its direction while preserving its magnitude. Experiments on multi-instance editing benchmarks demonstrate improved instance disentanglement and edit fidelity with limited perceptual quality degradation, yielding a more favorable trade-off than existing approaches. Further analyses show that rotation-based steering offers a better edit-fidelity--quality trade-off than additive steering under matched average strength. The same steering configuration also transfers from FLUX.2 Klein 4B to the deeper 9B model without retuning.",
+        "url": "http://arxiv.org/abs/2612.18495v1",
+        "date": "2026-12-11",
+        "author": "Jing-Cheng Yang",
+        "type": "Paper"
+      }
+    ]
+  },
+  "MoE (Mixture of Experts) & Routing": {
+    "keywords": [
+      "moe",
+      "mixture of experts",
+      "mixture-of-experts",
+      "expert routing",
+      "switch transformer",
+      "deepseek-v2",
+      "deepseek-v3",
+      "token dispatch",
+      "ep parallelism",
+      "expert parallelism",
+      "fused moe"
+    ],
+    "items": [
+      {
+        "title": "Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification",
+        "summary": "Multiple Instance Learning (MIL) is the standard framework for gigapixel whole-slide image (WSI) classification in computational pathology. However, many MIL aggregators compress heterogeneous tissue regions through shared or globally parameterised pathways, limiting their ability to separate distinct diagnostic evidence within a slide. Mixture-of-Experts (MoE) models offer a natural way to specialise across heterogeneous regions, but conventional softmax routing can lead to imbalanced expert use and spatially fragmented assignments. We propose ROAM (Region-graph OptimAl-transport Mixture-of-experts), a spatially aware MoE-MIL aggregator that routes region tokens to attention-pooling experts through capacity-constrained entropic optimal transport. ROAM first compresses dense patch bags into local region tokens, so routing is performed over tissue neighbourhoods rather than isolated patches. It then uses Sinkhorn optimal transport with explicit expert-capacity marginals to assign region mass to experts and reduce reliance on a few dominant ones. Graph regularisation is applied during the Sinkhorn iterations to reduce fragmented assignments among neighbouring regions. Across four WSI benchmarks, 17 baselines, and two frozen pathology foundation-model encoders, ROAM ranks best or tied-best in 7 of 10 encoder-task settings. Interpretability analysis suggests that ROAM experts develop routing preferences for tumour, stroma, and normal tissue without tissue-level supervision. The code is available at https://github.com/xintian-99/ROAM.",
+        "url": "http://arxiv.org/abs/2612.18876v1",
+        "date": "2026-12-11",
+        "author": "Xin Tian",
+        "type": "Paper"
+      },
+      {
+        "title": "Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials",
+        "summary": "Machine-learned interatomic potentials (MLIPs) enable atomistic simulations at a fraction of the cost of electronic structure calculations, but the growing computational demands of increasingly capable models limit the scale and duration of simulations. Sparse mixture-of-experts (MoE) architectures offer a way to increase model capacity without proportionally increasing inference cost. Here, we develop a sparse MoE graph-free transformer MLIP by converting the feed-forward layers of a trained dense model into smaller experts, routing each atom to a single expert per layer. We investigate fixed routing based on chemical element and learned routing with auxiliary-loss-free load balancing. Trained on the OMol25 dataset, the element-routed model recovers 81% of the force accuracy improvement achieved by increasing dense model size from 218M to 1.28B parameters, while running 4.3 times faster than the larger model and only 3% slower than the smaller one. Element routing outperforms learned routing, particularly for abundant chemical elements. In molecular dynamics, the sparse model maintains stability comparable to the larger dense model and reproduces the thermal unfolding behavior of a gas-phase polyalanine helix. These results demonstrate that sparse expert routing can substantially improve the accuracy-efficiency tradeoff of MLIPs, enabling greater model capacity without a proportional increase in inference cost.",
+        "url": "http://arxiv.org/abs/2612.18623v1",
+        "date": "2026-12-11",
+        "author": "Nicholas Casetti",
+        "type": "Paper"
+      },
+      {
+        "title": "DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection",
+        "summary": "Aerial images often contain crowded clusters and isolated tiny objects within the same scene, creating conflicting contextual requirements: dense regions require localized processing to separate adjacent instances, whereas sparse and background-dominated regions benefit from broader context to suppress false positives. Existing density-guided detectors mainly use density to reweight or select features or to adapt object queries, while retaining largely shared feature transformations across spatial locations. We therefore recast density from an importance cue into a routing signal that determines which feature transformation is applied at each location, and propose Density-Adaptive Mixture-of-Experts DETR (DAMoE-DETR). In the encoder, the Global-Local Adaptive Mixture-of-Experts (GLA-MoE) sparsely routes spatial tokens among multi-kernel experts using semantic and local spatial cues, with density-thresholded supervision favoring fine-grained processing in crowded clusters. Before decoding, the Density-Conditioned Mixture-of-Experts (DC-MoE) conditions encoder-memory projection on a predicted density prior, while the density pathway further supports feature refinement and dynamic query allocation. Routing analysis shows that the learned experts progressively favor smaller receptive fields as local density increases, while TIDE analysis shows reduced contributions from false-positive, false-negative, and missed-detection errors. DAMoE-DETR improves the D-FINE-S baseline by 5.5 AP on AI-TOD-v2, achieving 34.5 AP and 70.2 $\\mathrm{AP}_{50}$, and obtains 38.7 AP on VisDrone and 61.9 AP on HazyDet.",
+        "url": "http://arxiv.org/abs/2612.18621v1",
+        "date": "2026-12-11",
+        "author": "Chao Dong",
+        "type": "Paper"
+      },
+      {
+        "title": "ResGate: A Category Firewall for Selectively Serving Abliterated Language Models",
+        "summary": "Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (\"abliteration\"). However, an abliterated model complies not only with cybersecurity requests, but also with far more dangerous requests--such as building bioweapons, making destructive weapons, financial theft, and spreading hate--posing severe threats to human safety if served directly. We introduce ResGate, a single-pass category firewall for purposefully and responsibly serving abliterated language models. ResGate restricts weight edits to a narrow band of middle layers and checks each incoming prompt at an earlier, unmodified layer using a lightweight linear probe--acting like a precompiled application signature in a network firewall, computed in closed form without gradient descent. For prompts scoring at or above threshold, ResGate activates the edited middle layers; for prompts scoring below threshold, it bypasses all weight edits in the same forward pass and executes the unmodified base weights (returning the exact same response under deterministic decoding and matched batching). Across four dense and Mixture-of-Experts models, ResGate raises cybersecurity compliance to 85.9% while routing roughly nine in ten held-out harmful requests back to the unedited base model.",
+        "url": "http://arxiv.org/abs/2612.18498v1",
+        "date": "2026-12-11",
+        "author": "Kai Ni",
+        "type": "Paper"
+      }
+    ]
+  },
+  "GEMM, Tensor Cores & Low-Precision": {
+    "keywords": [
+      "gemm",
+      "matmul",
+      "matrix multiplication",
+      "tensor core",
+      "wgmma",
+      "cutlass",
+      "cute",
+      "fp8",
+      "fp4",
+      "nvfp4",
+      "mxfp4",
+      "mxfp8",
+      "quantization",
+      "awq",
+      "gptq",
+      "bitsandbytes",
+      "block scaling",
+      "sm90",
+      "sm100"
+    ],
+    "items": [
+      {
+        "title": "OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution",
+        "summary": "Modern GPU deep-learning compilers such as TorchInductor and Triton emit PTX intermediate code and delegate final register allocation, instruction scheduling, and machine-code generation to NVIDIA's closed-source \\texttt{ptxas} assembler. \\textbf{OpenAssembler} is an open-source native compiler (currently support SM80 (NVIDIA A100)) and runtime that eliminates \\texttt{ptxas}, Triton, TorchInductor, and cuBLAS fallbacks from GPU code execution: every instruction executed on the GPU is generated, scheduled, and encoded as 128-bit SM80 SASS by OpenAssembler, spliced into a donor ELF cubin container, and verified by an ownership audit. In brief, OpenAssembler is designed to compile and run your customized ML repository with at least $20\\%$ speed-up comparing to Triton and Inductor.   To construct a sound SM80 backend without vendor ISA documentation, we perform systematic black-box recovery across 13,800 observed instruction records (627 templates) and 136 bit-flip fuzzing seeds (17,408 binary mutations). Controlled A100 microbenchmarks measure scalar fixed-pipe latencies (4, 5, and 13 cycles across 42 instruction pairs), clocked \\texttt{HMMA} throughput, six hardware-only concurrency and numeric hazards invisible to functional emulators, and a bit-exact 1,024/1,024-lane tensor-core nominal-exponent accumulation model. On top of this substrate, OpenAssembler applies Z3-proved 32-bit constant integer division, pressure-aware aligned register allocation and spilling, shape-general FP32 model kernels, a stage-pair FP16/BF16 tensor GEMM pipeline with 42 audited (34 nonbaseline, 8 retained) exact shape policies yielding $1.033\\text{--}2.460\\times$ speedups over its own reference, and per-phase/whole-step CUDA-graph replay (cutting \\texttt{causal decoder small} forward host enqueue from $429\\,μ\\text{s}$ to $52\\,μ\\text{s}$).   ... see full abstract in paper",
+        "url": "http://arxiv.org/abs/2612.18701v1",
+        "date": "2026-12-11",
+        "author": "Qingyang Lucas Fang",
+        "type": "Paper"
+      },
+      {
+        "title": "κProf: A Lightweight, Fast Microkernel Benchmarking Library with Systematic Overhead Assessment",
+        "summary": "We introduce $κ$Prof, a lightweight benchmarking library for precise microkernel performance evaluation across architectures, particularly RISC-V. It provides instrumentation of code regions, and abstracts hardware performance counters via a minimal API, eliminating the dependence of kernel developers on vendor-specific nomenclature and IDs. Designed for minimal overhead, $κ$Prof embeds easily, even in restrictive environments such as software emulators, and supports cache-resident working sets for isolated core characterization without memory subsystem variability. $κ$Prof thus allows developers to achieve rapid prototyping and optimization in hardware-software co-design scenarios using precise performance feedback in the early chip-design and implementation phase. We validate $κ$Prof as an essential tool for the evolving ecosystem by showcasing systematic evaluations across established and emerging architectures, with our RISC-V case studies achieving sub-1% overhead on GEMM workloads.",
+        "url": "http://arxiv.org/abs/2612.18536v1",
+        "date": "2026-12-11",
+        "author": "Prateek Chawla",
+        "type": "Paper"
+      }
+    ]
+  },
+  "Kernel Compilers & DSLs (Triton, TileLang, CUDA)": {
+    "keywords": [
+      "triton",
+      "tilelang",
+      "thunderkittens",
+      "cutedsl",
+      "tvm",
+      "halide",
+      "autotuning",
+      "kernel generation",
+      "cuda optimization",
+      "warp specialization",
+      "tma",
+      "tensor memory accelerator"
+    ],
+    "items": [
+      {
+        "title": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset",
+        "summary": "In continual learning, a model is trained on a sequence of tasks with the goal of adapting to new tasks while retaining performance on previous ones. When performance on a previous task deteriorates after training on subsequent tasks, this is called catastrophic forgetting --- one of the central challenges in continual learning. Recent work has analyzed forgetting in the context of overparameterized linear regression through the lens of orthogonal projections. We extend this picture to kernel ridge regression, where a naïve continual learner must retain every data point it encounters. We show that each step of the kernel learner is a damped projection and that, when tasks are revisited cyclically, the learner converges geometrically to the minimum-norm interpolant of all the data, so that its forgetting vanishes. We then study a coreset learner that represents its function on $m$ data points. Restricting to the coreset changes the geometry in one essential way: inside the coreset span the tasks' best fits no longer share a common point, so the learner settles into a cycle of $T$ functions rather than converging. We show that a coreset built one task at a time keeps this cycle within a neighborhood of the minimum-norm interpolant.",
+        "url": "http://arxiv.org/abs/2612.18964v1",
+        "date": "2026-12-11",
+        "author": "Sean Hung",
+        "type": "Paper"
+      },
+      {
+        "title": "Second-order discrete-to-continuum convergence of spectral observables for Mathieu operators",
+        "summary": "We study the continuum limit of density-of-states spectral observables for one-dimensional finite-difference Schrödinger operators with periodic cosine potential. For lattice spacing $\\varepsilon$ with $\\varepsilon^{-1} \\in \\mathbb N$ and the corresponding continuum Mathieu operator, we prove a second-order error bound, uniform on compact energy intervals, for $C^1$ observables with suitable decay of the kernel and its derivative. The proof uses Bloch decompositions, eigenvalue comparison by the min--max principle, and a low-/high-energy splitting. For the free Laplacian, explicit density-of-states formulas yield convergence bounds without assumptions on the derivative, including a sharp logarithmic borderline and a nonzero second-order asymptotic coefficient. Numerical experiments for the free Laplacian and the Mathieu operator confirm the analytical results and probe the sharpness of the decay and regularity hypotheses as well as the scaling with the Lorentzian width.",
+        "url": "http://arxiv.org/abs/2612.18948v1",
+        "date": "2026-12-11",
+        "author": "Lanqi Guo",
+        "type": "Paper"
+      },
+      {
+        "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+        "summary": "We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU. We also include AR, Kalman-filter, $k$-means and momentum baselines. Every model is tuned with the same budget inside a purged quarterly walk-forward over 2019--2022 (development). The frozen protocol is then run once on 2023--2026 (final out-of-sample). Directional skill is small and fragile. Pooled test AUCs lie between 0.49 and 0.54, accuracy is at most 52%, and no model beats a constant forecast in log loss. The best development model, an RBF SVM (AUC 0.539), falls to 0.503 out of sample. Flexible learners reach in-sample AUCs of 0.7--1.0 yet do no better than a ridge logit or a one-variable momentum rule. Diagnostics locate the problem. Out-of-sample AUC is flat in model complexity once trees are averaged, and validation blocks are too noisy for hyperparameter search to help. Most remaining error comes from a drifting share of up-days that no model forecasts. A weak within-quarter ranking signal is nevertheless real: ridge and extra-trees AUCs each exceed 0.5 in 28 of 32 quarters. An expanding training window raises out-of-sample AUC by 0.02--0.03 by fixing the level. The same features predict 1- and 4-hour direction much better (AUC 0.54--0.56, above 0.5 in every quarter), so the learners work and the 24-hour signal is faint. Funding-rate, ETH and open-interest data add nothing. Features from a neural change-point detector trained on simulated breaks add nothing either, as inputs or inside a meta-labeling gate, where they perform like five columns of random noise.",
+        "url": "http://arxiv.org/abs/2612.18797v1",
+        "date": "2026-12-11",
+        "author": "Wirachapong Suwanphibun",
+        "type": "Paper"
+      },
+      {
+        "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+        "summary": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in milliseconds, without compiling or running the kernel. Every accepted kernel is memory-safe and race-free, and it matches its reference bit for bit or within a proved error bound for all inputs that its contract admits. We bootstrap KCert's pass library with 250 kernels from KernelBench, generating a total of 96 verified passes. We show that, with these passes, we generate verified kernels that achieve geometric mean speedups of up to 2.10$\\times$ over PyTorch Eager and 1.42$\\times$ over \\texttt{torch.compile}. Further, extending existing agentic frameworks to search over KCert pass schedules instead of generating CUDA kernels passes held-out correctness checks on all 25 evaluated tasks while reducing LLM API costs by 30--41\\%.",
+        "url": "http://arxiv.org/abs/2612.18795v1",
+        "date": "2026-12-11",
+        "author": "Aananth Venkatesh",
+        "type": "Paper"
+      },
+      {
+        "title": "Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme",
+        "summary": "Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s from DRAM, a level usually associated with server sockets. Bandwidth-bound scientific kernels run well as a result, but dense FP64 linear algebra is limited by arithmetic: even with the matrix units of Arm's Scalable Matrix Extension (SME), the CPU's modeled FP64 ceiling is 1.68 TFLOPS, and Apple's Accelerate library sustains 0.52 TFLOPS in DGEMM at order 8192. The Neural Accelerators that Metal 4 exposes on M5-generation GPUs offer a way past this limit: like other matrix units, they gain more throughput from narrower operands than operand width alone predicts, reaching 60.4 TOPS in INT8, 7.6x the GPU's FP32 vector rate. To turn this integer throughput into FP64, the Ozaki-II scheme reduces an FP64 matrix product to s INT8 matrix products modulo pairwise coprime integers; on large matrices, the encoding and reconstruction around these products cost little in comparison, so effective FP64 throughput approaches 1/s of the INT8 rate. In this paper, we present Metal-Ozaki-FP64, an open-source library built on this path. At s = 16 and order 8192, real DGEMM reaches 3.57 TFLOPS, 95% of this bound, 6.9x Accelerate and 2.1x the CPU's FP64 ceiling. Because arithmetic modulo each modulus is exact, Ozaki-II also admits subcubic algorithms such as Strassen-Winograd and Smirnov, which raise throughput by 13-19% at orders 12k to 16k without changing any output bit. We also provide a three-stage dense linear solver that refines low-precision GPU factorizations in FP64. On well-conditioned systems of order 16k with one right-hand side, it reaches effective rates of 9.1 TFLOPS for LU and 10.9 TFLOPS for Cholesky, 20-23x Accelerate and 10.7-14.0x our SME+NEON CPU solver.",
+        "url": "http://arxiv.org/abs/2612.18788v1",
+        "date": "2026-12-11",
+        "author": "Huanyu Zhang",
+        "type": "Paper"
+      },
+      {
+        "title": "Correction of List-Mode Pulse Heights from Unoptimized Trapezoidal Filtering",
+        "summary": "Industry-standard digitizers apply trapezoidal filters at the firmware level and record only pulse heights and timestamps for each event. This approach enables high throughput at the cost of not recording waveforms. If the pole-zero setting of the trapezoidal filter does not match the preamplifier decay time, every pulse contains an exponential tail that can affect the recorded pulse heights of subsequent pulses. However, the linearity of the trapezoidal filter implies that the pulse height shift is a sum over the earlier pulses of the waveform, weighted by a kernel that depends on the time since each preceding pulse. We show that this kernel can be determined solely from list-mode data as long as an in situ calibration peak is present, and that the kernel can absorb the unknown behavior of the digitizer baseline restorer. We build simulated waveform datasets at 10 kHz and 50 kHz, and show that the resolution approaches that of a properly matched channel. Finally, we apply the technique to data from the Multi-Sampling Ionization Chamber (MUSIC) at the ATLAS accelerator and show that the affected channels have their peak shape and resolution sufficiently restored for discriminating reaction events from unreacted beam events.",
+        "url": "http://arxiv.org/abs/2612.18785v1",
+        "date": "2026-12-11",
+        "author": "Ethan Todd",
+        "type": "Paper"
+      },
+      {
+        "title": "Axilicon: Lean 4 Framework for Multi-Level Hardware Verification",
+        "summary": "A chip reaches tape-out on a checklist: simulation coverage, property checks, an RTL-to-gate equivalence check, a CDC review, timing and layout checks. Each item is a PASS from one tool about one form of the design, and no tool turns the list into one claim that the netlist meets its specification. Axilicon proves that claim in the Lean 4 proof assistant. It runs alongside the open-source LibreLane flow, and its compiler, the Lean Chip Engine, translates Yosys netlists into executable Lean models at the RTL and at the sky130 gate level, with one fixed rule per cell. Where Yosys leaves a value undefined, the model gets a free input, and a cell without an exact rule is refused. Refinement proofs link the levels, so a specification proved for the RTL also holds for every gate netlist that refines it. Each clock and asynchronous reset is a separate event, and a register that samples another clock domain may capture any mix of old and new bits, so a proof about a crossing holds for every way a metastable capture can resolve. Lean's kernel checks every proof, and the SAT steps also trust the Lean compiler. We apply Axilicon to three open-source designs. For a 2x2 systolic multiplier, the whole chain holds: the RTL meets its datasheet, the sky130 gate netlist refines the RTL, and the routed netlist refines the gates. The RTL model of a dual-clock FIFO meets twelve properties written from its documentation, from data order to how late each flag may clear, for every way its synchronizers resolve, and its routed netlist refines its gate netlist. An AXI4-Lite crossbar with 2,244 flip-flops tests how the refinement proofs scale.",
+        "url": "http://arxiv.org/abs/2612.18767v1",
+        "date": "2026-12-11",
+        "author": "Bhuvanesh S Kayarabettu",
+        "type": "Paper"
+      },
+      {
+        "title": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
+        "summary": "Severe data scarcity and high morphological heterogeneity hinder the training of deep learning models for medical imaging. Standard diffusion models rely almost exclusively on additive Gaussian noise; we investigate whether quantum noise, traditionally viewed as an obstacle in current quantum computers, can serve as a physically motivated degradation mechanism for generative synthesis. We introduce a quantum-inspired diffusion model whose forward process simulates a pixelwise single-qubit depolarizing channel, and compare it with a Gaussian baseline on oral cancer images. Because this corruption is discrete, stochastic and pixel-dependent, it lacks a separable additive residual, so standard Gaussian samplers do not apply; we therefore adapt two restoration algorithms from the Cold Diffusion framework for the reverse process. To address data scarcity, both models use the same U-Net backbone, pre-trained on 6,266 general intraoral images and fine-tuned on 517 photographs of oral squamous cell carcinoma from 337 patients. Performance is assessed with Fréchet Inception Distance (FID), Kernel Inception Distance (KID) and CLIP Maximum Mean Discrepancy (CMMD) under bootstrap resampling, complemented by qualitative inspection. The classical model obtains better scores on all three metrics (test FID 199.2 vs. 232.0). Nevertheless, the quantum-inspired model resolves the reverse trajectory and generates structurally coherent and chromatically consistent samples in a real, heterogeneous clinical domain, while requiring fewer reverse-process evaluations (1.85 s vs. 3.8 s per image). Since quantum computers are inherently noisy, this forward process is a natural fit for quantum hardware. These results support depolarizing-channel corruption as a viable degradation mechanism for diffusion-style generation in data-scarce medical imaging.",
+        "url": "http://arxiv.org/abs/2612.18757v1",
+        "date": "2026-12-11",
+        "author": "Ada Nuévalos-Gadea",
+        "type": "Paper"
+      },
+      {
+        "title": "Linear and polynomial kernels for Independent Set Reconfiguration in sparse graphs",
+        "summary": "Given two independent sets of size $k$, viewed as tokens on the vertices of a graph $G$, the Independent Set Reconfiguration problem asks whether it is possible to transform one into the other by moving a token at a time so that the intermediate positions of the tokens always induce an independent set. We investigate the Token Jumping variant, where there are no further restriction on how the tokens move. We consider here the problem under a parameterized complexity lens, using $k$ as a parameter.   Even if FPT algorithms are known for classes as large as $K_{t,t}$-free graphs, very little is known on its kernelization aspects beyond a recent linear kernel on planar graphs due to Bousquet and Cranston. We exhibit a linear kernel on graphs of bounded pathwidth and treewidth, paving the way for designing kernels on classes of graphs excluding some minor. Along the way, we isolate useful intermediate statements (which hold on generic graph classes) allowing us to reprove in a few lines a polynomial kernel on graphs without $K_{t,t}$ as a subgraph, while improving its size to $O(k^{3t})$.",
+        "url": "http://arxiv.org/abs/2612.18743v1",
+        "date": "2026-12-11",
+        "author": "Nicolas Bousquet",
+        "type": "Paper"
+      },
+      {
+        "title": "PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures",
+        "summary": "Cross-platform quantum computing requires both portable circuit construction and consistent interpretation of measurement outcomes. We present PyQuantumKit, an open-source Python framework that combines a platform-neutral intermediate representation, extensible backend adapters, high-level quantum data types and a unified execution interface. It also supports symbolic and numerical circuit verification, and protocol-tagged result normalization reconciles differences in bit order and cloud quantum processors's data formats. We evaluate the framework using exact algebraic checks and five representative workloads: GHZ-state preparation, quantum-kernel estimation, transverse-field Ising model Trotter evolution, $\\mathbb{Z}_2$ lattice gauge theory with matter and quantum integers representation. The evaluation were executed without code modification on 14 processors spanning superconducting, photonic, trapped-ion and neutral-atom architectures across five quantum cloud platforms. By separating scientific programs from backend implementation, PyQuantumKit reduces frontend rewriting and measurement parsing ambiguity and provides a practical basis for reproducible quantum computing experiments.",
+        "url": "http://arxiv.org/abs/2612.18730v1",
+        "date": "2026-12-11",
+        "author": "Peixun Long",
+        "type": "Paper"
+      },
+      {
+        "title": "Pointwise Heat Square Functions: Spectral Filtering and Annular Stability",
+        "summary": "We study the vertical Littlewood--Paley $g$-function of the heat semigroup at the origin for radial initial data of the form $u_0(x)=A(\\log |x|^2)$. For data in the global Gaussian existence class, the pointwise heat evolution reduces to a convolution in logarithmic time. For Schwartz profiles, the square-function energy admits an exact Fourier representation with multiplier \\[   m_d(ξ)=|ξ|^2\\frac{|Γ(d/2-iξ)|^2}{Γ(d/2)^2}. \\] The multiplier behaves as $|ξ|^2$ near zero and decays exponentially at high logarithmic frequencies. Consequently, the square-function seminorm is not equivalent to the homogeneous $\\dot H^1$ seminorm. For profiles constant on logarithmic intervals of fixed length $\\ell>0$, the conjunction of Gaussian admissibility and finiteness of the square function is equivalent to square summability of the jumps between consecutive intervals. The square-function energy is comparable to the squared $\\ell^2$ norm of the jumps, with constants depending only on $d$ and $\\ell$. Necessity follows from a distributional rigidity lemma for the translates of the logarithmic kernel. As $\\ell\\downarrow0$, the optimal lower constant is comparable to $\\ell^{-d}e^{-π^2/\\ell}$, while the optimal upper constant is asymptotic to $\\ell^{-1}$. These estimates quantify the dependence of annular stability on the logarithmic spacing.",
+        "url": "http://arxiv.org/abs/2612.18729v1",
+        "date": "2026-12-11",
+        "author": "Vicente Vergara",
+        "type": "Paper"
+      },
+      {
+        "title": "Mutual Recursion on Values in a First-Order Probabilistic Language",
+        "summary": "In this paper we extend a first-order probabilistic language with mutually recursive definitions. Our goal is to define the semantics of this new construct with a call-by-value evaluation strategy. We propose a new recursion operator that naturally extends the s-finite kernel semantics of Staton (2017). The key idea is that the fixpoint is computed under nested integrals and random variables are thus only sampled once. We prove that a block of mutually recursive equations is equivalent to a sequence of dynamically scheduled let-bindings. We formalize our semantics in Rocq as a conservative extension of the formalization of the s-finite kernel semantics by Affeldt, Cohen, and Saito (2023).",
+        "url": "http://arxiv.org/abs/2612.18722v1",
+        "date": "2026-12-11",
+        "author": "Guillaume Baudart",
+        "type": "Paper"
+      },
+      {
+        "title": "On an Analytical and Numerical Approach to the Identification of Memory Kernels in Thermomechanics",
+        "summary": "In this paper, we discuss an inverse problem for identifying the order $γ$ of a singularity in weakly singular memory kernels in the integro-differential equations of both parabolic and hyperbolic type stated in a spatial bounded domain $Ω\\subset\\mathbb{R}^{n},$ $n\\geq 1$. The particular cases of such problems arise in the linear viscoelasticity and the heat conduction in materials with memory. To prove the global well-posedness of this problem, we propose a unified approach (for both types of equations) based on the explicit formula linking $γ$ with a unique local classical solution ''in average'' of the corresponding direct problems. The existence of more regular solutions and stability estimates are also addressed in the work. Moreover, the proposed method gives rise to a constructive regularized numerical algorithm to reconstruct a singular part of memory kernels, which is effective in the practically important case of discrete noisy measurements. Finally, the performance of this algorithm demonstrated by series numerical tests for one-, two- and three-dimensional domain $Ω$.",
+        "url": "http://arxiv.org/abs/2612.18713v1",
+        "date": "2026-12-11",
+        "author": "Yevgeniya V. Semenova",
+        "type": "Paper"
+      },
+      {
+        "title": "Optimal Classification with Latent Clusters",
+        "summary": "Marker-outcome relationships often vary across latent subpopulations, making a single global measure of classification accuracy misleading. This study proposes a flexible semiparametric elliptical model to capture cluster-specific class effects on markers. We maximize classification accuracy within each cluster, yielding cluster-specific receiver operating characteristic curves. Estimation for the proposed elliptical distributions proceeds in two phases: first, a separation-penalty estimation procedure using the alternating direction method of multipliers optimization identifies preliminary subject-level coefficients and their preliminary cluster assignments; second, nonparametric estimation of the underlying density generator is performed using a bandwidth-adaptive kernel transform. The resulting estimators achieve maximal asymptotic probability of correct assignment and asymptotic semiparametric efficiency under mild regularity conditions. A semiparametric information criterion is then used to select a consistent estimator of the number of clusters. The estimated distributions and clustering are subsequently used to estimate the cluster-specific optimal classifiers and their corresponding measures of classification accuracy. Simulations and applications to biomedical data demonstrate that the proposed method recovers latent structures, improves discriminative power over pooled methods, and provides interpretable cluster-specific decision rules for accurate classification and diagnostic modeling.",
+        "url": "http://arxiv.org/abs/2612.18665v1",
+        "date": "2026-12-11",
+        "author": "Jen-Chieh Teng",
+        "type": "Paper"
+      },
+      {
+        "title": "Multiscale Graph-Spectral Kernel Learning for Small-Sample Multimodal Alzheimer's Disease Classification",
+        "summary": "Gray-matter (GM) and fractional-anisotropy (FA) MRI provide complementary structural information for Alzheimer's disease (AD) classification, yet identifying informative anatomical scales and cross-modal interactions remains challenging in small cohorts. Existing multimodal, graph-based, and Bayesian approaches address multiscale representation, anatomical structure, and relevance learning largely separately. We propose AG-SMKL, an Atlas-Graph Spectral Multiple Kernel Learning framework that represents regional GM and FA on a shared atlas graph, decomposes them into raw, smooth, and residual signals at multiple heat-diffusion scales, constructs unimodal and scale-matched cross-modal kernels, and learns their relevance through Gaussian-process evidence using the full training fold. On OASIS-3 (N = 244), AG-SMKL achieves 82.4% accuracy and 0.891 AUC, the highest mean performance on both metrics among the evaluated methods. Ablations show that evidence-based kernel weighting improves accuracy by approximately 5.7 percentage points over uniform kernel averaging, while the learned relevances consistently concentrate on the coarsest-scale GM residual, highlighting the importance of suppressing broad subject-level variation.",
+        "url": "http://arxiv.org/abs/2612.18662v1",
+        "date": "2026-12-11",
+        "author": "Aidan Chen",
+        "type": "Paper"
+      },
+      {
+        "title": "Every Convex Ternary Sextic Is a Sum of Squares",
+        "summary": "We prove that every convex ternary sextic form over $\\mathbb{R}$ is a sum of squares (SOS); that is, $C_{3,6} \\subseteq Σ_{3,6}$. Together with El Khadir's theorem for quaternary quartics, this resolves both minimal cases of Hilbert's theorem in which nonnegative forms need not be SOS, and shows that convexity enforces an SOS representation strictly beyond the Hilbert regime, even where convex forms fail to be SOS-convex. Our argument combines an exact Hessian polarization identity for sextics with real algebraic topology on the dual cone $Σ_{3,6}^*$. Convexity implies a generalized Cauchy--Schwarz inequality for the $(3,3)$-polarization of a sextic form, yielding a sharp bound along every real cubic-tensor relation. Assuming for contradiction that a convex ternary sextic $f$ is not an SOS, Blekherman's classification of extreme rays of $Σ_{3,6}^*$ produces a separating functional of moment rank seven whose three-dimensional cubic kernel is base-point-free in $\\mathbb{C}\\mathbb{P}^2$. By the Eisenbud--Levine--Khimshiashvili degree formula, the associated sphere map $S^2 \\to S^2$ has topological degree $7$. This forces a critical point that can be perturbed within real cubic maps to create a negative-orientation branch, yielding a transverse nine-point real projective fiber while preserving positivity and separation of the dual functional. Evaluating the perturbed functional at these nine points and combining the resulting positivity condition with the Cayley--Bacharach relation contradicts the polarization inequality for $f$.",
+        "url": "http://arxiv.org/abs/2612.18636v1",
+        "date": "2026-12-11",
+        "author": "Yan Mao",
+        "type": "Paper"
+      },
+      {
+        "title": "A Normalised Kernel Test for Independence",
+        "summary": "Characterising dependence is a central problem in statistics. Kernel-based measures, such as the Hilbert-Schmidt Independence Criterion (HSIC), are particularly powerful for capturing nonlinear dependence through the cross-covariance of functional embeddings. However, the null distribution of HSIC is generally intractable. It's calibration often relies on computationally demanding permutations. In this work, we revisit kernel independence testing from a regression perspective by extending the multivariate Hotelling-Lawley trace statistic to reproducing kernel Hilbert spaces. This formulation naturally leads to a covariance-normalised independence criterion that accounts for both the variability associated with the estimation of the dependence operator and the residual variability of the response embeddings. We use spectral regularisation to introduce a well-defined statistic for which we establish an asymptotic chi-squared null distribution. Specifically we propose a dependence-informed regularisation strategy drawing on principles from kernel partial least squares. This provides finite-dimensional representations of the embedded variables, allowing the nonlinear dependence captured by the test to be visualised and interpreted. We demonstrate the gains in statistical power over HSIC through simulation studies and illustrate the practical benefits of our approach in the analysis of spatial transcriptomics data. Our test outperforms existing methods for identifying spatially variable genes on an independent benchmark.",
+        "url": "http://arxiv.org/abs/2612.18569v1",
+        "date": "2026-12-11",
+        "author": "Lucy Attwood",
+        "type": "Paper"
+      }
+    ]
+  },
+  "Pre-training & Distributed Infrastructure": {
+    "keywords": [
+      "pre-training",
+      "pretraining",
+      "foundation model",
+      "megatron",
+      "deepspeed",
+      "fsdp",
+      "tensor parallel",
+      "pipeline parallel",
+      "sequence parallel",
+      "3d parallelism",
+      "context parallelism",
+      "data parallel",
+      "cluster scheduling",
+      "collective communication",
+      "nccl"
+    ],
+    "items": []
+  },
+  "Post-training, Alignment & RL": {
+    "keywords": [
+      "post-training",
+      "post training",
+      "rlhf",
+      "dpo",
+      "ppo",
+      "grpo",
+      "reinforcement learning from human feedback",
+      "instruction tuning",
+      "sft",
+      "preference optimization",
+      "reasoning models",
+      "distillation",
+      "lora",
+      "qlora"
+    ],
+    "items": [
+      {
+        "title": "VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training",
+        "summary": "An utterance can reproduce the intended words and speaker identity yet sound unnatural. We present VoiceJudge, a family of audio-only reward models for nine perceptual dimensions of Chinese synthesized speech. We construct 90,667 unique audio pairs by comparing candidates generated for the same text and reference voice, both within and across synthesis systems. Each model learns a dimension-specific scalar reward from pairwise preferences. On 3,256 internal naturalness comparisons, VoiceJudge agrees with listeners on 67.35\\% of pairs, with higher accuracy across systems (76.40\\%) than within a system (55.80\\%). On 158 external pairs, it predicts 94 preferences correctly (59.49\\%), compared with 91 for SpeechJudge-GRM, and selects the same utterance on every input-order reversal. In an A/B naturalness test on Qwen3-TTS, the mean listener preference for the model trained with VoiceJudge-guided group relative policy optimization was 59.2\\%, with stronger preferences on difficult phrasing and narrative material. Our model will be open-sourced.",
+        "url": "http://arxiv.org/abs/2612.18832v1",
+        "date": "2026-12-11",
+        "author": "Jingbin Hu",
+        "type": "Paper"
+      }
+    ]
+  }
+}
