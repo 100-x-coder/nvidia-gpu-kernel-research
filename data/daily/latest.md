@@ -1,75 +1,22 @@
-# Automated Research & Kernel Funnel (2026-12-14)
+# Automated Research & Kernel Funnel (2026-12-15)
 
 > Automated daily CI/CD snapshot indexing fresh Pre-training, Post-training, and GPU Kernel Optimizations.
 
 ## Attention & Sequence Kernels
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [SSPICE: A Systematic Skip-Pattern Integrity and Consistency Engine for Data Editing in R](http://arxiv.org/abs/2612.18994v1) | Pierpaolo Massoli | 2026-12-11 | Statistical data editing requires checking recorded values together with the structural dependencies and conditions that determine which fields apply. These req... |
-| [What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models](http://arxiv.org/abs/2612.18990v1) | Matteo Morellini | 2026-12-11 | Vision-language models can base their predictions on the wrong evidence, relying on spurious context rather than class-defining visual features. Post-hoc debias... |
-| [Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models](http://arxiv.org/abs/2612.18988v1) | Mahyar Ghazanfari | 2026-12-11 | Vision-language models (VLMs) keep attending to image tokens while they generate, and many methods prune, amplify, or otherwise manipulate that generation-time ... |
-| [Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2](http://arxiv.org/abs/2612.18975v1) | Vishal Das | 2026-12-11 | Video world models learn rich motion representations, yet linear decodability does not guarantee causal control. We study a frozen V-JEPA 2 encoder on a simplif... |
-| [Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model](http://arxiv.org/abs/2612.18943v1) | Shengming Yin | 2026-12-11 | Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate pre... |
-| [Gray Soliton Lattice Emerging from the Helical State of Rashba Superconductors](http://arxiv.org/abs/2612.18925v1) | Kohei Mukasa | 2026-12-11 | Rashba superconductors under a magnetic field host finite-momentum superconductivity, which has attracted renewed attention as an intrinsic mechanism of the sup... |
-| [Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding](http://arxiv.org/abs/2612.18861v1) | Yuxuan Yao | 2026-12-11 | Modern EEG decoders increasingly exploit complementary temporal, spectral, and spatial representations of neural activity, particularly in motor imagery (MI) EE... |
-| [Uniform Singular Models for the Special Kähler Metric near a Quadratic Differential with a Quadruple Zero](http://arxiv.org/abs/2612.18855v1) | Shuo Wang | 2026-12-11 | In this paper, we study the special Kähler metric on the $\mathrm{SL}_2(\mathbb C)$ Hitchin base over a compact genus-two Riemann surface, restricting attention... |
-| [GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion](http://arxiv.org/abs/2612.18850v1) | Yaqi Yang | 2026-12-11 | Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connected by primary-foreign ke... |
-| [DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning](http://arxiv.org/abs/2612.18829v1) | Chethan Radhakrishna | 2026-12-11 | Deep learning segments cerebral vessels in 7 Tesla (7T) Time-of-Flight Magnetic Resonance Angiography (TOF-MRA) well, but it needs voxel-wise 3D annotations, wh... |
-| [Difference in Task Performance on Sparse Speech Representations](http://arxiv.org/abs/2612.18817v1) | Wenjie Peng | 2026-12-11 | Learning speech representations that are useful for a variety of downstream tasks has received considerable attention, due to the outstanding properties of Self... |
-| [SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning](http://arxiv.org/abs/2612.18798v1) | Karyna Volokhatiuk | 2026-12-11 | In reinforcement learning (RL) from demonstrations, training a policy on a real robot often involves unproductive exploration in parts of the state space. One w... |
-| [Faithful Observation-Grounded 3D Mesh Generation via Latent Forcing](http://arxiv.org/abs/2612.18731v1) | Jonghoon Lee | 2026-12-11 | Recent 3D mesh generators produce visually compelling assets, yet faithfully reconstructing specific objects from real-world observations remains challenging. A... |
-| [AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation](http://arxiv.org/abs/2612.18712v1) | Weiying Zheng | 2026-12-11 | Federated fine-tuning offers a privacy-preserving way to adapt Vision-Language Models (VLMs), but its prohibitive communication overhead remains a pressing chal... |
-| [Pseudofiniteness of Uncountably Categorical Unbounded Unars](http://arxiv.org/abs/2612.18705v1) | A. A. Nuraly | 2026-12-11 | We investigate the pseudofiniteness of complete uncountably categorical theories of unbounded unars. Particular attention is paid to the structure of the homoge... |
-| [Segmento: Flexible In-Context Segmentation of 3D Biomedical Imaging Datasets](http://arxiv.org/abs/2612.18696v1) | Hallee E. Wong | 2026-12-11 | Biomedical scientists routinely image organisms, structures, and pathologies that are not represented in existing datasets or encountered during the training of... |
-| [SLA: Sample- and Layer-Adaptive Acceleration for Multimodal In-Context Learning Models](http://arxiv.org/abs/2612.18674v1) | Wenbo Li | 2026-12-11 | Multimodal in-context learning (M-ICL) enables large vision-language models (LVLMs) to adapt to downstream tasks via a few demonstrations, but its high computat... |
-| [Bibliometric Analysis of Active Disturbance Rejection Control (ADRC)](http://arxiv.org/abs/2612.18641v1) | Rafal Madonski | 2026-12-11 | This study examines the development of active disturbance rejection control (ADRC) research and considers what its changing research focus may signal for techno... |
-| [SQuARe: Robust Study-Level Radiology Models from Any Frozen Volume Encoder](http://arxiv.org/abs/2612.18634v1) | Lucien Auriol-Delpla | 2026-12-11 | A radiologist reads all volumes of an MRI or CT study before reporting its findings, such as a tumour or an infarct. However, most medical foundation encoders p... |
-| [Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps](http://arxiv.org/abs/2612.18631v1) | Hikari Otsuka | 2026-12-11 | Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence... |
-| [Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models](http://arxiv.org/abs/2612.18626v1) | Sriom Chakrabarti | 2026-12-11 | Cypher, Neo4j's graph query language, represents directed paths, variable-length traversals, and topological constraints that differ fundamentally from SQL. Alt... |
-| [Co-Creating Responsible AI for Public Safety: A Mixed-Method Approach Toward Understanding Stakeholder Perceptions](http://arxiv.org/abs/2612.18624v1) | Babak Rahimi Ardabili | 2026-12-11 | Responsible deployment of AI-assisted video surveillance (A$^2$VS) for public safety requires input from community members and frontline users like security per... |
-| [Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs](http://arxiv.org/abs/2612.18616v1) | Berenger Bramas | 2026-12-11 | Long-context LLM decoding is memory-bandwidth bound: each token streams the full KV cache from GPU memory at arithmetic intensity bounded by the GQA ratio G in ... |
-| [Decoding JEPAs in Ultrasound Imaging](http://arxiv.org/abs/2612.18609v1) | Marina Crespo-Aguirre | 2026-12-11 | Ultrasound (US) is a routinely acquired imaging modality in clinical practice, due to its low cost, portability and non-invasive nature. However, US-based clini... |
-| [Stroke-JEPA: Sketching the World One Stroke at a Time](http://arxiv.org/abs/2612.18513v1) | Chaitat Utintu | 2026-12-11 | A photograph records how the world looks. A sketch records how a person builds a picture of it, one stroke at a time, deciding at every moment what to draw next... |
-| [Don't Disconnect, Just Redirect: Rotation-Based Residual Steering for Multi-Instance Image Editing](http://arxiv.org/abs/2612.18495v1) | Jing-Cheng Yang | 2026-12-11 | Multi-instance image editing requires a model to execute several local instructions simultaneously while preventing interference between edits and maintaining v... |
+_No new tracked entries for this section in the latest batch._
 
 ## MoE (Mixture of Experts) & Routing
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification](http://arxiv.org/abs/2612.18876v1) | Xin Tian | 2026-12-11 | Multiple Instance Learning (MIL) is the standard framework for gigapixel whole-slide image (WSI) classification in computational pathology. However, many MIL ag... |
-| [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](http://arxiv.org/abs/2612.18623v1) | Nicholas Casetti | 2026-12-11 | Machine-learned interatomic potentials (MLIPs) enable atomistic simulations at a fraction of the cost of electronic structure calculations, but the growing comp... |
-| [DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection](http://arxiv.org/abs/2612.18621v1) | Chao Dong | 2026-12-11 | Aerial images often contain crowded clusters and isolated tiny objects within the same scene, creating conflicting contextual requirements: dense regions requir... |
-| [ResGate: A Category Firewall for Selectively Serving Abliterated Language Models](http://arxiv.org/abs/2612.18498v1) | Kai Ni | 2026-12-11 | Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models (... |
+_No new tracked entries for this section in the latest batch._
 
 ## GEMM, Tensor Cores & Low-Precision
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](http://arxiv.org/abs/2612.18701v1) | Qingyang Lucas Fang | 2026-12-11 | Modern GPU deep-learning compilers such as TorchInductor and Triton emit PTX intermediate code and delegate final register allocation, instruction scheduling, a... |
-| [κProf: A Lightweight, Fast Microkernel Benchmarking Library with Systematic Overhead Assessment](http://arxiv.org/abs/2612.18536v1) | Prateek Chawla | 2026-12-11 | We introduce $κ$Prof, a lightweight benchmarking library for precise microkernel performance evaluation across architectures, particularly RISC-V. It provides i... |
+_No new tracked entries for this section in the latest batch._
 
 ## Kernel Compilers & DSLs (Triton, TileLang, CUDA)
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset](http://arxiv.org/abs/2612.18964v1) | Sean Hung | 2026-12-11 | In continual learning, a model is trained on a sequence of tasks with the goal of adapting to new tasks while retaining performance on previous ones. When perfo... |
-| [Second-order discrete-to-continuum convergence of spectral observables for Mathieu operators](http://arxiv.org/abs/2612.18948v1) | Lanqi Guo | 2026-12-11 | We study the continuum limit of density-of-states spectral observables for one-dimensional finite-difference Schrödinger operators with periodic cosine potentia... |
-| [What Can Machine Learning Learn About Bitcoin's Next-Day Direction?](http://arxiv.org/abs/2612.18797v1) | Wirachapong Suwanphibun | 2026-12-11 | We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 2... |
-| [KCert: A Verified Optimizing Compiler for GPU Kernels](http://arxiv.org/abs/2612.18795v1) | Aananth Venkatesh | 2026-12-11 | AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only throug... |
-| [Boosting FP64 Linear Algebra on Apple Silicon with GPU Neural Accelerators via the Ozaki-II Scheme](http://arxiv.org/abs/2612.18788v1) | Huanyu Zhang | 2026-12-11 | Apple's Pro and Max chips give their CPUs far more memory bandwidth than most consumer x86 processors: on an Apple M5 Pro, the 18 CPU cores sustain 255 GB/s fro... |
-| [Correction of List-Mode Pulse Heights from Unoptimized Trapezoidal Filtering](http://arxiv.org/abs/2612.18785v1) | Ethan Todd | 2026-12-11 | Industry-standard digitizers apply trapezoidal filters at the firmware level and record only pulse heights and timestamps for each event. This approach enables ... |
-| [Axilicon: Lean 4 Framework for Multi-Level Hardware Verification](http://arxiv.org/abs/2612.18767v1) | Bhuvanesh S Kayarabettu | 2026-12-11 | A chip reaches tape-out on a checklist: simulation coverage, property checks, an RTL-to-gate equivalence check, a CDC review, timing and layout checks. Each ite... |
-| [A diffusion model based on quantum-channel corruption: Application to oral cancer images](http://arxiv.org/abs/2612.18757v1) | Ada Nuévalos-Gadea | 2026-12-11 | Severe data scarcity and high morphological heterogeneity hinder the training of deep learning models for medical imaging. Standard diffusion models rely almost... |
-| [Linear and polynomial kernels for Independent Set Reconfiguration in sparse graphs](http://arxiv.org/abs/2612.18743v1) | Nicolas Bousquet | 2026-12-11 | Given two independent sets of size $k$, viewed as tokens on the vertices of a graph $G$, the Independent Set Reconfiguration problem asks whether it is possible... |
-| [PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures](http://arxiv.org/abs/2612.18730v1) | Peixun Long | 2026-12-11 | Cross-platform quantum computing requires both portable circuit construction and consistent interpretation of measurement outcomes. We present PyQuantumKit, an ... |
-| [Pointwise Heat Square Functions: Spectral Filtering and Annular Stability](http://arxiv.org/abs/2612.18729v1) | Vicente Vergara | 2026-12-11 | We study the vertical Littlewood--Paley $g$-function of the heat semigroup at the origin for radial initial data of the form $u_0(x)=A(\log -x-^2)$. For data in... |
-| [Mutual Recursion on Values in a First-Order Probabilistic Language](http://arxiv.org/abs/2612.18722v1) | Guillaume Baudart | 2026-12-11 | In this paper we extend a first-order probabilistic language with mutually recursive definitions. Our goal is to define the semantics of this new construct with... |
-| [On an Analytical and Numerical Approach to the Identification of Memory Kernels in Thermomechanics](http://arxiv.org/abs/2612.18713v1) | Yevgeniya V. Semenova | 2026-12-11 | In this paper, we discuss an inverse problem for identifying the order $γ$ of a singularity in weakly singular memory kernels in the integro-differential equati... |
-| [Optimal Classification with Latent Clusters](http://arxiv.org/abs/2612.18665v1) | Jen-Chieh Teng | 2026-12-11 | Marker-outcome relationships often vary across latent subpopulations, making a single global measure of classification accuracy misleading. This study proposes ... |
-| [Multiscale Graph-Spectral Kernel Learning for Small-Sample Multimodal Alzheimer's Disease Classification](http://arxiv.org/abs/2612.18662v1) | Aidan Chen | 2026-12-11 | Gray-matter (GM) and fractional-anisotropy (FA) MRI provide complementary structural information for Alzheimer's disease (AD) classification, yet identifying in... |
-| [Every Convex Ternary Sextic Is a Sum of Squares](http://arxiv.org/abs/2612.18636v1) | Yan Mao | 2026-12-11 | We prove that every convex ternary sextic form over $\mathbb{R}$ is a sum of squares (SOS); that is, $C_{3,6} \subseteq Σ_{3,6}$. Together with El Khadir's theo... |
-| [A Normalised Kernel Test for Independence](http://arxiv.org/abs/2612.18569v1) | Lucy Attwood | 2026-12-11 | Characterising dependence is a central problem in statistics. Kernel-based measures, such as the Hilbert-Schmidt Independence Criterion (HSIC), are particularly... |
+_No new tracked entries for this section in the latest batch._
 
 ## Pre-training & Distributed Infrastructure
 
@@ -77,6 +24,4 @@ _No new tracked entries for this section in the latest batch._
 
 ## Post-training, Alignment & RL
 
-| Title / Paper | Author / Source | Date | Key Highlights |
-|---|---|---|---|
-| [VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training](http://arxiv.org/abs/2612.18832v1) | Jingbin Hu | 2026-12-11 | An utterance can reproduce the intended words and speaker identity yet sound unnatural. We present VoiceJudge, a family of audio-only reward models for nine per... |
+_No new tracked entries for this section in the latest batch._
