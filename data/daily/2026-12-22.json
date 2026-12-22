@@ -1,0 +1,522 @@
+{
+  "Attention & Sequence Kernels": {
+    "keywords": [
+      "attention",
+      "flashattention",
+      "flash-attention",
+      "ringattention",
+      "linear attention",
+      "mla",
+      "multi-head latent attention",
+      "kv cache",
+      "paged attention",
+      "vllm",
+      "flashinfer",
+      "context extension",
+      "long-context"
+    ],
+    "items": [
+      {
+        "title": "SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection",
+        "summary": "An object query in a LiDAR detector has an estimated position. How much does it gain by reading features far from that position? We test this question in a reimplementation of Pil- larDETR, replacing dense decoder attention with a window that follows each predicted box and extending encoder attention to finer reso- lutions. On the KITTI grid, a radius of three cells cuts the number of spatial keys per query from 70,308 to 147. Yet median inference time on an NVIDIA A10G rises from 41.7 to 72.1 ms under FP16 autocast. Both attention stages take longer; the encoder accounts for most of the difference. In FP32 the ordering re- verses. Across five window radii, KITTI Mod- erate mAP ranges from 32.5 to 34.6 without a monotonic trend. Learned deformable sam- pling reaches 37.3 mAP at 68.3 ms. Our dense control did not converge under the shared train- ing schedule, so it cannot establish the accuracy cost of restricting attention. The spatial pair count predicts neither the fastest detector nor the best sampling rule on this setup.",
+        "url": "http://arxiv.org/abs/2612.34213v1",
+        "date": "2026-12-21",
+        "author": "Smit Kadvani",
+        "type": "Paper"
+      },
+      {
+        "title": "Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables",
+        "summary": "Many real-world time series forecasting tasks rely on future exogenous variables, which are typically obtained from external forecasting systems and jointly affect the endogenous series over the forecast horizon. Although some existing methods incorporate future exogenous sequences as model inputs, their effects on the endogenous series are not always explicitly modeled. To address this limitation, we propose CorrNet, a novel forecasting method that learns output-level corrections from exogenous series and applies them to endogenous predictions produced by existing forecasting models. This correction-based approach adaptively captures perturbations induced by exogenous signal variations while decoupling them from the intrinsic temporal dependencies of the endogenous series. Specifically, CorrNet first introduces a Gated Corrective Network that selectively activates exogenous signals at each time step and regulates their corrective contributions to endogenous forecasts. The Attentional Variate Aggregator further learns variate-wise attention weights to capture the importance of different exogenous variables. Furthermore, CorrNet employs a Correction-based Loss to guide the learning of corrective terms, thereby promoting accurate corrections across the forecasting horizon. CorrNet is a plug-and-play correction framework that can be readily integrated into existing forecasting models. Extensive experiments across three categories of tasks involving 11 datasets demonstrate that CorrNet achieves state-of-the-art performance and strong generalizability.",
+        "url": "http://arxiv.org/abs/2612.34208v1",
+        "date": "2026-12-21",
+        "author": "Xinhao Wu",
+        "type": "Paper"
+      },
+      {
+        "title": "ContextPainter: Negative Context and Positive Local Modulation for Video Inpainting and Outpainting",
+        "summary": "Recent diffusion-based video painting methods achieve strong generative quality, yet supporting both video inpainting and outpainting within a shared model remains challenging. Outpainting requires strong generative capacity for large missing regions, but this can cause undesired object regeneration in inpainting when the model relies on misleading cues such as residual shadows. Both tasks also suffer from boundary artifacts due to insufficient use of nearby context. In this paper, we propose ContextPainter, a diffusion-based framework that performs both inpainting and outpainting within a single model, which adopts a ControlNet-style conditional branch to preserve the base model prior and incorporate conditional information efficiently. ContextPainter predicts a token-wise Feature Reliability Map to characterize reliable background, unreliable masked regions, and partially reliable shadow regions. Conditioned on this reliability, we apply two complementary self-attention logit modulations: Negative Context Modulation and Positive Local Modulation. Negative Context Modulation suppresses attention from reliable queries to unreliable keys, reducing undesired object regeneration while improving background fidelity. Positive Local Modulation encourages unreliable queries to aggregate reliable evidence from local neighborhoods, improving context consistency around the mask boundary. Experiments demonstrate that ContextPainter achieves state-of-the-art overall performance on both video inpainting and outpainting.",
+        "url": "http://arxiv.org/abs/2612.34197v1",
+        "date": "2026-12-21",
+        "author": "Lina Lei",
+        "type": "Paper"
+      },
+      {
+        "title": "Co-occurring Emotion Prototype Learning for Multi-label Emotion Recognition in Conversation",
+        "summary": "Multi-label Emotion Recognition in Conversation aims to identify multiple emotions expressed in each utterance within a conversation. Existing methods usually treat each emotion as an independent prediction target, paying limited attention to explicit correlations among distinct emotion categories and thus limiting their ability to capture fine-grained relationships in complex multi-emotion expressions. To address this limitation, we propose CEPL, a framework in which each emotion is formulated as a distinct prototype and each utterance representation is aligned with the prototypes of the emotions it expresses. To further address the insufficient modeling of correlations among co-occurring emotions, CEPL dynamically estimates emotion correlations from inner-batch co-occurrence patterns and uses them to guide prototype updating. Experimental results on M3ED, IEMOCAP, and MELD show that CEPL surpasses strong methods, achieving at least average improvements of 2.8% in Macro-F1 and 2.3% in Weighted-F1.",
+        "url": "http://arxiv.org/abs/2612.34190v1",
+        "date": "2026-12-21",
+        "author": "Xinzheng Wang",
+        "type": "Paper"
+      },
+      {
+        "title": "Quadratic generation for general projections of generic canonical curves",
+        "summary": "The non-complete embeddings of algebraic varieties and their syzygies have drawn attention since the 1990s. The research in syzygies of non-complete linear systems may provide examples to help to understand the Eisenbud-Goto conjecture. Moreover, the projection problems themselves are interesting. For example, we could care about the relation between the Betti table of the projected variety and the original one. In this paper, I show that for a generic canonical curve $C\\subset\\PP^{g-1}$ of genus $g\\geq8$, and a generic point $p\\in\\PP^{g-1}$, the projected curve $C'$ of $C$ away from $p$ is cut out by quadrics ideal-theoretically. I will also give the condition on the projection center such that the quadric generation result holds.",
+        "url": "http://arxiv.org/abs/2612.34153v1",
+        "date": "2026-12-21",
+        "author": "Li Li",
+        "type": "Paper"
+      },
+      {
+        "title": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
+        "summary": "Bidirectional diffusion language models repeatedly recompute key-value (KV) states for long prompts during generation, incurring substantial inference cost. Sparse attention and cache reuse reduce this cost; adapting models to these approximate states helps preserve generation quality. We propose REPRISE, which distills a frozen dense teacher into a student using sparse attention and reused caches. Selective replay exploits generation refreshes that overwrite historical generation KV, rebuilding only the cache computations required by selected predictions so later losses train prompt-cache construction. Inference combines sparse prompt attention with separate prompt and generation refresh schedules. We evaluate UltraLLaDA-8B on RULER and LongBench V1/V2. Under shared parallel decoding, REPRISE achieves 5.05$\\times$ and 1.55$\\times$ complete-generation speedups over Dual Cache on RULER 32K and LongBench V1 subsets, respectively, with an 8.59-point RULER score gain. In matched later-block tests with fixed trajectories and identical selected losses, selective replay matches the gradients of activation-checkpointed full-history reconstruction using only 8.7-17.6% of its update time and 22.4-46.6% of its peak GPU memory. REPRISE is available at https://anonymous.4open.science/r/REPRISE-1454/.",
+        "url": "http://arxiv.org/abs/2612.34146v1",
+        "date": "2026-12-21",
+        "author": "Qian Xu",
+        "type": "Paper"
+      },
+      {
+        "title": "Quasi-bound rings in the continuum with photonic time crystals",
+        "summary": "Trapping electromagnetic waves in open systems plays an important role in photonic science and applications. Bound states in the continuum (BICs) provide a powerful route towards this goal. To date,optical implementations have largely relied on elaborately engineered spatial structures, such as photonic crystals (PCs), where isolated nonradiative points in frequency bands support ultrahigh-Q resonances and polarization vortices. Recently, photonic time crystals (PTCs), whose parameters are periodically modulated in time while remaining spatially uniform, have attracted widespread attention. Whether BIC?based wave trapping can exist in PTCs, and what novel phenomena it may exhibit, remain open questions.Here, we reveal a distinct type of BIC in the momentum bands (k-bands) of PTCs, where all modes within a ring-shaped region behave as quasi-BICs. We term this novel state a quasi-bound ring in the continuum (quasi-BRIC). Specifically, continuous rotational symmetry and suitably designed temporal modulation result in a nonradiative ring in the continuum (NRRIC) at a designed Floquet channel. Such an NRRIC acts as a topologically protected domain wall, where wave polarizations exhibit opposite winding directions in two regions of momentum space separated by NRRIC. Moreover, as all k-band modes possess infinite radiation channels with separate frequencies, multiple NRRICs constructed by a well?designed temporal structure in PTC are adopted to suppress radiation of all dominant channels, leading to the realization of quasi-BRICs. All phenomena are validated through full-wave simulations. Our results establish k-band engineering in PTCs as a route to wave trapping and polarization control.",
+        "url": "http://arxiv.org/abs/2612.34145v1",
+        "date": "2026-12-21",
+        "author": "Haoyu Qin",
+        "type": "Paper"
+      },
+      {
+        "title": "FocusMe: Bone-Conduction-Guided Speech Enhancement in Challenging Acoustic Scenarios",
+        "summary": "Recovering a wearer's speech from an air-conduction (AC) mixture requires both suppressing interference and identifying the target speaker, particularly when the interference includes other voices. We propose FocusMe, a causal speech enhancement system that uses synchronized bone-conduction (BC) speech for two complementary purposes: acoustic reconstruction and enrollment-free speaker conditioning. Cross-Attention Feature Fusion retrieves BC information relevant to the AC mixture and adaptively combines the two signals, while a causal extractor supplies frame-level BC speaker representations to the reconstruction network. The system is trained jointly for speech reconstruction and speaker classification. Across 13 test conditions constructed from ABCS and ESMB, FocusMe achieves the best average perceptual quality, intelligibility, and recognition accuracy among the compared systems, reducing mean character error rate from 22.85% for DCCRN to 17.03%. These results demonstrate the effectiveness of jointly exploiting BC speech for acoustic reconstruction and speaker conditioning under severe noise and competing speech.",
+        "url": "http://arxiv.org/abs/2612.34137v1",
+        "date": "2026-12-21",
+        "author": "Xianlong Liu",
+        "type": "Paper"
+      },
+      {
+        "title": "WorldState: Scalable Implicit Memory for Interactive Video World Models",
+        "summary": "Interactive video world models generate videos conditioned on user inputs and camera movements. Long-horizon interaction requires these models to preserve previously generated environments and recover historically consistent content during spatial revisits. Explicit memories either require growing storage and retrieval or rely on potentially inaccurate geometric estimates. Recurrent linear memory offers a compact alternative but suffers from imbalanced frame-wise updates and fixed capacity: spatial normalization weakens erasure relative to writing, while a single state cannot scale with video length, forcing a growing amount of historical information to compete for limited memory capacity. To address these limitations, we propose \\textbf{WorldState}, a scalable implicit memory model built upon a hybrid attention backbone. WorldState decouples memory erasing and writing for fine-grained memory editing and uniformly organizes history into a logarithmically growing set of temporally isolated states. Completed historical states remain subject to channel-wise decay but are excluded from subsequent erasure and writing, preserving separately addressable historical components. Context-aware memory routing further retrieves relevant historical states according to the current generation context. Extensive experiments demonstrate that WorldState substantially improves long-term memory retention and spatial revisit consistency while maintaining scalable long-horizon generation efficiency, enabling high-fidelity and spatially coherent video generation over extended interaction horizons.",
+        "url": "http://arxiv.org/abs/2612.34122v1",
+        "date": "2026-12-21",
+        "author": "Wenbo Nie",
+        "type": "Paper"
+      },
+      {
+        "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+        "summary": "We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips with captions and dense point trajectories, built by screening real videos for motion-produced sounds and generating more clips from real frames. We also introduce DragAV-Bench, a benchmark of 1,000 clips across 200 categories of sounding objects, which measures whether the video follows the trajectories and, without reference audio, whether the sounds follow the motion. Extensive experiments show that DragAV generates video and audio consistent with the specified motion and outperforms existing methods.",
+        "url": "http://arxiv.org/abs/2612.34078v1",
+        "date": "2026-12-21",
+        "author": "Guangzhao Li",
+        "type": "Paper"
+      },
+      {
+        "title": "Unlocking Prefix Sharing in Time Series Foundation Models",
+        "summary": "Time series foundation models (TSFMs) use the same history to draw many sample paths or forecast under different scenarios of future covariates, yet most implementations recompute that history per forecast. Language models avoid this by reusing the key-value (KV) cache of a shared prompt, but such reuse is exact only if the representation of the history does not depend on what differs between forecasts. By tracing this dependency across 14 TSFMs, we find that causal attention is neither necessary nor sufficient for sharing the full history. Sampling generally permits sharing with fixed normalization, whereas future covariates break it wherever the history attends to them. For these models, we mask that attention and let each scenario recompute a short window of recent history, optionally fine-tuning under the mask with the original model as a teacher. Our attention kernel FlashBranch then reads the shared history and each forecast's own tokens in one fused pass. Speedups over independent execution reach $2.9\\times$ for sampling with Chronos-T5 and $23\\times$ for scenario-based forecasting with TimesFM 3.0. Without fine-tuning, Timestral matches full-attention accuracy within 0.7% on 14 long-history tasks at $4.5$--$10.2\\times$ the speed. During training, sharing adds scenarios per history at comparable cost, reducing Chronos-3's simulated counterfactual effect error by 13-15% at equal histories per update. Our framework enables efficient prefix sharing across diverse TSFMs. Code is available at https://github.com/VinciZhu/FlashBranch.",
+        "url": "http://arxiv.org/abs/2612.34053v1",
+        "date": "2026-12-21",
+        "author": "Yunqin Zhu",
+        "type": "Paper"
+      },
+      {
+        "title": "From Observing to Directing: Exploring Human Participation in Human-Agent Deliberation for Opinion Evolution",
+        "summary": "Human-Agent Deliberation has emerged as an interaction paradigm for open-ended tasks, where humans and AI agents iteratively exchange perspectives to evolve their opinions. Yet, human participation is often designed around task-specific needs, with limited understanding of how varying participation shapes human opinion evolution. We conceptualize human participation as the allocation of Procedural and Epistemic Influence and, through a theory-informed scoping review, identify four representative participation modes (i.e., Observer, Intervener, Contributor, Director). We operationalized our framework in a within-subject study (N=36). Results show that greater human participation does not uniformly amplify opinion evolution. Contributor showed the greatest expansion of opinion breadth, whereas Intervener and Director showed greater elaboration of persisting claims. Behavioral analysis and interviews further suggest cognitive ownership and attention allocation as possible underlying mechanisms. We discuss implications for dynamically shifting Procedural and Epistemic Influence in future Human-Agent Deliberation systems.",
+        "url": "http://arxiv.org/abs/2612.34018v1",
+        "date": "2026-12-21",
+        "author": "Haozhong Liu",
+        "type": "Paper"
+      },
+      {
+        "title": "ReFOCUS: Object-Centric Learning and Reframing for Multi-View Object Insertion",
+        "summary": "Reference-guided multi-view object insertion requires preserving object appearance and spatial placement across camera viewpoints. Existing methods can omit inserted objects under large viewpoint changes despite plausible background reconstruction. Through attention analysis, we associate this failure with reduced attention to the edited reference and increased attention to object-free source views. We propose ReFOCUS, which combines foreground--background balanced learning with geometry-aligned object reframing. Balanced learning strengthens foreground supervision, while reframing jointly regenerates object-centered views around a shared 3D location to improve object detail and placement. The method requires neither ground-truth target masks at inference nor per-scene 3D optimization. We also construct uCO3D-SE3D++, comprising 10,582 multi-view insertion samples. Experiments on rendered and real-capture benchmarks show improvements in object persistence and placement. On the 45 SE3D-Wide views at angles of at least 90°, ReFOCUS raises VLM-assessed object presence from 66.7% for Omni-3DEdit to 100%, while achieving a Mask IoU of 0.389 versus 0.129 for the best baseline. For downstream 3D reconstruction on a 42-scene subset, our method achieves an F-score of 0.629, compared with 0.416 for the best baseline.",
+        "url": "http://arxiv.org/abs/2612.33982v1",
+        "date": "2026-12-21",
+        "author": "Chae Yeon Lim",
+        "type": "Paper"
+      },
+      {
+        "title": "A code-agnostic streaming AI decoder for real-time quantum error correction",
+        "summary": "Realizing fault-tolerant quantum computation will require accurate real-time decoders and ongoing code innovation. However, many decoders target just one code family, operate offline, or process every detector even when few events occur. To address these limitations, we introduce the Generalized Sparse Mamba Decoder (GSMD), a neural decoder for real-time streaming across diverse codes. It processes sparse sequences of detection events in linear time, avoiding the quadratic cost of full self-attention. We train its selective state-space models using the circuit's detector error model to capture memory-experiment event correlations. In simulations of 120 syndrome extraction rounds under SI1000 circuit-level noise, the same architecture decodes surface, color, and bivariate bicycle codes at $3.9$ to $18.3~μ\\mathrm{s}$ per round on one NVIDIA GB200 GPU, faster than all matched GPU baselines. GSMD is less accurate than offline TCBP-JOBS, but decodes 2.8x to 90.2x faster. On the surface code, GSMD lowers the logical error rate by up to 68\\% relative to uncorrelated minimum-weight perfect matching and outperforms correlated matching through~$d=7$. On the superdense color code, its mean logical error rate is 67\\% to 85\\% lower than that of Chromobius at~$d=5$ to~$11$. On the~$[[72,12,6]]$ bivariate bicycle code, it achieves 83 times the throughput of sliding-window Relay-BP at a 37\\% higher logical error rate, and with 64 parallel blocks the compute cost falls to $0.24~μ\\mathrm{s}$ per logical qubit per round. On experimental data from Google's Sycamore and Willow processors, three-model ensembles match or outperform tensor-network decoding at~$d=3$ and~$5$ and come within 1\\% of the Libra decoder at~$d=7$ in the~$X$-basis. These results demonstrate that a single sparse architecture with linear attention can decode fundamentally distinct quantum codes with competitive accuracy in real-time.",
+        "url": "http://arxiv.org/abs/2612.33981v1",
+        "date": "2026-12-21",
+        "author": "Samira Sayedsalehi",
+        "type": "Paper"
+      },
+      {
+        "title": "Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN",
+        "summary": "In vision-language navigation (VLN) with vision-language-action (VLA) models, agents must continually make timely decisions under a limited context budget. Existing efficient VLN systems often compress time through sparse frame selection, while visual-token pruning methods reduce within-frame content according to relevance or redundancy. This frame-then-token treatment can allocate capacity to repeated views, exclude transient evidence before token selection, and overlook the asymmetric roles of current perception and historical memory. To address these limitations, we propose \\textbf{Event-Structured Visual Memory Compression}, a training-free framework with two components: \\textbf{Novelty-Guided Event Anchoring} selects event anchor frames from the candidate history to capture key moments whose visual content is not already covered by the current observation and previously selected anchors, and \\textbf{Anchor-Bounded Spatio-Temporal Compression} uses the ordered anchors to delimit intervals in which tokens from every anchor and intermediate frame compete for a shared budget. The method keeps the current observation intact and requires neither action-query attention nor additional vision-encoder passes. On R2R-CE val-unseen, our method improves StreamVLN's success rate by \\(2.72\\) percentage points with \\(62.2\\%\\) fewer visual tokens, reducing profiled refresh FLOPs and refresh latency by \\(64.1\\%\\) and \\(25.4\\%\\), respectively.",
+        "url": "http://arxiv.org/abs/2612.33969v1",
+        "date": "2026-12-21",
+        "author": "Weitao An",
+        "type": "Paper"
+      },
+      {
+        "title": "How Expressive Are Spike-Driven Transformers? An Image-Capped Finite-Trace Analysis",
+        "summary": "We study the expressive power of spike-driven Transformers beyond conventional linear-region counting. Once spiking dynamics map continuous inputs to finite states, downstream Transformer layers need not create new input regions to realize different functions; instead, expressivity depends on how these states can be distinguished and recombined. We formalize this effect through region-combination capacity, which counts the finite interaction traces assignable to fixed LIF-induced input regions as downstream parameters vary. Our analysis reveals two fundamental bottlenecks. First, shared branches cannot assign their global state alphabets independently across tokens, imposing a state-exposure constraint. Second, multiplicative interactions can collapse distinct operand pairs into the same score. Together, these effects yield a two-budget attention envelope $D_{\\mathrm{real}}\\le \\min\\{L_{QK},L_S\\}$, separating branch-side and score-side constraints. We compose these constraints through attention, gated FFNs, residual paths, and depth to obtain a full-network capacity bound. Finite calculations test branch exposure, product distinguishability, the envelope crossover, and tightness. Static profiles diagnose the active budget, while a frozen SDT-V3 recovery study examines product collisions on real data. The resulting framework characterizes how shared branches and multiplicative interactions constrain finite-trace expressivity.",
+        "url": "http://arxiv.org/abs/2612.33955v1",
+        "date": "2026-12-21",
+        "author": "Xinzhe Yuan",
+        "type": "Paper"
+      },
+      {
+        "title": "Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B",
+        "summary": "Speculative decoding speeds up a large language model (LLM) by letting a drafter propose several tokens that the model then verifies in one pass. Uno trains low-rank adapters (LoRA) so that the model drafts its own future tokens without a separate drafter, and it was demonstrated on a dense 8B model with full attention layers. Hybrid models with a mixture of attention and recurrent layers are now widely used. However, their recurrent state breaks the training of Uno, which relies on attention masks. We take Uno-style self-drafting to Qwen3.8-27B, a hybrid model with 48 Gated DeltaNet (GDN) and 16 attention layers. Our hybrid-aware trainer handles the recurrent state of the GDN layers and trains 24 times as fast as a per-block loop. Our serving path in vLLM verifies the GDN layers without storing a state for every drafted token. By training only its adapters, with one pass over 2 billion tokens, our full-depth drafter reaches a higher acceptance length than DFlash2. At the same block size, it commits 13% more tokens per round, because it gets the first draft token right in 98.9% of rounds against 83.1%. To make it cheap to serve, we cut it to half depth with a learned linear map, merge its adapters into the weights and run it in low precision. We call this drafter Uno-Half. On one H200 with one request, greedy decoding and thinking on, Uno-Half is 9.6% faster than DFlash2 as released and 3.6 times as fast as autoregressive (AR) decoding. With more concurrent requests, Uno-Half's lead over DFlash2 as released disappears. Our profile of the draft pass shows why. The 32 layers of Uno-Half read four times as many weights as the 5 layers of DFlash2, and every layer adds a cost beyond reading its weights.",
+        "url": "http://arxiv.org/abs/2612.33910v1",
+        "date": "2026-12-21",
+        "author": "Li Wan",
+        "type": "Paper"
+      },
+      {
+        "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+        "summary": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web apps. On vanished cues, Qwen3-VL-8B names all 100 targets but hits only 2/100 current boxes. Attention masking traces this interference primarily to prefill, where earlier visual keys contaminate current-screen states before decoding. We propose Decoupled Grounding: the same frozen model reads history to identify the target, then grounds the click on the current frame alone. Across seven primary models on vanished cues, it lifts accuracy from 0-16% to 90-97% (zero losses in 700 pairs), and lifts 235B and 397B models from 13% and 47% to 100%. On 167 real moving recordings, history drops an 8B model from 85% to 9%; decoupling restores it to 81% with full history (0% old-slot), approaching GPT-6.3 Astra (83%), Gemini 4 Carbon (86%), and Claude Fable 5.2 (88%) on eight frames. Our findings establish a simple principle for video-stream CUAs: use screen history to decide what to click, and the current screen alone to decide where to click.",
+        "url": "http://arxiv.org/abs/2612.33907v1",
+        "date": "2026-12-21",
+        "author": "Tianyu Ding",
+        "type": "Paper"
+      },
+      {
+        "title": "GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers",
+        "summary": "Feed-forward 3D reconstruction models such as the Visual Geometry Grounded Transformer (VGGT) use a single network to predict camera pose, depth, and point maps. However, their deployment has been constrained by the billion-scale parameter and quadratic complexity. Existing VGGT acceleration methods mainly reduce tokens or sparsify attention entries, while the redundancy and task-dependent roles of complete attention heads remain underexplored. We instead ask whether a frozen visual geometry transformer contains smaller, structurally executable subnetworks specialized for different geometric task sets. To investigate this question, we present GeoPrune, which instruments both frame and global attention with complete-head gates and treats the pretrained model as a frozen parent network of candidate geometric subnetworks. Using dense-model predictions as label-free task teachers, GeoPrune estimates task-aware gate Gauss-Newton matrices and applies shrinkage to preserve useful cross-head interactions while suppressing estimation noise. Given a target head retention ratio, GeoPrune directly selects a fixed-budget subnet through a normalized multi-task objective, producing subnetworks of different sizes without fine-tuning. With 50% of heads retained, GeoPrune outperforms state-of-the-art methods at the corresponding retention setting by 5.93 percentage points on camera pose estimation and improves the point map estimation results by 43.5%. Code will be available after acceptance.",
+        "url": "http://arxiv.org/abs/2612.33895v1",
+        "date": "2026-12-21",
+        "author": "Yipu Zhang",
+        "type": "Paper"
+      },
+      {
+        "title": "Converting Neural Architectures to Clustering Algorithms",
+        "summary": "Neural networks trained by gradient descent and classical clustering algorithms such as K-Means are usually treated as separate worlds: one updates weights by iterative backpropagation, while the other alternates explicit statistical updates. Yet during training, many single-layer neural networks that score inputs by distance or similarity under a soft competition loss are silently performing Expectation-Maximization (EM) via gradient descent. Calling such architectures Neural EM, we present a symbolic conversion procedure that solves their stationarity equations directly to extract the explicit clustering algorithm each network optimizes, and we characterize when a direct update exists. This conversion serves three purposes. First, it explains what familiar layers learn during training: converting unit-norm dot-product attention recovers spherical clustering for keys and kernel regression for values, which we dub K-Attention. Second, it replaces hundreds or thousands of learning-rate-sensitive gradient steps with tuning-free updates that reach the same solutions in far fewer iterations. Third, varying layer geometry, $L_2$ versus $L_1$ loss norms, and weight normalization or InfoMax regularization organizes Soft K-Means and Soft K-Medians alongside new explicit clustering algorithms for lines, subspaces, and hyperplanes: Soft K-Lines, Soft Offset K-Lines, Soft K-Subspaces, Soft K-Planes, and K-Factors. Every conversion rule, solvability boundary, and derived algorithm is verified in Lean 4 and confirmed to machine precision against gradient descent.",
+        "url": "http://arxiv.org/abs/2612.33843v1",
+        "date": "2026-12-21",
+        "author": "Alan Oursland",
+        "type": "Paper"
+      },
+      {
+        "title": "Linear Attention Is Not All You Need: Rethinking Field Memory for Stochastic PDEs",
+        "summary": "Learning solution operators for stochastic partial differential equations (SPDEs) requires capturing the accumulated effects of nonlinear interactions over time. While linear attention enables efficient memory aggregation, instantaneous field associations may fail to capture interactions between consecutive observations. We show that, even under piecewise linear interpolation, such associations overlook a correction term arising from the joint variations of interacting fields. Motivated by this observation, we propose the Physics-guided Segment Memory Operator (PSMO), which constructs memory from temporal segments of physical response fields. PSMO exploits the governing equations to obtain a physics-based approximation and learns the remaining residual through an attention-free memory mechanism. We further establish error bounds, stability estimates, and sufficient conditions for convergence. Across seven SPDEBench configurations, PSMO reduces relative $L^2$ errors by 5.49%--98.80% compared with the strongest available baselines while achieving the shortest training time per epoch on six configurations. These results highlight the importance of explicitly representing evolving physical interactions in stochastic operator learning. More broadly, our work offers a new perspective on memory design for scientific machine learning, suggesting that the physical structure of evolving systems can inform what information should be retained and how it should be represented.",
+        "url": "http://arxiv.org/abs/2612.33829v1",
+        "date": "2026-12-21",
+        "author": "Bingcheng Hu",
+        "type": "Paper"
+      },
+      {
+        "title": "Compressed KV Cache Migration for Low-Latency Edge LLM Handover",
+        "summary": "Edge deployment of large language models (LLMs) at base stations (BSs) enables low-latency token streaming for mobile users, but user mobility triggers service interruptions during inter-BS handover (HO). To resume generation at the target BS after HO, the key-value (KV) cache accumulated during prior inference must be recovered, either by transferring it from the source BS over the backhaul link or by recomputing it locally via prefill. Cache transfer and local prefill can run concurrently on different parts of the context to accelerate cache recovery. Since not all tokens contribute equally to token generation, handover delay can be further reduced through selective KV cache transfer. We therefore introduce importance-aware KV cache compression, in which the source BS selects the entries by its own attention weights. To quantify the impact of compression, we define an eviction error as the fraction of attention mass discarded and minimize the handover delay subject to a tolerance on this error. The resulting optimization problem is solved at the source BS in under 1~ms for each request, with a delay within 0.04% of the optimum. To analyze the optimum, we derive analytical expressions from an approximate model of the eviction error. We evaluate the method on Llama-3.1-8B and Llama-3.1-70B with measured attention scores and delay parameters. For each model, we use the largest tolerance that keeps all five LongBench task categories at 95% or more of the full-cache quality. With 8,192 context tokens and a 50~Gbps backhaul, the handover delay is 3.1x shorter for 8B and 2.4x shorter for 70B than with uncompressed cache-token handover, and 12.9x and 28.7x shorter than with token-based handover.",
+        "url": "http://arxiv.org/abs/2612.33777v1",
+        "date": "2026-12-21",
+        "author": "Seunghun Lee",
+        "type": "Paper"
+      },
+      {
+        "title": "BiSF-Net: A bidirectional skip fusion network with multi-kernel attention decoding for IoMT-integrated thyroid nodule segmentation",
+        "summary": "A teleultrasound service that receives thyroid scans from several clinics must delineate nodules in images acquired under different conditions. We investigate how a change in image source affects segmentation and whether a small set of local annotations can improve transfer. We propose BiSF-Net for the image analysis stage of an Internet of Medical Things workflow in which a remote service returns a nodule mask for clinical review. Two rounds of bidirectional feature exchange combine fine boundary detail with information about surrounding tissue. At each decoder stage, an attention-guided block fuses the responses of three kernel sizes with a learned Choquet integral, and a second learned Choquet integral combines the auxiliary training losses. We evaluated BiSF-Net offline against 13 alternatives on two public thyroid ultrasound datasets. With 4.98 million trainable parameters, BiSF-Net achieved the highest mean Dice score in both comparisons, reaching 0.8659 on the TN3K test set and 0.8368 in five-fold cross-validation on DDTI. The corresponding intersection over union scores were 0.7847 and 0.7423. In a separate transfer experiment, the TN3K-trained model achieved a Dice score of 0.6595 on DDTI. Adaptation using labels from 20% of the DDTI development set raised Dice to 0.7978, and the median average symmetric surface distance fell from 8.42 to 3.76 pixels on the 224x224 evaluation grid. The improvement in both overlap and boundary accuracy supports evaluating a shared model on local scans and assessing the benefit of adaptation before introducing it at a new site.",
+        "url": "http://arxiv.org/abs/2612.33770v1",
+        "date": "2026-12-21",
+        "author": "Mehreen Kanwal",
+        "type": "Paper"
+      },
+      {
+        "title": "SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee",
+        "summary": "Video diffusion transformers spend a large share of their inference compute on self-attention. Training-free block-sparse attention cuts this cost by computing only a few key blocks for each block of queries (a row). We show that the methods that reach high sparsity share a knee, that is, an abrupt failure mode. The fidelity of generated videos degrades slowly up to about 94% sparsity and then deteriorates sharply. We trace the knee to two causes: rows that are left with almost no exactly computed key blocks, and blocks that are skipped and dropped instead of being approximated. We find that while calibrated and adaptive budgets do not fix this knee, a uniform per-row budget with approximated skipped blocks removes the knee. With this motivation, we introduce SPADE, which approximates each skipped block with a query-anchored summary. The summaries also improve other block selections that give every row a minimum budget. As the sparsity at which a video breaks varies from prompt to prompt, SPADE also optionally certifies each attention call from exact attention on a few sampled queries and raises the budget of calls that fail the check. On VBench prompts and at 12 sparsity levels from 80% to 99%, SPADE lowers LPIPS by up to 71% relative to the baselines and by up to 19% relative to the uniform budget. At 97% sparsity, SPADE breaks no video, while 69-79% of the baseline videos are broken (LPIPS above 0.5). Further, we provide a CUDA kernel that computes a SPADE attention call up to 27x faster than dense attention and up to 2.1x faster than a baseline's reference kernel at equal sparsity.",
+        "url": "http://arxiv.org/abs/2612.33740v1",
+        "date": "2026-12-20",
+        "author": "Debopam Sanyal",
+        "type": "Paper"
+      },
+      {
+        "title": "How Language Models Combine Multiple Binding Mechanisms",
+        "summary": "Language models must bind entities together in context to later retrieve relevant information, for example when remembering which city a person lives in. Prior work has established three mechanisms (positional, lexical, and reflexive) that models use for this retrieval, but left open where the underlying binding signals are stored and how they are combined into an answer. In this work, we isolate the low-rank subspaces of the final token residual stream used by each mechanism and show that they can be individually manipulated. Further, by decomposing the attention of retrieval heads into per-subspace contributions, we show that the same heads read all three subspaces, each directing attention to its mechanism's target, with interventions on individual subspaces selectively redirecting attention and the model's final output. Finally, we examine the subspaces themselves: the positional subspace primarily encodes fact order, while the lexical and reflexive mechanisms share a semantic identity channel. Taken together, these findings show how known retrieval heuristics are represented and combined. More broadly, the work provides insight into how redundant mechanisms are implemented and reconciled within language models.",
+        "url": "http://arxiv.org/abs/2612.33725v1",
+        "date": "2026-12-20",
+        "author": "Melissa Wessel",
+        "type": "Paper"
+      },
+      {
+        "title": "Cut Where Tokens Conflict, Keep What Will Be Read:Learned First-Stage KV Compression for Sparse Attention",
+        "summary": "Compressed sparse attention first compresses the key-value cache into fewer entries and then reads only the entries a query needs; the second stage can only retrieve what the first preserved, yet the first stage usually pools tokens at a fixed stride. We study first-stage compression of a frozen model under an exact entry budget, applied causally while the text is read and without knowing the question. Our method places run borders where merging would mix tokens with conflicting keys and values, sharing the budget across layers and heads by marginal gain; keeps half of the budget as exact tokens chosen by a write-time scorer that uses the token's hidden state and the attention it has already received inside the exact window; and merges the rest with a merger retrained for each layout, also for every control. On Qwen3-8B and Llama-3.1-8B at 8x compression, in confirmations frozen before their data existed and judged once, it beats a DMC-style control, the KVzap scorer and an NCA-style layout on next-token fidelity (KL 35-71% lower) and short-fact recall (+5 to +22 points), with task scores never significantly lower. With the exact tokens held fixed, our borders beat equal-length runs and GraceKV-style borders. The advantage grows at 16x and holds for a second seed; at 16K-32K tokens the fidelity advantage persists. We report the full development history, including a rule change and negative results.",
+        "url": "http://arxiv.org/abs/2612.33628v1",
+        "date": "2026-12-20",
+        "author": "Yanxi Xu",
+        "type": "Paper"
+      }
+    ]
+  },
+  "MoE (Mixture of Experts) & Routing": {
+    "keywords": [
+      "moe",
+      "mixture of experts",
+      "mixture-of-experts",
+      "expert routing",
+      "switch transformer",
+      "deepseek-v2",
+      "deepseek-v3",
+      "token dispatch",
+      "ep parallelism",
+      "expert parallelism",
+      "fused moe"
+    ],
+    "items": [
+      {
+        "title": "FeatureCam: Function-Preserving Safety Feature Camouflage Against Adaptive Neuron Pruning in Mixture-of-Experts LLMs",
+        "summary": "Open-weight Mixture-of-Experts (MoE) models can concentrate safety behavior in a small set of neurons within a few experts. GateBreaker-style attacks exploit this concentration: they localize safety neurons by their coordinates in the released weights and prune them, sharply increasing the rate at which the model complies with harmful requests while leaving its general capability intact. Existing safeguards leave the enabling assumption untouched, since alignment training stores refusal behavior in the very coordinates the attacker prunes and external guardrails are often stripped from released weights. Our starting point is an observation about representation: a neuron index is not intrinsic to the expert function, but a coordinate label in one particular post-activation basis, and for a gated expert this basis can be changed without changing what the expert computes. We present FeatureCam, to our knowledge the first training-free, function-preserving defense against coordinate-level localization and pruning of MoE safety neurons. FeatureCam reads the attacker's own localization signal and applies a safety-guided orthogonal change of basis after the expert activation, folding the inverse into the down projection, so that the released expert reproduces the original output in exact arithmetic while the coordinates a post-activation localizer would score as safety-bearing are dispersed across the released representation. The defense is a one-time, per-expert edit that changes neither routing nor the model's behavior, and it uses the attacker's own scoring signal to decide where to spread the safety coordinates.",
+        "url": "http://arxiv.org/abs/2612.34079v1",
+        "date": "2026-12-21",
+        "author": "Gong Cheng",
+        "type": "Paper"
+      },
+      {
+        "title": "Shared Maps, Thin Veneers, and Pinpoint Switches: The Internal Geometry of Meaning, Alignment, and Surgical Control in Language Models",
+        "summary": "Why do independently trained language models converge on shared internal maps of human concepts while refusing to share neurons, steering vectors, or key--value (KV) caches---and why can safety alignment be peeled away through barely one percent of coordinates while single parameters at boundaries act as sharp switches? We show that three geometric regimes coexist inside one transformer residual stream. In the bulk interior, capacity optimization packs unrelated concepts orthogonally, preserving pairwise angles up to $O(H)$ across laboratories while keeping coordinate axes private and diluting single-neuron edits across parallel channels. Within each checkpoint's private basis, safety and censorship act as a thin low-rank routing veneer rather than a structural rewrite. At decision boundaries---Mixture-of-Experts (MoE) routers, nonlinear gates, and multi-constraint entity intersections---weight columns align with hyperplane normals to form localized pinpoint switches.",
+        "url": "http://arxiv.org/abs/2612.33897v1",
+        "date": "2026-12-21",
+        "author": "Jioh Jung",
+        "type": "Paper"
+      }
+    ]
+  },
+  "GEMM, Tensor Cores & Low-Precision": {
+    "keywords": [
+      "gemm",
+      "matmul",
+      "matrix multiplication",
+      "tensor core",
+      "wgmma",
+      "cutlass",
+      "cute",
+      "fp8",
+      "fp4",
+      "nvfp4",
+      "mxfp4",
+      "mxfp8",
+      "quantization",
+      "awq",
+      "gptq",
+      "bitsandbytes",
+      "block scaling",
+      "sm90",
+      "sm100"
+    ],
+    "items": [
+      {
+        "title": "INT4 Is All You Need: A Unified Theory of Computing",
+        "summary": "Modern computing hardware pays a compounding precision-heterogeneity tax across rigid IEEE-754 floating-point islands (FP64, FP32, TF32, FP16, BF16, FP8, FP4) while leaving intermediate precisions unaddressable and inheriting non-associative floating-point drift. Starting from a first-principles study of 4B-704GB large language models (LLMs), this working monograph establishes that a single homogeneous signed 4-bit integer atom (INT4 in [-8,+7]), paired with carry-rounded Radix-16 positional bit-plane slicing, exact fixed-point integer superaccumulation, scalable addressable memory, and a 1-bit feedback wire, serves as a composable universal arithmetic building block across LLM inference, integer-reduced training and zero-drift RLVR/GRPO, arbitrary-precision super-FP64/FP128 scientific computing, elementary transcendental arithmetic, universal function approximation, bit-plane networking (BP-Net/PET-BP-Net), zero-state dark-silicon allocation, coupling-strength bit-plane decoupling, beyond-Softmax sparse variational attention, and Turing-complete control flow -- while optimal bit-width, end-to-end throughput, and system energy remain workload- and implementation-dependent. We separate formal theorems with complete proofs and explicit validity boundaries from hardware measurements on NVIDIA H20, Kunlunxin P800, x86_64 AVX-512, and Apple Silicon. Open-source reproduction code and an interactive demonstration are available at https://github.com/z2512690268/allint4_kit and archived at Zenodo DOI 10.5281/zenodo.25429718.",
+        "url": "http://arxiv.org/abs/2612.34098v1",
+        "date": "2026-12-21",
+        "author": "Keyao Zhang",
+        "type": "Paper"
+      },
+      {
+        "title": "Fast and Accurate 2:4 Pruning with Per-Block Column Permutations",
+        "summary": "Semi-structured 2:4 sparsity is the only weight-sparsity pattern that GPUs accelerate across both prefill and decoding, but pruning a large language model to 2:4 loses far more accuracy than 50\\% unstructured pruning. This loss comes from collisions where multiple important weights fall into the same group of four. Existing channel-permutation methods reduce these collisions, but they share a single permutation across the entire weight matrix. We introduce \\textbf{block-permuted 2:4} (\\method{}), which divides each weight matrix into blocks of $H = 64$ rows and gives every block its own column permutation. Standard 2:4 kernels cannot apply a different permutation to each block of rows and applying the permutations outside the kernel adds runtime overhead, so we co-design the \\method{} format with custom sparse tensor core kernels for Ampere and Blackwell GPUs that eliminate most of this overhead. On Llama-2-7B and Llama-3.1-8B, training-free \\method{} achieves lower perplexity and higher zero-shot accuracy than every training-free 2:4 method and learned per-matrix permutation, lowering Llama-2-7B WikiText-2 perplexity from 9.9--12.1 to 7.9 compared with 6.8 for unstructured pruning. Its advantage over per-matrix permutations persists through 200M tokens of recovery fine-tuning, and within 10M tokens it surpasses MaskLLM's learned mask. End to end on Llama-2-7B, our fp16 kernels run prefill from 2048 tokens at 95--98\\% of NVIDIA cuSPARSELt's speed (1.30--1.39$\\times$ faster than dense) and decode at 0.94--1.08$\\times$ cuSPARSELt (1.27--1.59$\\times$ faster than dense), while our fp8 kernels on Blackwell match or exceed cuSPARSELt.",
+        "url": "http://arxiv.org/abs/2612.33774v1",
+        "date": "2026-12-21",
+        "author": "Zitong Li",
+        "type": "Paper"
+      }
+    ]
+  },
+  "Kernel Compilers & DSLs (Triton, TileLang, CUDA)": {
+    "keywords": [
+      "triton",
+      "tilelang",
+      "thunderkittens",
+      "cutedsl",
+      "tvm",
+      "halide",
+      "autotuning",
+      "kernel generation",
+      "cuda optimization",
+      "warp specialization",
+      "tma",
+      "tensor memory accelerator"
+    ],
+    "items": [
+      {
+        "title": "Variational Inequalities for Rough Bilinear Singular Integrals",
+        "summary": "We establish $q$-variational inequalities for bilinear homogeneous singular integrals with mean-zero angular kernels $Ω\\in L\\log L(\\mathbb S^{2n-1})$ for every $q>2$. Our estimates hold throughout the full Banach range $1<r_1,r_2<\\infty$ and $1\\leq r<\\infty$ with $1/r=1/r_1+1/r_2$. The proof relies on a low- and high-frequency decomposition, combined with vector-valued estimates for bilinear averages, bilinear multiplier estimates, and an angular decomposition of $Ω$.",
+        "url": "http://arxiv.org/abs/2612.34240v1",
+        "date": "2026-12-21",
+        "author": "Yunan Zeng",
+        "type": "Paper"
+      },
+      {
+        "title": "Global Well-Posedness of Semilinear Fractional Hermite Heat Equations in Marcinkiewicz Spaces",
+        "summary": "In this paper, we investigate the Cauchy problem for a semilinear heat equation driven by the fractional Hermite operator \\[ \\mathcal{H}^β:=(-Δ+|x|^2)^β, \\qquad β\\in(0,1], \\] with a power-type nonlinearity, given by \\[ \\partial_t u+\\mathcal{H}^βu=|u|^{m-1}u, \\quad (t,x)\\in(0,\\infty)\\times\\mathbb{R}^d,\\, m>1. \\] We develop a well-posedness theory for initial data in critical Marcinkiewicz spaces \\(L^{(p,\\infty)}(\\mathbb{R}^d)\\), where \\( p=\\frac{d}{2β}(m-1), \\) for every power $m$ above the Fujita exponent $1+\\frac{2β}{d}$, thereby accommodating singular profiles outside the corresponding Lebesgue spaces. The main tool is a family of sharp smoothing estimates for the fractional Hermite semigroup on Lorentz spaces, which we obtain from interpolation theory and a comparison with the fractional heat kernel. Under an additional condition on $m$, a Yamazaki-type inequality derived from these estimates yields uniqueness in a larger class and continuous dependence on the initial data.   Furthermore, we discuss the regularity and decay properties of solutions. We also show that the solutions preserve nonnegativity and symmetry of the initial data. Finally, we prove that small solutions decay exponentially in time at the optimal rate given by the bottom of the spectrum of $\\mathcal H^β$; this is an effect of the confining potential which has no counterpart for the fractional Laplacian.",
+        "url": "http://arxiv.org/abs/2612.34166v1",
+        "date": "2026-12-21",
+        "author": "Vishvesh Kumar",
+        "type": "Paper"
+      },
+      {
+        "title": "Three-Loop Tripole Correlations in the Soft Anomalous Dimension of Massive Partons",
+        "summary": "We determine the complete three-loop tripole contribution to the soft anomalous dimension for three massive partons in QCD and $\\mathcal{N}=4$ super Yang-Mills theory. The two results differ only by a constant multiplying the two-loop tripole and coincide when the coupling is defined through the lightlike cusp anomalous dimension. All weight-five polylogarithmic contributions are inherited from locally supersymmetric Wilson lines, as shown in our companion paper. The antisymmetric tripole can be reconstructed from its single-lightlike limit and the massive cusp anomalous dimension, whereas the symmetric tripole requires a twofold integral with a K3 kernel. For two massive partons, we obtain a closed-form result in terms of ordinary and elliptic multiple polylogarithms and show that the elliptic contribution survives color conservation in $Q\\bar{Q}g$ amplitudes.",
+        "url": "http://arxiv.org/abs/2612.34121v1",
+        "date": "2026-12-21",
+        "author": "Cong-Hao Qin",
+        "type": "Paper"
+      },
+      {
+        "title": "Quantum linear solvers for the Poisson equation: from query counts to Toffoli costs of a physical observable",
+        "summary": "Quantum linear-system algorithms are usually compared by the queries needed to prepare a solution state, which says little about the cost of computing a physical quantity. We benchmark three solvers with optimal query scaling (the discrete adiabatic quantum walk of Costa et al., Dalzell's kernel-reflection shortcut, and the Low--Su block-preconditioned QSVT solver) on finite-difference Poisson problems, and cost them end to end in logical Toffoli gates. At matched solution-state accuracy, the walk uses the fewest matrix queries on the one- and two-dimensional grids where all three were benchmarked. For $m$ points per axis, our Laplacian block encoding costs $O(\\log m)$ Toffolis per call. We bound the query cost of estimating a signed spatial average, including amplitude estimation and recovery of the solution norm. We also introduce a local box preconditioner and prove $κ_2(P_R)\\leq C[(m+1)/(R+1)]^2$ for radius $R$. At $R=3$ it reduces the queries per signed whole-cube average by a factor of $17.8$ on the $8^3$ grid. The more expensive matrix oracle cancels this saving for left preconditioning; only a symmetry-compressed right-preconditioned form lowers the Toffoli count, by about a factor of two on the $16^2$ grid. When both quantum and classical costs are projected under grid refinement, the crossovers with conjugate-gradient methods occur only at runtimes of days or longer per average, even under optimistic hardware assumptions.",
+        "url": "http://arxiv.org/abs/2612.34074v1",
+        "date": "2026-12-21",
+        "author": "Pedro C. S. Costa",
+        "type": "Paper"
+      },
+      {
+        "title": "A GPU Sparse LU Solver for Small Sparse Matrices",
+        "summary": "Solving sparse linear systems is often the runtime bottleneck of scientific and engineering applications. Many applications repeatedly solve linear systems whose values change but whose sparsity pattern stays the same. For such systems, the analysis can be performed once and reused, and independent systems can be solved together as a batch on the GPU. For matrices with few nonzeros, however, the sparse linear solve remains the bottleneck even on GPUs. Each elimination step performs little computation, which makes factorization memory-bound, and in multifrontal LU the number of fronts that can be processed independently varies widely across assembly-tree levels. On such matrices, cuDSS, a state-of-the-art GPU sparse direct solver, hides memory latency poorly and reaches only 4.9% of the DRAM-bandwidth bound even at a batch size of 1024. We design a GPU multifrontal sparse LU solver for small sparse matrices with a fixed sparsity pattern. The solver splits a warp to process several fronts at once and shortens the assembly tree to expose more independent fronts per level. At each level, it selects a kernel based on the front size, the number of fronts, and the batch size, balancing task parallelism across fronts and data parallelism within a front. On matrices from eight public power networks, its factorization reached 54% of the DRAM-bandwidth bound at a batch size of 1024. At a batch size of 256, its factorization and triangular solve were $13.38\\times$ and $9.13\\times$ faster than those of cuDSS, respectively. It was also faster than cuDSS on 27 of 30 general sparse matrices from SuiteSparse.",
+        "url": "http://arxiv.org/abs/2612.34057v1",
+        "date": "2026-12-21",
+        "author": "Seungwoo Lee",
+        "type": "Paper"
+      },
+      {
+        "title": "Nearfield evaluation of BEM potentials",
+        "summary": "Boundary element potentials become difficult to evaluate when targets approach the surface, as the kernel becomes nearly singular and standard quadrature rules lose accuracy. We present a simple nearfield evaluation scheme for single and double layer potentials of Laplace and Helmholtz operators on curved high-order boundary elements in three dimensions. The method combines an analytic treatment of the leading singular contribution with standard Duffy quadrature for the remainder. This reduces the singularity of the integrands by one order, with bounds independent of the target distance. At the same time, the method is straightforward to implement: existing Gaussian and Duffy quadrature routines can be retained, with only a small set of analytic formulas required for the additional contribution. Numerical experiments in a BEM postprocessing setting show accurate evaluation for targets very close to the surface, where standard Gaussian and plain Duffy quadrature fail. A separate double layer jump experiment isolates the more singular potential and confirms the predicted nearfield behaviour. The method remains effective also for increasing wavenumbers, with small representation errors up to \\k{appa}= 50.",
+        "url": "http://arxiv.org/abs/2612.34051v1",
+        "date": "2026-12-21",
+        "author": "Rafael Dorigo",
+        "type": "Paper"
+      },
+      {
+        "title": "Multi-GPU Acceleration of Large-Scale T-Count Optimization",
+        "summary": "Algebraic T-count optimization can itself become a substantial classical workload for large fault-tolerant quantum circuits. Third-order homogeneous polynomial elimination (TOHPE), for example, repeatedly constructs and reduces a binary constraint matrix and aggregates transformations generated from a quadratic number of parity-table column pairs. We present a distributed multi-GPU implementation of TOHPE that handles these two workloads separately. The constraint matrix is constructed directly in a block-cyclic GPU layout, and the GF(2) nullspace solver combines chunk-wise forward elimination with batched, bit-packed collectives for reduced-row-echelon-form generation. Candidate selection avoids materializing candidate vectors: it regenerates them from column indices, assigns equivalent vectors to the same hash-owned subset, and bounds memory use by processing subsets independently. We evaluate the implementation on an NVIDIA GB200 NVL72 system using a GF}(2^{256}) multiplier whose initial parity table contains 458752 columns. Because changing the GPU count changes the sequence of TOHPE updates, we compare per-iteration timings over the 117 iterations shared by all configurations. Scaling from 4 to 16 GPUs reduces the mean iteration time from 84.45~s to 35.80~s, a 2.36 speedup; the nullspace solver and candidate-selection kernel achieve 2.56 and 1.78 speedups, respectively. The measurements also expose two limits. In forward elimination each GPU still receives roughly the entire constraint matrix, and candidate selection replicates the quadratic pair scan on every GPU. Thus, distribution makes this large instance tractable while identifying the communication and redundant computation that must be removed for further scaling.",
+        "url": "http://arxiv.org/abs/2612.34038v1",
+        "date": "2026-12-21",
+        "author": "Kento Ueda",
+        "type": "Paper"
+      },
+      {
+        "title": "Optimal Variance Swaps",
+        "summary": "This paper develops a nonparametric estimator of the generalized variance swap with maximal Sharpe ratio. A single convex contract function sets both the weights of the replicating option strip and the delta hedge in the forward, so that the data determine where variance exposure accrues. The investment problem is a projection of the unit payoff onto the closed convex cone of attainable swap payoffs. We estimate the contract function in a reproducing kernel Hilbert space and derive finite-sample bounds under temporal dependence. The estimated payoff and its Sharpe ratio are consistent, even if no contract function attains the optimum and convexity is imposed on a finite grid. In S&P 500 index options from 1997 to 2023, the gains accrue to the buyer of variance, and the monthly long contract earns an annualized out-of-sample Sharpe ratio of 0.81, against -0.41 for the VIX contract.",
+        "url": "http://arxiv.org/abs/2612.33918v1",
+        "date": "2026-12-21",
+        "author": "Emanuele Luzzi",
+        "type": "Paper"
+      },
+      {
+        "title": "On a conjecture of Orlov",
+        "summary": "A conjecture of Orlov asserts that for any Fourier--Mukai equivalence between smooth projective varieties, after twisting the kernel by line bundles from two factors, the middle component of its Mukai vector induces an isomorphism of rational Chow motives. We prove that this conjecture holds for surfaces and construct a counterexample for every dimension at least three.",
+        "url": "http://arxiv.org/abs/2612.33890v1",
+        "date": "2026-12-21",
+        "author": "Shihao Ma",
+        "type": "Paper"
+      },
+      {
+        "title": "MedDriftWM: One-Step Medical World Models via Multi-Positive Drifting for Treatment Planning",
+        "summary": "Choosing a cancer treatment means comparing how a tumor would evolve under each option, yet a retrospective cohort records only one treatment and one follow-up scan per patient. Medical world models tackle this by generating treatment-conditioned follow-up images and scoring them for outcome, but current models rely on multi-step diffusion, so each simulated follow-up costs tens to hundreds of network evaluations, limiting how many treatments a planner can try. We present MedDriftWM, an action-conditioned 3D medical world model trained with generative modeling via drifting, which simulates a follow-up scan in one forward pass. Drifting estimates its training field from many data samples per condition, but in a world model each condition is observed once, so prior drifting world models use a single positive. We show this gives sample spread that carries no information about the true response spread, which makes risk-aware planning ill-posed. We therefore borrow, for the tumor-change feature of each sample, the responses of comparable patients who received the same treatment, weighted by a kernel on their histories; its equilibrium is a Nadaraya-Watson estimate of the conditional response law, with an explicit bias-variance trade-off. We characterize the bias of null-sample accentuation at the correct answer and give a planning regret bound in which one-step generation shrinks the Monte Carlo term by $\\sqrt{T}$ at equal compute, where $T$ is the number of diffusion steps. On HCC-TACE-Seg and MU-Glioma-Post, MedDriftWM gives the lowest tumor error at the cost of a deterministic network (15-47x faster than latent diffusion), the most stable multi-visit rollouts, the best energy score of the response distribution, and the expected lipiodol difference between TACE regimens; on a semi-synthetic benchmark with known counterfactuals, it has the lowest counterfactual error and planning regret.",
+        "url": "http://arxiv.org/abs/2612.33778v1",
+        "date": "2026-12-21",
+        "author": "Md Rifat Ur Rahman",
+        "type": "Paper"
+      },
+      {
+        "title": "ePass: Verifier-Cooperative Rewriting and Runtime Enforcement for eBPF Programs",
+        "summary": "eBPF has emerged as the de facto solution for kernel extensibility by combining dynamically loaded programs with a static verifier that proves each program safe before it runs. Yet the verifier's analysis is imprecise, and it rejects many valid programs. Its decision also depends on the compiler and the kernel version, so a working program can fail to load after a benign change to either. Static verification also leaves safety gaps: some properties are inherently dynamic, and a verifier bug lets an unsafe program run with kernel privilege. We propose verifier-cooperative transformation, which keeps the verifier as the gatekeeper, rewrites a program's bytecode so that the verifier accepts it without a source change, and adds run-time enforcement where static reasoning is insufficient. We realize this approach in ePass, a compiler library that lifts eBPF bytecode to a lightweight SSA-based IR, applies modular passes that we model and prove correct in Lean 4, and uses the verifier's existing outputs as feedback. By default, the loader links ePass and the kernel is unmodified. ePass can also be built into the kernel, where an administrator forces passes on every program that any loader submits. On Linux 6.12, ePass repairs 182 of 317 falsely rejected programs without inserting checks, repairs every complexity breakage of the tracexec tool that we reproduce, and runs programs that use the BPF arena, a program-managed heap, on kernels without it. Without inserting checks, ePass loads none of 191 buggy programs. ePass mitigates 28 known eBPF vulnerabilities, and its enforcement passes add 0.5% on average to system-call and file-system benchmarks with Falco's probe attached. ePass is available at https://github.com/OrderLab/ePass.",
+        "url": "http://arxiv.org/abs/2612.33756v1",
+        "date": "2026-12-20",
+        "author": "Yiming Xiang",
+        "type": "Paper"
+      },
+      {
+        "title": "Counterexamples to the Artinian Berger conjecture in characteristic zero",
+        "summary": "Let $k$ be a field of characteristic zero. We construct a finite local $k$-algebra $A$ whose maximal ideal is not principal and an embedding of $A$ in a finite product $B$ of copies of $k[t]/(t^{32})$ for which $\\Om A\\to\\Om B$ is injective. This disproves the Artinian Berger conjecture of Cortiñas, Geller and Weibel. The construction separates two issues. An interpolation theorem for cubic polynomials bounds the dimension of $\\Om A$. Higher coefficients in the parametrizations then detect every class modulo exact forms. An explicit flat family shows how the common kernel of all principal ideal tests can change while the dimension of the differential module stays constant. Finally we prove injectivity at every higher truncation order. This yields an integral affine curve with a singular point and torsion-free differentials. Its normalization is the affine line and the singularity has many smooth branches.",
+        "url": "http://arxiv.org/abs/2612.33754v1",
+        "date": "2026-12-20",
+        "author": "Yubin Gao",
+        "type": "Paper"
+      },
+      {
+        "title": "Why Autotuning Matters: Exploring GPU Thread Block Sizes and MPI Domain Decomposition for Stencil Applications Using OPS",
+        "summary": "Large-scale structured-mesh stencil applications can run for hours or days on HPC GPU platforms, making launch-configuration   choices important. OPS enables high-level stencil codes to target multiple GPU architectures, but its GPU backends rely on a   default or user-selected global block/workgroup shape. This paper presents a per-kernel block/workgroup-shape autotuning extension   for OPS that covers single-GPU and multi-GPU runs. On a single GPU, we evaluate eight applications with 459 kernels across 3 NVIDIA   and 2 AMD GPUs. Replaying the best block shape of each kernel improves 923 of 995 application/input/GPU cases over the default OPS   shape, with median speedups of $1.02\\times$--$1.18\\times$ per GPU. At a fixed cell count, the input shape alone changes runtime by   a median of 4.7% and up to 47.2%. This motivates analyzing the MPI decomposition, which is fixed at launch and sets the local   sub-domain shape. We evaluate CloverLeaf3D, SENGA2, and OpenSBLI TGV StoreNone on 20 nodes of LUMI (160 AMD MI250X GCDs), and TGV   StoreNone on 2 to 40 nodes (16 to 320 GCDs), covering 55 application-decomposition cases and 42 distinct decompositions. With tuned   block shapes, the fastest alternative decomposition is 7--10% faster than the default on 20 nodes and 3--13% faster across node   counts. Combined with block-shape tuning, the best decomposition is $1.21\\times$ (SENGA2), $1.37\\times$ (CloverLeaf3D), and   $1.49\\times$ (TGV StoreNone) faster than the default OPS run. Finally, halo-exchange measurements give insight into how each   decomposition trades intra-node against inter-node communication.",
+        "url": "http://arxiv.org/abs/2612.33690v1",
+        "date": "2026-12-20",
+        "author": "Kevin Antonio Nava Garcia",
+        "type": "Paper"
+      },
+      {
+        "title": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents",
+        "summary": "Cloud platforms run AI coding agents in containers with fixed CPU and memory limits, from two vCPUs down to a quarter of a core. An agent waits for a remote language model for much of each run, so the size of its container matters less than for other workloads. It is not known where such limits start to cost, how much of the cost reaches the user, or what the limits do to the agent. We ran Claude Code 2,199 times on four cloud VMs with 2, 4 and 8 vCPUs, and recorded kernel traces for almost every run. The runs cover ten kinds of system limits and eleven real SWE-bench tasks at platform container sizes. First, each limit has a breaking point and one of three shapes: a smooth rise, a sudden cliff, or a crash. Second, the model wait dilutes the cost, as Amdahl's law predicts. At a quarter of a core, the agent's work on the machine takes 3.9 to 4.8 times longer, but the user waits only 1.8 to 2.6 times longer. The dilution is weaker on tasks with heavy test suites, where the machine's share of a run reaches 73%. Kernel traces show that a CPU quota adds waiting, not work, so a simple formula estimates its cost. A replay of runs with no limit also covers disk limits, and predicts the run time within a median 6.9% on 89 held-out settings. Third, some failures appear only with live agents. The agent crashes when the process limit is at or below the number of threads that its runtime keeps alive. When a test needs most of a memory limit, the kernel kills the test and then, in 9 of 20 runs, the agent itself, and the user gets no message. Giving the tools their own memory cgroup removed these kills in our tests. A smaller model also did extra work when a test printed a slow run time. A check with two other agents, OpenHands and Codex, shows the same mechanism, but the best prediction depends on the agent. We give sizing rules for platform builders and release the dataset and tools.",
+        "url": "http://arxiv.org/abs/2612.33685v1",
+        "date": "2026-12-20",
+        "author": "Yuvraj Sehgal",
+        "type": "Paper"
+      }
+    ]
+  },
+  "Pre-training & Distributed Infrastructure": {
+    "keywords": [
+      "pre-training",
+      "pretraining",
+      "foundation model",
+      "megatron",
+      "deepspeed",
+      "fsdp",
+      "tensor parallel",
+      "pipeline parallel",
+      "sequence parallel",
+      "3d parallelism",
+      "context parallelism",
+      "data parallel",
+      "cluster scheduling",
+      "collective communication",
+      "nccl"
+    ],
+    "items": [
+      {
+        "title": "Catalyzed Finetuning: Simulating Pretrained Models Improves Continual Learning for Post-Trained Models",
+        "summary": "A critical challenge in continual learning after post-training is forgetting the post-trained capabilities. We introduce catalyzed finetuning, a simple continual learning method for post-trained models. We first finetune a copy of the post-trained model $θ_{\\text{post}}$ on pretraining data to simulate a \"pretrained\" model $θ_{\\text{sim}}$, then finetune $θ_{\\text{sim}}$ on the new data to get $θ_{\\text{sim-ft}}$, and finally transplant only the second update back to $θ_{\\text{post}}$, i.e., $θ=θ_{\\text{post}}+λ(θ_{\\text{sim-ft}}-θ_{\\text{sim}})$. Pretraining data only shapes how the new task finetuning learns, without directly writing into the updates, which acts like a catalyst. We show the efficacy of catalyzed finetuning on four continual learning tasks, including three reasoning tasks (proof generation, hard math, and science reasoning) and one alignment task (installing model beliefs). Catalyzed finetuning substantially improves the Pareto frontier over strong baselines (model merging, replay, and KL regularization) as well as grafting (Wu et al., 2026), which shares the mathematical form with our method but requires an actual pretrained model. Compared to the strongest baseline on each task, catalyzed finetuning achieves 1.4$\\times$ to 3.8$\\times$ larger new-task gains without harming post-trained tasks. Beyond avoiding forgetting, which our method largely prevents, our results show that continual learning after post-training requires learning new tasks more effectively by building on post-trained capabilities. Therefore, our work offers a new angle for understanding and improving finetunability of post-trained models.",
+        "url": "http://arxiv.org/abs/2612.34081v1",
+        "date": "2026-12-21",
+        "author": "Chen Henry Wu",
+        "type": "Paper"
+      },
+      {
+        "title": "SyntDiaLLM: Syntax-aware Continual Pre-training for Dialects of English",
+        "summary": "We present a syntax-aware approach to continually pre-train language models for dialects of English: SYNTDIALLM. It combines next-token prediction,multi-token lookahead (t + 2),and dependency tree-depth supervision with progressive dialect exposure (15%, 40%, and 75% of the training mix). Utilising the Australian, Singaporean, Nigerian, and US English corpora from the International Corpus of English, we first visualise the relationships between our dialects of interest. Across three random seeds on a held-out dialectal benchmark (1,000 pairs per variety), SYNTDIALLM substantially lowers perplexity relative to unadapted baselines while achieving preference accuracy comparable to standard next-token continual pre-training (NTP-CPT). On zero-shot evaluation on the Quora Question Pairs task from GLUE (N =2,000), SYNTDIALLM on GPT-2 achieves 44.23% standard accuracy compared with 42.60% for base GPT-2 and 41.08% for NTP-CPT. Across Australian, Nigerian, and Singaporean morphosyntactic perturbations, it achieves a mean accuracy of 46.16%, compared with 42.91% for NTP-CPT.",
+        "url": "http://arxiv.org/abs/2612.33838v1",
+        "date": "2026-12-21",
+        "author": "Rashini Liyanarachchi",
+        "type": "Paper"
+      }
+    ]
+  },
+  "Post-training, Alignment & RL": {
+    "keywords": [
+      "post-training",
+      "post training",
+      "rlhf",
+      "dpo",
+      "ppo",
+      "grpo",
+      "reinforcement learning from human feedback",
+      "instruction tuning",
+      "sft",
+      "preference optimization",
+      "reasoning models",
+      "distillation",
+      "lora",
+      "qlora"
+    ],
+    "items": [
+      {
+        "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
+        "summary": "Multimodal deep search agents are increasingly post-trained on complex synthetic tasks designed to demand iterative retrieval and multi-step reasoning across visual and textual web evidence. Existing synthesis methods typically organize interconnected evidence into multi-step solution structures, deriving questions via structural constraints and solver-based filtering to promote task difficulty. However, evidence sufficient to construct an answerable query is not necessarily required to solve it: visually grounded facts may be recovered through text alone, intended premises can be bypassed, and intermediate answers may leak into the prompt. A task can therefore remain valid yet fail to supervise its intended capabilities--a mismatch we term the sufficiency-necessity gap. To bridge this gap, we introduce EvidenceWeave, a task synthesis framework that jointly addresses evidence access, premise dependence, and information exposure. By composing qualified atomic relations into multi-step dependencies while keeping intermediate answers implicit, EvidenceWeave ties evidence acquisition and intermediate reasoning to the information requested by the query. Extensive experiments show that our queries yield lower direct-answer recovery rates than the public queries evaluated, depend strongly on online visual access, and elicit visual evidence acquisition and use in correct teacher solutions. Fine-tuning Qwen3.5-27B on the resulting trajectories improves performance across five core benchmarks, outperforms public-query alternatives under the same backbone, and yields more varied and connected evidence use. These results support EvidenceWeave as an approach to narrowing the sufficiency-necessity gap by turning construction evidence into targeted supervision for the acquisition, interpretation, and use of multimodal evidence. Our code and data will be publicly available.",
+        "url": "http://arxiv.org/abs/2612.34262v1",
+        "date": "2026-12-21",
+        "author": "Zi-Ao Ma",
+        "type": "Paper"
+      },
+      {
+        "title": "Value-Flow DPO: Single-Stage Preference Optimization Provably Equivalent to RLHF",
+        "summary": "Direct preference optimization (DPO) aligns language models in a single training stage, offering a simpler and more stable alternative to the two-stage pipeline of reinforcement learning from human feedback (RLHF). Yet despite being derived from the RLHF objective, DPO fails to reproduce the desirable properties of RLHF: it learns only from offline preference data without on-policy learning, and it does not effectively regularize the policy toward the reference model. In this paper, we first prove that DPO provably deviates from RLHF in both respects. We then trace this inequivalence to a gap in DPO's derivation: the change of variables from rewards to Q-functions silently drops the reward-boundedness constraint that makes RLHF's KL-regularized RL stage well posed. Reinstating this constraint, which takes the form of a Bellman constraint on Q-functions, yields Value-Flow Direct Preference Optimization (VfDPO). We prove that VfDPO is equivalent to RLHF and thus inherits its bound on the divergence from the reference policy. Crucially, the Bellman constraint induces a value flow, from which VfDPO takes its name: it propagates both the successor Q-values and the reference log-probability into the current Q-value, carrying out KL-regularized RL through dynamic programming. Experiments show that VfDPO clearly outperforms DPO and its variants, while keeping the policy closer to the reference model and mitigating the forgetting of general capabilities. To our knowledge, VfDPO is the first single-stage preference optimization method that is provably equivalent to RLHF.",
+        "url": "http://arxiv.org/abs/2612.34066v1",
+        "date": "2026-12-21",
+        "author": "Tian Xu",
+        "type": "Paper"
+      },
+      {
+        "title": "Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering",
+        "summary": "Traditional text-to-video (T2V) pipelines use Multimodal Large Language Models (MLLMs) merely as external prompt expanders, distilling rich reasoning into flat 1D text strings that are re-encoded by text encoders before entering Video Diffusion Transformers (DiTs). This paper introduces the Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS), a novel paradigm where the MLLM acts as the central cognitive core and agent controller, while the DiT serves strictly as a generative projection renderer. Instead of text strings, the MLLM emits continuous multi-layer composite hidden state trajectories ($\\bar{H}_{total}^k = [\\bar{H}_{prefix} ; \\bar{H}_{global\\_story} ; \\bar{H}_{ref\\_semantic} ; \\bar{H}_{shot}^k]$), preserving high-dimensional spatio-temporal dynamics and camera trajectories. A Bidirectional Adapter converts causal language states into bidirectional visual conditions. Furthermore, we propose a Dual-Pathway Reference Decoupling Mechanism that injects pixel-level physical identity via 3D VAE latents ($t \\approx 0$) into 3D Self-Attention while maintaining zero vision token overhead in Cross-Attention, governed by a Block-Diagonal Attention Mask to prevent feature bleeding across multi-reference instances. Combined with runtime OS orchestration, clean-room small-DiT validation, and DPO/GRPO post-training, our framework achieves superior temporal consistency, exact entity control, and order-of-magnitude gains in sample efficiency.",
+        "url": "http://arxiv.org/abs/2612.33823v1",
+        "date": "2026-12-21",
+        "author": "Qianli Chen",
+        "type": "Paper"
+      },
+      {
+        "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+        "summary": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder, enzyme-design, and DNA-binder design tasks, SARP improves design quality under standard sampling. In small-molecule binder design, SARP decreases binding energy by up to 14.6 REU and RF3 min-iPAE by up to 2.2 Å relative to the pretrained model in the standard benchmark and also generalizes to five more held-out ligand targets. Across five enzyme targets, SARP produces 42.2 unique successes per 100 designs, compared with 11.2 for the pretrained model and 35.6 for DGPO. On three held-out DNA-binding targets, SARP achieves the best average min-iPAE, DNA-aligned backbone RMSD threshold pass rate, and ipTM, increasing the unique pass rate to 8.33%, compared with 3.33% for the pretrained model and 6% for DGPO. Independent AlphaFold3 cross-evaluation supports the original design-task improvements. Gradient analysis reveals increasing conflict between search supervision and reinforcement, motivating adaptive supervision schedules. Overall, SARP provides an effective post-training framework for all-atom protein generation without additional inference-time search.",
+        "url": "http://arxiv.org/abs/2612.33788v1",
+        "date": "2026-12-21",
+        "author": "Yanjing Li",
+        "type": "Paper"
+      }
+    ]
+  }
+}
