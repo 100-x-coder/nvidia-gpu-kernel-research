@@ -1,0 +1,522 @@
+{
+  "Attention & Sequence Kernels": {
+    "keywords": [
+      "attention",
+      "flashattention",
+      "flash-attention",
+      "ringattention",
+      "linear attention",
+      "mla",
+      "multi-head latent attention",
+      "kv cache",
+      "paged attention",
+      "vllm",
+      "flashinfer",
+      "context extension",
+      "long-context"
+    ],
+    "items": [
+      {
+        "title": "Threat Protection Configuration for AI-Assisted Programming",
+        "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, such as instructors, mentors, and team leads, often share these goals but have little direct control over how the AI is used. We investigate how stakeholders can articulate their concerns as threat models and use them to configure AI coding assistants with protections for those longer-term goals. Through a three-stage design process involving a survey, co-design sessions, and expert interviews, we developed Threat Protection Configurations (TPCs), a framework in which stakeholders define threat models and connect them with interventions and responses. Our design process identified two classes of threats: knowledge threats, which concern what programmers should retain or understand, and implementation threats, which concern software properties that demand human judgment. We operationalized these findings in a toolkit for authoring and testing TPCs. In a first-use study, 12 participants built threat models from their goals, prior problems, workflow boundaries, and ways programmers might circumvent protections. The results suggest that stakeholders can use TPCs to express context-dependent protections, while also revealing deployment challenges around circumvention and privacy.",
+        "url": "http://arxiv.org/abs/2612.49152v1",
+        "date": "2026-12-30",
+        "author": "Chao Zhang",
+        "type": "Paper"
+      },
+      {
+        "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+        "summary": "Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on deep learning, but the training domain can limit their generalization capability. Modeling the risk of such black-box algorithms in terms of a vehicle's operational design domain remains an open question. We propose CaLiCaNet-T, an end-to-end camera-LiDAR self-calibration network using Siamese Vision Transformers and cross-modal attention to jointly estimate intrinsic and extrinsic corrections. We make explainability a design objective alongside calibration accuracy by explicitly supervising camera-LiDAR patch correspondences. Over 12,469 validation windows (KITTI, Waymo, nuScenes), we obtain mean absolute errors of $0.169^\\circ$ and 1.15 cm per axis and a mean LiDAR reprojection error of 20.99 px. For the focal lengths and principal point, the average error is 0.64%. Compared to dataset-specific networks trained on the same number of samples per dataset, the combined network reduces mean rotation error by 7.6% to 35.0% and mean translation error by 12.8% to 31.1%. Coherence refinement reduces yaw error from $0.472^\\circ$ to $0.228^\\circ$ on six Waymo segments with unseen sensor rigs. On PandaSet, zero-shot calibration achieves sub-degree rotation accuracy ($0.886^\\circ$). After ten epochs of fine-tuning, we obtain $0.088^\\circ$ and 1.49 cm per axis. For extrinsic-only calibration, we obtain lower reprojection errors than BEVCalib on KITTI and nuScenes. Finally, post-hoc attribution shows which camera-LiDAR regions contribute to individual calibration predictions.",
+        "url": "http://arxiv.org/abs/2612.49116v1",
+        "date": "2026-12-30",
+        "author": "Arya Rachman",
+        "type": "Paper"
+      },
+      {
+        "title": "Learning When to Forget at Long Contexts",
+        "summary": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting recall at long contexts. At the other extreme, removing the position encoding entirely (NoPE) keeps every token reachable, but without any recency bias language modeling suffers. Neither approach suits every query token: some need local context, others need distant information. Since attention keeps every past token in the cache already, each query could set its own decay at read time. To do just that, we introduce Query-Dependent Decay (QDecay), a controller that sets the strength of the decay for each query: keeping it to favor recent tokens, or removing it entirely to recover NoPE. Applied to ALiBi, QDecay keeps perplexity stable through 16x the training length, where every other tested encoding degrades. On RULER recall tasks, it beats every baseline by at least 17 absolute points at 32K and 64K, and after context extension to 128K, it more than doubles the recall of the strongest baseline. These gains come at no cost at short context, where QDecay matches the best tested encodings and outperforms RoPE. QDecay adds under 0.1% parameters, and is fully compatible with fast FlashAttention-style algorithms. Our efficient kernels are available at https://github.com/bicycleman15/qdecay",
+        "url": "http://arxiv.org/abs/2612.49109v1",
+        "date": "2026-12-30",
+        "author": "Jatin Prakash",
+        "type": "Paper"
+      },
+      {
+        "title": "Classical field dynamics of polariton condensation: the role of dissipation",
+        "summary": "Exciton-polariton condensates combine coherent collective dynamics with continuous particle exchange and dissipation. Understanding their behaviour requires distinguishing the effects of coherent driving, reservoir-mediated feeding, and energy and spin relaxation. In this review, we discuss classical-field descriptions of these processes, starting from coupled exciton and photon fields and their reduction to effective lower-polariton Gross-Pitaevskii equations. We first consider resonantly driven polariton fluids. The external optical field fixes the phase of the directly driven mode, and interactions give rise to optical bistability, polarisation switching and a modified excitation spectrum. We then turn to non-resonant condensation, in which incoherent reservoirs supply particles to the condensate and influence its stability and collective excitations. Particular attention is given to the conditions under which reservoir dynamics can be eliminated and to the emergence of diffusive phase modes. Finally, we examine number-conserving energy relaxation, its influence on collective excitations and spatial mode selection, and its extension to spinor condensates. The resulting description distinguishes the physical origins and dynamical consequences of particle loss, energy redistribution and polarisation relaxation.",
+        "url": "http://arxiv.org/abs/2612.49033v1",
+        "date": "2026-12-30",
+        "author": "D. A. Saltykova",
+        "type": "Paper"
+      },
+      {
+        "title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+        "summary": "The key-value (KV) cache dominates the memory of long-context inference and is increasingly stored and shared across memory tiers. We present FaP, a training-free transform coder for the KV cache. Tokens of different kinds, such as attention sinks, delimiters and ordinary content, have different statistics, so no single basis suits them all. The coder therefore learns several principal-component bases per layer and codes each token in the one that represents it with the least error. Keys are coded in coordinates compatible with the rotary position embedding (RoPE) and weighted by how much the queries use each direction. FaP then gives each coefficient between 0 and 8 bits, choosing the split that minimises the measured distortion within the bit budget (a Lagrangian rule), and charges every piece of metadata to that budget. We compare it with five published methods under the same prefill, calibration data and bit accounting. The recipe was frozen on four development models and run unchanged on five instruction-tuned models not used in development, one from a new family. At 3 bits, FaP keeps 73-83% of LongBench answers identical to the uncompressed model, against 58-76% for AATC, the strongest published transform coder. The gap is significant on every model after Holm correction, and also at 2.7 bits and under chunked prefill. FaP wins all 20 comparisons with four 3-3.5-bit baselines (KVTC, WUSH-KV, KIVI-style, Hadamard-int3). In official LongBench score we detect no difference from the uncompressed model, nor from FP8, which takes 2.7 times more memory, and FaP stays within 0.6 points of the original on RULER from 4k to 32k tokens. Real byte buffers decode bit-identically at 3.0 bits per element, with a resident cache of 0.19 of fp16. Ablations locate where 3-bit caches fail: metadata cost, attention sinks away from position 0, unseen vocabulary in the first layer, and value sinks.",
+        "url": "http://arxiv.org/abs/2612.49014v1",
+        "date": "2026-12-30",
+        "author": "Juan Aparicio",
+        "type": "Paper"
+      },
+      {
+        "title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+        "summary": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among sentences with similarly strong attention writes, we find that those more aligned with the model's prediction are more likely to contain supporting evidence. We propose WriteAlign, a training-free compressor that projects each write onto the gradient of the most likely next token's log probability with respect to the LM-head input. Since projections of either sign can capture evidence, WriteAlign sums their absolute values across heads and layers to avoid cancellation. Scoring requires one prefill per context window without backpropagation or decoding. At a 1,500-token budget, WriteAlign-4B ranks first on LongBench with two of three readers. With Qwen2.5-7B-Instruct, it reduces mean end-to-end time to first token (TTFT) by 15% on 4K-32K inputs while scoring 37.23 versus 36.61 for full context.",
+        "url": "http://arxiv.org/abs/2612.48986v1",
+        "date": "2026-12-30",
+        "author": "Yong Zhang",
+        "type": "Paper"
+      },
+      {
+        "title": "SNLIR: Can Repair Dependencies Guide Schedule Search in LLM-Assisted GPU Programming?",
+        "summary": "Changing a GPU schedule can invalidate several kernels at once. A generator that tracks those dependencies knows what it must repair. Can it also use them to decide which schedule to try next? We present SNLIR, a structured natural language intermediate representation that separates a trial assignment from a lasting commitment. Plugins reopen choices in response to evidence and propagate changes to their users. In controlled repairs, changing two of 32 modules saved 93% of source emission. In graph attention, however, SNLIR trailed a source generator with the same plugins by 4.03 percentage points after ten proposals. We trace 2.49 points to the schedules visited and 1.54 to selection among them. Across 41,088 directed revisions of 896 GPU schedules, the affected set added little predictive power beyond the fields being edited. We test this distinction with a controller that ranks expected improvement per unit of revision work. It reached the best measured rendering schedule from all 64 starts, yet a permuted dependency map did too. On graph attention, unrestricted expected improvement reduced the mean gap from 6.28% to 3.78% on 50 paired starts. These results separate the dependencies needed to repair a program from the evidence needed to spend a GPU evaluation.",
+        "url": "http://arxiv.org/abs/2612.48983v1",
+        "date": "2026-12-30",
+        "author": "Hailong Jiang",
+        "type": "Paper"
+      },
+      {
+        "title": "ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation",
+        "summary": "Spacetime autoregressive video models combine multiscale spatial generation within each clip with temporal autoregression across clips, avoiding repeated full-resolution denoising while enabling previously generated visual states to be reused as context. This design, however, introduces two complementary inference bottlenecks: attention computation becomes concentrated at late, high-resolution scales, while reusable history creates a persistent KV cache. A natural solution is to sparsify attention and compress historical KV, but the two are typically optimized with different proxy objectives. We observe that once omitted attention is replaced by a cheap pooled correction, the relevant quantity is no longer raw attention importance or standalone tensor reconstruction error, but the output residual left unexplained by the approximate attention operator. Based on this observation, we introduce ResAR, a residual-centric inference framework that provides a shared post-correction residual view for compute allocation and cache representation. We instantiate this principle with Output-Sensitive Routing (OSR), which allocates token-level attention using a proxy for post-correction residual risk, and Residual-Interaction Quantization (RIQ), which preserves pooled statistics and fits low-bit history representations to residual K-V interactions. On InfinityStar, OSR achieves up to $1.86\\times$ end-to-end acceleration at native 720p/5s, while an orthogonal FFN FP8 optimization increases the complete-system speedup to $2.01\\times$. At 480p/10s, OSR+RIQ achieves up to $1.50\\times$ speedup and $5.74\\times$ retained-history KV compression. Across both settings and tasks, these configurations largely preserve generation quality, with at most $0.31\\%$ relative degradation in VBench and VBench-I2V scores.",
+        "url": "http://arxiv.org/abs/2612.48955v1",
+        "date": "2026-12-30",
+        "author": "Minghe Li",
+        "type": "Paper"
+      },
+      {
+        "title": "Mobformer: A Spatiotemporal Mobility Behavior-Guided Transformer for Shared Bike Status Identification Using GPS Trajectories and Trip Records",
+        "summary": "The rapid expansion of Dockless Bike-Sharing Systems has greatly improved urban last-mile connectivity, yet large-scale deployments face growing challenges in fleet maintenance and service reliability, creating a need for accurate shared bike status identification. Existing approaches often rely on aggregated representations that obscure dynamic behavioral patterns or inadequately capture how movement relates to actual usage and spatiotemporal context. Class imbalance and the limited availability of faulty training samples further complicate reliable status identification. To address these limitations, this paper proposes Mobformer, a spatiotemporal mobility behavior-guided Transformer using GPS trajectories and trip records. Its core innovation is to interpret movement through usage context, recognizing that similar movement patterns may have different implications for bike condition under different usage circumstances. A movement-usage interaction encoding module generates dynamic convolution kernels from local usage patterns to aggregate displacement and elapsed-time features into behavior representations. Within the encoder, self-attention captures dependencies among behavior observations, while cross-attention uses the updated behavior representations as queries to integrate separately encoded and fused spatial and temporal context. Padding masks exclude artificial observations from representation learning and aggregation, and class-weighted training accounts for unequal class frequencies. Comprehensive experiments on a real-world dataset of 42,000 shared bikes from Chengdu, China, show that Mobformer achieves a favorable precision-recall balance compared with the evaluated ML and DL baselines. Extensive ablation studies and analyses further validate the effectiveness of each core component and its superior performance in scenarios with sparse faulty samples.",
+        "url": "http://arxiv.org/abs/2612.48954v1",
+        "date": "2026-12-30",
+        "author": "Yin Huang",
+        "type": "Paper"
+      },
+      {
+        "title": "Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis",
+        "summary": "Fiber-based surface-enhanced Raman spectroscopy (SERS) is attracting increasing attention as a promising approach for remote, label-free, molecular spectroscopy. However, existing strategies for producing SERS-active fibers still struggle to provide accessible, scalable and versatile fabrication methods. To address these limitations, we present an approach based on low-temperature atmospheric plasma synthesis of uncapped gold nanoparticles and on a scalable integration onto multimode optical fiber tips. We describe the fabrication strategy and the morphology of the nanostructured fiber tips, using FDTD simulations to investigate the electromagnetic enhancement properties and quantitatively describe the role of interparticle interactions considering their spatial arrangement. We demonstrate that our probes can detect rhodamine 6G at concentrations down to 100 nM, with both excitation and signal collection performed through the fiber. As our approach enables fiber-SERS probes without lithographic nanopatterning, added nanoparticle capping agents, or high temperature processing, we view it as a promising contribution towards real-world applications of SERS through fiber.",
+        "url": "http://arxiv.org/abs/2612.48872v1",
+        "date": "2026-12-30",
+        "author": "Anna Roccaforte",
+        "type": "Paper"
+      },
+      {
+        "title": "A Collaborative Platform for AI-Based Tourism Intelligence",
+        "summary": "In this paper we present Review-based Understanding & Mining of Online Reputation (RUMOR), a collaborative platform for tourism intelligence based on generative and symbolic artificial intelligence (AI). We use generative language models to extract from online reviews information about the aspects of tourism experiences, the polarity of visitors' evaluations, and the emotions they express. A common information model integrates such information with reputation indicators and with information about tourism activities and their territorial context. On the basis of this model, we define the semantics of analytical operations that support reputational, semantic, geographical, temporal, and comparative investigations ranging from individual establishments to networks of operators and entire destinations. We complement these operations with declarative reasoning about the spatial context of places to identify candidate relationships between different components of tourism experiences. A distinctive feature of RUMOR is the role assigned to its analytical environment in collaboration between researchers and domain experts, whereby the exploration of analytical results and the examination of the underlying evidence can inform the evaluation and specialization of computational methods. We describe the architecture and implementation of the platform and discuss its role in applied research and technology transfer. RUMOR has been developed with the Sardinian tourism context in mind, adopting a place-based perspective with particular attention to small enterprises and marginal territories.",
+        "url": "http://arxiv.org/abs/2612.48867v1",
+        "date": "2026-12-30",
+        "author": "Luca Pulina",
+        "type": "Paper"
+      },
+      {
+        "title": "Topological group actions and Banach representations",
+        "summary": "We study continuous actions of topological groups and semigroups from the viewpoint of their representations on Banach spaces. Two closely related problems play a central role throughout the book. When does a given action admit a proper equivariant compactification? When can it be represented on a Banach space belonging to a prescribed class? We develop methods involving equivariant compactifications, fragmentability, general matrix coefficients and enveloping semigroups. Particular attention is given to representations on Hilbert, reflexive, Asplund and Rosenthal spaces and to their connections with weakly almost periodic, hereditarily nonsensitive and tame dynamical systems. Further topics include free topological groups, generalized amenability, topological median algebras, Lipschitz-free spaces and actions by automorphisms. The book contains new results, examples, open questions and exercises with selected solutions.",
+        "url": "http://arxiv.org/abs/2612.48855v1",
+        "date": "2026-12-30",
+        "author": "Michael G. Megrelishvili",
+        "type": "Paper"
+      },
+      {
+        "title": "InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains",
+        "summary": "Serving engines now offer reproducible inference: a request and seed give the same output at any load. It matters most on long reasoning chains, where load alone moves a 4B model's AIME score in vLLM between 38 and 47 of 60, but it costs speed: there vLLM's and SGLang's reproducible modes hold only if concurrency is capped to avoid preemption, and are then 8-10x slower than vLLM's fastest mode. Compressed KV caches, speculative decoding and dynamic scheduling would win the speed back, but together make outputs depend on the schedule: even with batch-invariant numerics, all 45 AIME chains that evict diverge when the tokens per step change. With reproducibility as the design constraint, InvariKV co-designs a 4-bit evicting cache, a multi-position kernel and scheduling for schedule invariance: the cache state depends only on committed tokens. We prove this makes speculation exact and give five sufficient rules, all needed in ablation; the three for the cache cost 3% of throughput. At a preset slot count, outputs are bit-identical across loads, step sizes and preemption in every test, on six models and up to 64k tokens. At 4B, InvariKV is 1.59-1.68x faster than our engine with an FP8 cache, which is also reproducible. On long chains under memory pressure, it even beats vLLM's fastest, non-reproducible mode by 1.08-1.32x. Seed-averaged accuracy stays within 1.1 points of a full cache.",
+        "url": "http://arxiv.org/abs/2612.48839v1",
+        "date": "2026-12-30",
+        "author": "Shankai Chen",
+        "type": "Paper"
+      },
+      {
+        "title": "LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing",
+        "summary": "Reasoning models post-trained with reinforcement learning rarely loop under $T=1.0$ sampling, yet frequently collapse into verbatim periodic repetition loops under greedy ($T=0$) or low-temperature decoding. Fixed-weight probes across three model scales show that these cycles are weight-locked attractors rather than single-token slips: even when we replace the copied token at the most uncertain fork without altering weights, 79%-88% of trajectories re-enter a periodic cycle. We introduce LoopEdit, a single-token weight-editing method requiring no human pivot demonstrations, verified continuation rollouts, or online reference models. On 42-105 loop-onset fork tokens, LoopEdit caps the copy token while preserving exact probability ratios among all other candidates; on normal traces, it anchors the full-vocabulary distribution via an exact offline KL cache under a frozen output head. Dissolving the repetition attractor lets models reroute and solve the problem on their own. On Qwen3-8B, LoopEdit cuts diagnostic periodic loops by 79.5% and raises five-benchmark $T=0$ macro accuracy by 4.0 percentage points while maintaining $T=1.0$ performance and improving zero-shot out-of-distribution generalization. On Qwen3.5-35B-A3B, updating only the 2.92% linear-attention projection parameters cuts periodic loops by 90.7% and raises pooled accuracy by 6.3 percentage points. Composing LoopEdit sequentially on top of static compression (StratEdit) eliminates both loops and non-loop overthinking: on the 35B model, $\\mathrm{StratEdit}(0.75) \\to \\mathrm{LoopEdit}$ lowers total truncation from 16.7% to 2.8%, shortens mean output by 41.5%, and lifts pooled accuracy by 7.6 percentage points to 86.1%, while keeping zero loops and large length reductions under low-temperature multi-sample decoding.",
+        "url": "http://arxiv.org/abs/2612.48787v1",
+        "date": "2026-12-30",
+        "author": "Qihong Lin",
+        "type": "Paper"
+      },
+      {
+        "title": "Revisiting Laplacian Position Encodings for Node Classification with Graph Transformers",
+        "summary": "Graph transformers have emerged as powerful tools for modeling complex graph-structured data, offering the ability to capture long-range dependencies beyond the graph adjacency. Yet their performance on node classification often lags behind message passing and spectral graph networks. Unlike these methods, graph transformers require additional mechanisms to inject structural information. In this work, we focus on Laplacian position encodings, which use a subset of eigenvectors of the graph Laplacian to act as node-level position encodings. Most existing approaches truncate the spectrum to a few of the lowest-frequency eigenvectors, and the question of which eigenvectors to use has received little attention. We show that, for the task of node classification, it is possible to exploit a much broader spectrum of eigenvectors and achieve significant gains. Building on this, we introduce Energy Spectral Density, a principled metric that identifies which bands of the graph spectrum carry information useful for classification. Guided by this metric, we propose Broaden the Spectrum (BTS), a streamlined method for selecting and utilizing a well-chosen subset of Laplacian eigenvectors. Our results show that BTS improves three graph transformer backbones on a wide range of node classification benchmarks, elevating even vanilla transformers to be competitive with recent models. Overall, our findings highlight eigenvector selection in Laplacian position encodings as a key, and largely untapped, avenue for improving graph transformers on node classification.",
+        "url": "http://arxiv.org/abs/2612.48782v1",
+        "date": "2026-12-30",
+        "author": "Vinam Arora",
+        "type": "Paper"
+      },
+      {
+        "title": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation",
+        "summary": "Recently, human demonstration videos have gained attention in robot learning for their ability to capture hand-object interactions at scale. A promising application is robotic in-context learning, where videos provide richer task specifications than language alone. However, end-to-end policies often require costly human-robot video pairs with action labels, while agent-based systems can lose motion detail when converting demonstrations into text or action plans. We introduce ICLDuo, a dual-system framework for robotic in-context learning that comprises two modules. Given the robot's initial observation, ICLDuo-Brain translates a human demonstration into a scene-aligned robot reference video, while ICLDuo-Act uses this reference and live observations to jointly predict future frames and action chunks. Separating video translation from action prediction allows Brain to learn from human-robot video pairs and Act from robot video-action trajectories. We also introduce SceneDuo, a dataset with multiple tasks sharing the same initial scene, to encourage demonstration following. On seven unseen RoboTwin tasks, ICLDuo achieves $60.05\\%$ mean success, exceeding the strongest baseline by $13.10$ percentage points. On three real-world tasks evaluating grounding, trajectory understanding, and instruction following, it improves success over the strongest baseline by $40.0$, $10.0$, and $33.3$ percentage points, respectively. Ablations show complementary pretraining gains and benefits of robot-video conditioning over text and direct human-video inputs.",
+        "url": "http://arxiv.org/abs/2612.48670v1",
+        "date": "2026-12-30",
+        "author": "Ziyu Wei",
+        "type": "Paper"
+      },
+      {
+        "title": "CacheUp: Incremental Cache Transfer When Hybrid Language Models Take Turns",
+        "summary": "When language models take turns in a dialogue, each typically reprocesses the turns it missed. This incremental prefill delays the first token after each switch. In hybrid models, catching up requires appending keys and values in full attention layers and updating a fixed-size state in each recurrent layer. We introduce CacheUp, which lets the returning model update its cache from its partner's activations without a full forward pass over the missed turns. In Gated DeltaNet layers, the returning model advances its own state by running its recurrence on translated inputs. In full attention layers, we find that the linear maps commonly used to transfer keys and values can shrink key norms and shift attention away from transferred tokens. CacheUp restores key norms per head and sharpens attention within long, repetitive segments. Across three Qwen3.5 pairs and three task groups, CacheUp trails incremental prefill by 1.44 points on average, outperforming all cache transfer baselines. When a larger Qwen3.5 model takes over from a smaller one, CacheUp achieves a $5.13$-$11.80\\times$ speedup in time to first token over incremental prefill on 32K-token histories with 4K or 16K missing tokens.",
+        "url": "http://arxiv.org/abs/2612.48623v1",
+        "date": "2026-12-30",
+        "author": "Yuanze Xu",
+        "type": "Paper"
+      },
+      {
+        "title": "Exploring Road Crossing Challenges and Accessible eHMI Concepts for Deaf and Hard-of-Hearing Pedestrians: A Multidisciplinary Focus Group Study",
+        "summary": "External human-machine interfaces (eHMIs) have been proposed to facilitate communication between automated vehicles (AVs) and pedestrians. However, limited research has explored their accessibility for d/Deaf and hard-of-hearing (DHH) pedestrians. We conducted a multidisciplinary focus group study with 12 participants, comprising six DHH people and six relevant stakeholders, to investigate existing road crossing challenges and the perceived accessibility of six visual eHMI concepts. Our findings highlight challenges associated with limited access to auditory information, visual attention demands, environmental conditions, and interactions with other road users. Participants identified user requirements for accessible eHMIs, including clear communication of vehicle states, public education, redundant communication cues, standardisation, and reliable operation across environmental conditions. We further identified perceived benefits, disadvantages, and concerns associated with each eHMI concept. These findings provide qualitative insights and design considerations for developing more accessible and inclusive AV-pedestrian communication.",
+        "url": "http://arxiv.org/abs/2612.48580v1",
+        "date": "2026-12-30",
+        "author": "Wenge Xu",
+        "type": "Paper"
+      },
+      {
+        "title": "MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference",
+        "summary": "Hybrid language models reduce KV cache growth through recurrent layers, yet per-request recurrent states can dominate GPU memory in large-batch serving. State quantization reduces storage but can discard small updates through repeated rounding. We observe that recurrent state energy concentrates in a few singular directions that evolve during decoding, and that singular values alone do not fully capture their importance for future outputs. We propose MambaMolt, which exploits scalar decay and rank-one writes to update low-rank factors through incremental SVD without dense reconstruction. Readout-Weighted Truncation (RWT) incorporates future readout importance when enabled by model-level calibration, while Head-Wise Rank Calibration (HRC) allocates ranks according to head sensitivity. We combine numerical stabilization with mixed-precision factor storage and implement readout-first kernel fusion to reduce decoding overhead. With HRC at mean rank 4 for Mamba-2 hybrids and 8 for Qwen3.5, MambaMolt requires 1.3-2.0 effective bits per state element across four hybrids. On three hybrids, 64K retrieval and four-task average reasoning accuracy remain within 0.25 and 2.0 percentage points of FP32-state Dense, respectively. At mean rank 4, MambaMolt achieves up to 1.62x matched-batch decoding speedup on Nemotron Nano 9B v2 and 2.59x peak throughput on Nemotron 3 Super 120B (efficiency only), both over FP16-state Dense. Code: https://github.com/artvill040807-ux/MambaMolt_Code",
+        "url": "http://arxiv.org/abs/2612.48579v1",
+        "date": "2026-12-30",
+        "author": "Woojin Hyun",
+        "type": "Paper"
+      },
+      {
+        "title": "Can LLMs Really Reason on Large Graphs? Capabilities, Bottlenecks, and Limits",
+        "summary": "Large language models (LLMs) have been demonstrated to solve many graph problems on small-scale inputs, yet accuracy drops rapidly as graphs grow. Existing LLM-based systems sidestep this barrier with external tools or multi-agent workflows, leaving open where reasoning fails inside the model. Investigating LLMs across scales and architectures, we identify two bottlenecks: (1) information access in attention and long-context KV readout, and (2) state maintenance in tracking intermediate states via next-token generation. Specifically, when a large graph contains many unrelated edges, specialized attention heads still locate the relevant edges, yet the model cannot reliably read them from the KV cache. To test whether this access bottleneck is separable, we introduce Attention-Indexed Reading (AIR), a training-free diagnostic intervention that locates edges via attention and re-reads them in a fresh context. AIR raises accuracy from 20.5% to 82.6% on 17 large-graph tasks and by 14.8 to 25.8 percentage points on real-world networks. However, removing unrelated edges exposes a deeper barrier: on clean graphs, accuracy declines as the relevant subgraph expands and early errors propagate. Across scales, graph post-training, and frontier models, stronger LLMs handle larger graphs yet most struggle with global state maintenance.",
+        "url": "http://arxiv.org/abs/2612.48564v1",
+        "date": "2026-12-30",
+        "author": "Rongzheng Wang",
+        "type": "Paper"
+      },
+      {
+        "title": "AnyMEF: Unified Multi-Exposure Fusion with a Flexible Generative Model",
+        "summary": "Multi-exposure fusion (MEF) combines images captured at different exposure levels for HDR imaging. However, existing MEF methods are typically tailored to specific exposure protocols, limiting their applicability in general scenarios. We formulate MEF as a unified observation-guided enhancement task and present AnyMEF, a generative framework that flexibly supports diverse MEF protocols. Built upon a pretrained generative model with multi-reference capabilities, AnyMEF introduces an extracted-attention-guided fusion mechanism (EAGF) to inject structural information from an arbitrary number of input images. Its synthetic training-data pipeline removes the assumption that the anchor must have a particular exposure, allowing any input frame to be selected as the anchor. In addition, AnyMEF allows adaptively routing image subareas to the transformer backbone, using a minimum-cover token selection and bounding-box cropping strategy at inference time to improve efficiency. Experiments on multiple MEF benchmarks show that AnyMEF significantly outperforms existing methods while requiring only 21% as many TFLOPs and 5% as much inference time as UltraFusion.",
+        "url": "http://arxiv.org/abs/2612.48559v1",
+        "date": "2026-12-30",
+        "author": "Hanyue Lou",
+        "type": "Paper"
+      },
+      {
+        "title": "Binary Attention: Towards Computationally Efficient Large Language Models",
+        "summary": "Self-attention is the core mechanism of the Transformer architecture, upon which most modern Large Language Models (LLMs) are built. However, standard self-attention exhibits high time and memory complexity, particularly for long input sequences. Pairwise dot-product computations between Query and Key vectors primarily determine the time complexity of standard self-attention. These computations capture the relationships between tokens in an input sequence. My research is based on the hypothesis that every token may not need to interact with every other token in the input sequence. By reducing token-to-token interactions, my primary research objective is to reduce the time complexity of self-attention while maintaining and potentially enhancing overall model performance. I propose a simple and flexible attention mechanism, termed Binary Attention, inspired by binary search. Unlike conventional self-attention, in which every token computes attention scores against all other tokens in the input sequence, my proposed approach progressively narrows the search space through selective contextual evaluation. By progressively reducing the search space at each iteration, I aim to eliminate exhaustive Query-Key comparisons and reduce the computational requirements of conventional self-attention. The proposed Binary Attention mechanism is designed to reduce both time and space complexity from O(n^2) to \\(O(n \\log n)\\), while preserving contextual representations and minimizing potential performance degradation.",
+        "url": "http://arxiv.org/abs/2612.48556v1",
+        "date": "2026-12-30",
+        "author": "Vibhuti Kumari",
+        "type": "Paper"
+      },
+      {
+        "title": "Model and Algorithm for a Class of Stochastic Function Learning from Distribution-Driven Data",
+        "summary": "Stochastic function learning has gained increasing attention in reinforcement learning and related applications. In this paper, we study a distribution-driven stochastic vector-valued function learning empirical risk minimization (ERM) problem and establish uniform deviation generalization bounds between the empirical risk and generalization risk based on covering numbers. Moreover, we reformulate the ERM problem as a stochastic compositional minimax optimization under nonsmooth loss, and propose a novel mini-batch stochastic projected compositional gradient descent ascent (MSPCG) algorithm with mini-batch stochastic estimators and a modified moving-averaging momentum scheme. Under mild assumptions, MSPCG converges almost surely for the nonsmooth stochastic compositional minimax problem and achieves an expected convergence rates of $\\mathcal{O}(k^{-1/3})$ in convex-concave case. Numerical experiments demonstrate that the proposed MSPCG method achieves improved convergence and enhanced stability for nonsmooth settings.",
+        "url": "http://arxiv.org/abs/2612.48502v1",
+        "date": "2026-12-30",
+        "author": "Mengyao Zhang",
+        "type": "Paper"
+      },
+      {
+        "title": "Supporting Tokens First: Dirichlet Prior-Guided Decoding for Diffusion Language Models",
+        "summary": "Unlike auto-regressive language models, diffusion language models (DLMs) iteratively refine masked sequences and can reveal multiple positions in parallel, offering the potential for faster generation. However, unresolved positions can remain conditionally dependent, making parallel decoding potentially unreliable. Explicitly modelling these dependencies through latent-variable inference is computationally expensive. Existing DLM decoding strategies primarily rely on instance-level signals, such as model confidence or attention, which can be noisy indicators of a token's influence on subsequent predictions. To address these limitations, we hypothesize the existence of supporting tokens that, when revealed early, reduce conditional dependence among the remaining masked positions. Under an idealised Bayesian latent-variable model, we show that prioritising tokens with greater prior support can reduce residual dependence in expectation. Building on this insight, we propose Prior-Guided Diffusion Decoding (PGDD), a training-free framework that exploits stable, population-level vocabulary statistics to identify candidate supporting tokens without costly latent-variable inference. Specifically, an answer-free Dirichlet Prior Bank captures query-conditioned vocabulary priors from an external corpus, which are combined with the DLM's current predictions through a Dirichlet posterior update to guide token commitment. Empirical analysis corroborates that decoding higher-prior tokens reduces residual conditional dependence and enables more reliable parallel decoding. Experiments on mathematical reasoning, code generation, and planning demonstrate improved generation quality and decoding efficiency with limited computational overhead compared with recent baselines.",
+        "url": "http://arxiv.org/abs/2612.48493v1",
+        "date": "2026-12-30",
+        "author": "Ruowen Qu",
+        "type": "Paper"
+      },
+      {
+        "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+        "summary": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the instruction-referred region supplies the counter-evidence of what the task actually needs. Guided jointly by this candidate saliency and task-grounded evidence, COPC suppresses the biased response and redirects robot from visual shortcuts to task-relevant objects. Experiments on mainstream RFMs, including vision-language-action models (VLAs) and world-action models (WAMs), show that COPC reduces shortcut-driven attention and significantly improves robustness of existing RFMs in simulation and real-world scenes for reliable robot control.",
+        "url": "http://arxiv.org/abs/2612.48454v1",
+        "date": "2026-12-30",
+        "author": "Xiyue Xu",
+        "type": "Paper"
+      }
+    ]
+  },
+  "MoE (Mixture of Experts) & Routing": {
+    "keywords": [
+      "moe",
+      "mixture of experts",
+      "mixture-of-experts",
+      "expert routing",
+      "switch transformer",
+      "deepseek-v2",
+      "deepseek-v3",
+      "token dispatch",
+      "ep parallelism",
+      "expert parallelism",
+      "fused moe"
+    ],
+    "items": [
+      {
+        "title": "Steering and certified editing with nearest prototypes",
+        "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the vector of the nearest one. Each point's radius is half its distance to the closest reference text whose predictions must not change, so no radius is trained or tuned. One run of the unedited model shows which prompts are reached by an edit. All others are certified: up to rounding, their predictions stay the same, so only the reached ones need a new test. After $2{,}000$ CounterFact edits, Llama-3-8B-Instruct prefers the new answer to the old one on $96\\%$ of rephrased questions, and its score on questions about related subjects falls by two percentage points. Only two of the published editors we compare match both scores, and they change the model's weights. The edits also work in three mixture-of-experts models. To steer a model that sorts texts into classes, we push its hidden states, so that chosen texts get a new label while the others keep theirs. Here the prototypes are the average hidden states of the classes, and a text's distances to them predict the strongest push that leaves its label unchanged. In two 7B models, with $95\\%$ of these labels kept on average, this prediction and the model's confidence together allow more of the harmless pushes than the confidence alone.",
+        "url": "http://arxiv.org/abs/2612.49148v1",
+        "date": "2026-12-30",
+        "author": "Akshay Balsubramani",
+        "type": "Paper"
+      },
+      {
+        "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+        "summary": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing. We show that this claim is false. We prove the sharp infimum $\\inf L_{\\rm sw}=\\frac{N}{\\lfloor(N+1)^2/4\\rfloor}=\\frac{4+o(1)}{N}\\quad(N\\geq3)$. The bound is approached by routing all tokens evenly among roughly half the experts, leaving the rest unused. For each token, the routing probabilities approach a uniform distribution over its assigned expert and all unused experts, with the assigned expert remaining the unique top-1 choice. We characterize all extremal hard loads and prove that hard-load vectors must approach this half-dead family as the loss approaches its infimum. We also construct cases where the loss decreases while expert assignments and routed outputs remain unchanged under top-$k$ routing with post-selection renormalization. We explicitly observe normalized losses below 1 in layers of released Switch Transformer, Qwen, DeepSeek, LLM-jp, Trinity, and Marco models. In Switch Transformer, Qwen, and Marco, such values coexist with unused experts that retain above-uniform soft mass. Controlled language-model training experiments also produce losses below 1 alongside unused experts and show that Switch regularization can induce negative hard-soft correlation. These results show that minimizing the auxiliary loss does not necessarily balance expert utilization. All theorems are formally verified in Lean 4.",
+        "url": "http://arxiv.org/abs/2612.49105v1",
+        "date": "2026-12-30",
+        "author": "Kehan Liu",
+        "type": "Paper"
+      },
+      {
+        "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
+        "summary": "Quantized GGUF checkpoints are widely used to deploy open-weight large language models (LLMs), yet single-stream autoregressive decoding remains memory-bandwidth-bound by per-token weight reads. Speculative decoding amortizes this cost across candidate blocks, but on modern hybrid architectures, parallel multi-row verification can alter floating-point reductions and corrupt in-place recurrent states upon draft rejection, silently changing outputs. To address this limitation, we present GGUFlash, an open-source CUDA inference engine for fast and strictly lossless speculative decoding on GGUF models. GGUFlash combines load-time INT8 tensor-core weight repacking with row-invariant reductions, position-keyed sampling, and tape-and-fold recurrent state rollback across dense, Gated DeltaNet hybrid, and Mixture-of-Experts (MoE) architectures. Evaluations on NVIDIA H100 show that GGUFlash outperforms plain llama.cpp by 2.96-6.21x, llama.cpp with native DFlash(2) by 1.29-1.88x, and llama.cpp long-prompt prefill by 2.0-3.8x (2.16-4.40x over its own plain decoder), with 100% token-identical outputs. GGUFlash is available on GitHub and PyPI.",
+        "url": "http://arxiv.org/abs/2612.48743v1",
+        "date": "2026-12-30",
+        "author": "Chi Liu",
+        "type": "Paper"
+      }
+    ]
+  },
+  "GEMM, Tensor Cores & Low-Precision": {
+    "keywords": [
+      "gemm",
+      "matmul",
+      "matrix multiplication",
+      "tensor core",
+      "wgmma",
+      "cutlass",
+      "cute",
+      "fp8",
+      "fp4",
+      "nvfp4",
+      "mxfp4",
+      "mxfp8",
+      "quantization",
+      "awq",
+      "gptq",
+      "bitsandbytes",
+      "block scaling",
+      "sm90",
+      "sm100"
+    ],
+    "items": [
+      {
+        "title": "Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries",
+        "summary": "Cryptanalytic model extraction seeks functionally equivalent weight recovery of a black-box neural network up to unavoidable symmetries. Existing full-parameter Transformer attacks require continuous post-embedding inputs or idealized FP64 arithmetic; whether an adversary restricted simultaneously to discrete token-ID queries and native finite-precision (FP32, TF32, FP16, BF16) full-logits oracles can extract a smooth-GELU, Pre-LN GPT-2-style Transformer remains open.   We formalize this threat model, reduce Pre-LN symmetries to a $(d-1)$-dimensional canonical space, and prove that LayerNorm's $\\varepsilon_{\\mathrm{LN}}$ induces an approximate global residual-scale symmetry near the FP32 rounding floor. Since discrete inputs and smooth GELU preclude differential peeling while gradient fitting stalls (readout gauge drift, lazy-kernel trapping, head scrambling, GELU sign-flip traps, and finite-precision bias), we propose a five-stage offline hybrid attack: it exploits final LayerNorm's sphere geometry to algebraically recover and freeze readout up to an orthogonal rotation, then breaks internal symmetries via overparameterized training, unbiased pruning, cross-layer transport, closed-form sign-flip escape, and gauge-locked FP64 polishing.   Under native FP32, we recover all canonical blocks of a compact 6-layer benchmark ($2.35\\times 10^{-5}$ median, $4.14\\times 10^{-4}$ worst-block error, 100% head/neuron/layer match, $<10^{-5}$ unseen logits P95). At 12 layers, a held-out suite recovers readout and layer order on 8/8 runs (48/48 heads, 191/192 neurons on one target), while an FP64 control isolates multi-seed stalling (0/6 full passes) as depth-driven non-convexity rather than FP32 rounding. Across TF32, FP16, and BF16, we separate remediable solver failures from quantization-collision, softmax-underflow, overflow, and Jacobian-conditioning boundaries.",
+        "url": "http://arxiv.org/abs/2612.48674v1",
+        "date": "2026-12-30",
+        "author": "Yi Chen",
+        "type": "Paper"
+      },
+      {
+        "title": "On the fourth coefficient of the Berezin-Toeplitz star product",
+        "summary": "We use local analytic methods to study the asymptotic expansion of the Berezin-Toeplitz star product, extending the computation to the non-polarized case where the Hermitian metric $Θ$ need not equal the Kähler metric $ω$, yielding additional geometric terms. We give a direct analytic proof of the separation of variables property using Hörmander's $L^2$ estimate. This property simplifies the computation of the fourth coefficient $C_3$. Applying the Melin-Sjöstrand stationary phase formula to local expansions of Bergman kernels and Toeplitz operators, we obtain an explicit formula for $C_3$, and also derive the result for Berezin-Toeplitz quantization twisted by a Hermitian holomorphic line bundle.",
+        "url": "http://arxiv.org/abs/2612.48519v1",
+        "date": "2026-12-30",
+        "author": "Chin-Chia Chang",
+        "type": "Paper"
+      }
+    ]
+  },
+  "Kernel Compilers & DSLs (Triton, TileLang, CUDA)": {
+    "keywords": [
+      "triton",
+      "tilelang",
+      "thunderkittens",
+      "cutedsl",
+      "tvm",
+      "halide",
+      "autotuning",
+      "kernel generation",
+      "cuda optimization",
+      "warp specialization",
+      "tma",
+      "tensor memory accelerator"
+    ],
+    "items": [
+      {
+        "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+        "summary": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation took hundreds of GPU-hours and still left 12% of the instances unresolved. We present FocusBranch 2, a re-engineered implementation that accelerates every stage of the verification process. (1) For searching nodes, it vectorizes the generator of covering blocks on the GPUs, and uses an Apriori join for building the next level of concrete nodes, which reduces the complexity from quadratic to almost linear. (2) For bounding nodes, it uses two fused kernels that read the coefficients of affine bounds only once, one for $\\ell_0$ concretization and one for ReLU back-substitution. It also adopts existing techniques, namely sparse back-substitution, pruning of stable neurons, and interval bounds. (3) For solving the remaining hard nodes, it splits their input boxes, which considerably reduces the reliance on a mixed-integer programming solver. On the same benchmark and GPU type, FocusBranch 2 verifies all instances that FocusBranch does, 8.2x faster in total running time. Among the 389 instances left unresolved by FocusBranch, FocusBranch 2 verifies 218 and refutes 29.",
+        "url": "http://arxiv.org/abs/2612.49125v1",
+        "date": "2026-12-30",
+        "author": "Renwei Deng",
+        "type": "Paper"
+      },
+      {
+        "title": "Self-Normalized Conditional Independence Testing for Time Series with Conditional Generators",
+        "summary": "Conditional independence testing plays an important role in studying predictive relationships and assessing model assumptions in time series. We propose a nonparametric test that combines conditional generative learning with self-normalization. We construct a residualized kernel process using two conditional mean embeddings estimated from samples drawn from conditional generators. Through temporal sample splitting and a data-dependent projection, we reduce inference on its infinite-dimensional mean to inference on the mean of a scalar process. The resulting self-normalized statistic has a pivotal limiting null distribution without resampling or long-run covariance estimation. We establish the double robustness property of the proposed test under temporal dependence, showing that the test statistic is asymptotically equivalent to its oracle counterpart under the null when both conditional mean embeddings are estimated at polynomial rates and the product of their root mean squared estimation errors is of order $o(n^{-1/2})$. We further characterize its power against Pitman local alternatives. To establish sufficient conditions for the required estimation rates, we develop energy-risk bounds for neural conditional generators under temporal dependence and derive explicit convergence rates in terms of compositional smoothness and mixing coefficients. Simulation studies examine the finite-sample performance of the test in assessing the Markov property, distributional Granger causality, and exogeneity. In real data applications, we assess Markov order in monthly temperature and daily PM$_{2.5}$ series and study predictability between stock index returns and trading volume.",
+        "url": "http://arxiv.org/abs/2612.49051v1",
+        "date": "2026-12-30",
+        "author": "Paizhe Xie",
+        "type": "Paper"
+      },
+      {
+        "title": "Peak heights of arbitrary infection compartments in SIR-type epidemics",
+        "summary": "Planning health care capacities during a transient epidemic requires accurate predictions of the peaks of compartments of infected individuals, such as the number of infectious, symptomatic, or hospitalized individuals. In the SIR model, the simplest mathematical description of such an epidemic, the maximum prevalence is known in closed form and depends on the basic reproduction number only. For similar models with an arbitrary generation time distribution, this solution has been shown to hold for a weighted prevalence, which we refer to as the natural prevalence. This natural prevalence typically cannot be observed directly, however, and the peak of an observable prevalence generally does not follow the known result. Here, we use the fact that any two prevalence definitions are moving averages of the same incidence curve to show that the peak prevalence of any compartment $X$ follows from the peak of the natural prevalence, to leading order, by scaling it with the ratio of the mean sojourn time in $X$ and the mean generation time. A second-order correction that contains the variances of the two averaging kernels and the curvature of the incidence peak is accurate to within a few percent up to large reproduction numbers in simulations of models with gamma-distributed latent and infectious periods. Neither approximation holds for compartments that act on a longer time scale than the incidence peak, such as hospital or intensive care wards, for which we derive a separate closed form for exponentially distributed stays. Our results are restricted to homogeneously mixing populations.",
+        "url": "http://arxiv.org/abs/2612.49035v1",
+        "date": "2026-12-30",
+        "author": "Benjamin F. Maier",
+        "type": "Paper"
+      },
+      {
+        "title": "On the $p$-adic cofiltration of special orthogonal groups",
+        "summary": "Given a non-degenerate ternary quadratic form $q$ over $\\mathbb{Q}$, we show that the denominators of the matrices of the special orthogonal group $\\mathrm{SO}(q,\\mathbb{Q})$ are bounded at a prime $p$ if and only if the corresponding quaternion algebra ramifies at $p$. We give explicit conditions on a diagonal form under which no denominator is divisible by $p$, so that $\\mathrm{SO}(q,\\mathbb{Q})$ can be reduced modulo every power of $p$. The images of these reductions form an inverse system whose limit is the compact group $\\mathrm{SO}(q,\\mathbb{Q}_p)$, in which $\\mathrm{SO}(q,\\mathbb{Q})$ is dense; these results extend to an arbitrary number field. For odd $p$ and every such diagonal form, we determine the orders of all the finite quotients. For the standard form and $p=2$, we study in depth the finite groups obtained by the reductions: we compute their orders, we determine the lower central series, the exponent and the nilpotency class of their Sylow $2$-subgroups. This proves open conjectures on the 2-adic cofiltration of $\\mathrm{SO}_{3}(\\mathbb{Q})$. We carry out the same study for the kernels of the reductions. Finally, we provide a closed form, as $p$-adic series, for the logarithms of some matrices of $\\mathrm{SO}(q,\\mathbb{Q})$ which allows us to approximate them by truncations.",
+        "url": "http://arxiv.org/abs/2612.48935v1",
+        "date": "2026-12-30",
+        "author": "Alessandro Dioguardi Burgio",
+        "type": "Paper"
+      },
+      {
+        "title": "Frobenius deformations of Ramanujan's $\\frac1π$-series",
+        "summary": "We evaluate the zeroth-, second-, and third-order Frobenius deformations of the 36 Ramanujan-type series for $\\frac1π$ tabulated by Cohen and Guillera. We handle the series at Hecke levels 2, 3, and 4 with the Guillera-Rogers method and the Epstein zeta functions. For Hecke level 1, we construct a cubic WZ transfer and identify the resulting period on the branched cover $Y^2=E_4$ with the regulator of a toric $K3$ surface. An integral denominator theorem for the CM specialization, together with tame-kernel bounds and rational interval calculations, settle all eleven cases at Hecke level 1, including the corrected value $a_3=\\frac1{1156}$ for the third-order deformation of the Chudnovsky-Chudnovsky series. We also study higher-order Frobenius deformations via Guillera's WZ identities and cyclotomic multiple zeta values, presenting some conjectures and provable formulae.",
+        "url": "http://arxiv.org/abs/2612.48920v1",
+        "date": "2026-12-30",
+        "author": "Henri Cohen",
+        "type": "Paper"
+      },
+      {
+        "title": "The Frobenius homomorphism for hyper Yangians",
+        "summary": "Let $\\mathfrak g$ be a complex simple Lie algebra of classical type and let $\\Bbbk$ be an algebraically closed field of characteristic $p>3$. We construct a surjective Frobenius homomorphism from the hyper Yangian of $\\mathfrak g$ to the corresponding current hyperalgebra and show that its kernel is the two sided ideal generated by the augmentation ideal of the small Yangian.",
+        "url": "http://arxiv.org/abs/2612.48918v1",
+        "date": "2026-12-30",
+        "author": "Hao Chang",
+        "type": "Paper"
+      },
+      {
+        "title": "Optimistic Multiplicative Weights in Zero-Sum Games: Linear Convergence and Sharp Optimism Thresholds",
+        "summary": "Optimistic Multiplicative Weights Update (OMWU) is a fundamental algorithm for learning in two-player zero-sum games. Prior work established linear last-iterate convergence under uniqueness of the Nash equilibrium (Wei et al., 2021) and asymptotic convergence without uniqueness (Orabona, 2026). Resolving the conjecture of Wei et al. (2021), we establish linear last-iterate convergence without uniqueness for simultaneous OMWU in finite two-player zero-sum matrix games and extend this result to alternating updates under explicit sufficient learning-rate conditions. We show that OMWU converges to a strictly complementary equilibrium in the relative interior of the Nash set, ensuring exponential decay of the probabilities of unused actions.   We characterize exactly how much optimism is necessary for convergence. Let $λ_X,λ_Y\\geq 0$ be the players' prediction strengths, where zero gives ordinary multiplicative weights and one gives standard OMWU. For fixed prediction strengths, convergence in every game with payoffs in $[-1,1]$ from every strictly positive initialization is guaranteed for all sufficiently small positive learning rates if and only if $λ_X+λ_Y>1$ under simultaneous updates or $λ_X+λ_Y>0$ under alternating updates. We give explicit sufficient learning-rate thresholds throughout both regions.   For two-player zero-sum extensive-form games with perfect recall, we establish linear last-iterate convergence without uniqueness for Kernelized OMWU (KOMWU), equivalently formulated as optimistic mirror descent with unit-weight dilated entropy. The matrix-game optimism thresholds and sufficient learning-rate conditions extend to both update orders, independently of game-tree size and depth. Beyond realization plans, we establish linear convergence of behavioral strategies at every information set, including those with vanishing own reach probability.",
+        "url": "http://arxiv.org/abs/2612.48891v1",
+        "date": "2026-12-30",
+        "author": "Michael Sullins",
+        "type": "Paper"
+      },
+      {
+        "title": "Random Batch Method for System with Signal-Dependent Diffusion: Convergence Rate and Solution Behavior",
+        "summary": "We investigate the random batch method for interacting particle systems with nonlocal nonlinear diffusion. The nonlocal diffusion coefficient for each particle is approximated using only particles within the same randomly chosen batch, reducing the cost of evaluating interactions. We establish mean-square estimates for the continuous-time systems and their explicit Euler--Maruyama schemes separately. Under suitable strong convexity conditions, the mean-square error is bounded uniformly in time for both the continuous systems and the Euler schemes. Furthermore, we carry out numerical experiments for signal-dependent Keller--Segel systems using the random batch method, considering a singular Bessel kernel and vanishing background diffusion. The results illustrate the critical-mass phenomenon predicted by the theory on bounded domains.",
+        "url": "http://arxiv.org/abs/2612.48871v1",
+        "date": "2026-12-30",
+        "author": "Jingyuan Hu",
+        "type": "Paper"
+      },
+      {
+        "title": "Difference exceptional covers",
+        "summary": "A morphism of difference schemes over a finite field is difference exceptional if, for infinitely many positive powers of Frobenius, it induces a bijection on difference points over the algebraic closure equipped with that power. Under suitable hypotheses, we prove that this holds precisely when, for some such power, the diagonal is the only geometric irreducible component of the kernel pair fixed by the induced difference operator. We use this criterion to construct families of permutation polynomials from difference exceptional morphisms by specialising the difference operator to powers of Frobenius. We recover two classical families of permutation trinomials and obtain two apparently new families over cubic extensions, a parametrised family of quadrinomials and a family of pentanomials in characteristic five.",
+        "url": "http://arxiv.org/abs/2612.48812v1",
+        "date": "2026-12-30",
+        "author": "Rachael King",
+        "type": "Paper"
+      },
+      {
+        "title": "Gaussian Process Covariances for the Prediction Error of Boosted Trees",
+        "summary": "Gradient-boosted trees do not report how far a prediction may be from the regression function or how errors at different inputs are related. We model the error of a fitted boosted model as a Gaussian process whose mean is the boosted prediction, whose scale comes from held-out residuals after a noise variance is removed, and whose covariance shape is supplied separately. Boosting through fixed trees and then back through them in reverse order is a block symmetric Gauss--Seidel sweep. It is therefore exactly a Gaussian process posterior mean at every input, with explicit prior and posterior covariances. Because CatBoost computes the forward half of this sweep once its splits are chosen, the covariance can be attached to a fitted CatBoost model. For the scale, the cancellation of shared noise known from comparing models by cross-validation, applied to held-out residuals and a noise estimate from trees grown without the response, gives a consistency condition under second moments. In our synthetic, plasmode and real-data experiments, covariances from the fitted CatBoost trees track the error of a single model better than adversarial forest kernels and small ensembles, and about as well as large ensembles at a fraction of the cost. Intervals from a boosting variant built for inference undercover, because its error is mostly bias. No shape captures the systematic part of the error, the noise estimate fails when trees grown without the response cannot represent the regression function, and for intervals on the response a model of the noise variance matters more than the error covariance.",
+        "url": "http://arxiv.org/abs/2612.48777v1",
+        "date": "2026-12-30",
+        "author": "Agus Sudjianto",
+        "type": "Paper"
+      },
+      {
+        "title": "A Uniform Polynomial Kernel for Interval Edge Deletion, Completion, and Editing",
+        "summary": "In Weighted Interval Edge Editing (WIEE), we are given a graph $G$, positive integer costs $x$ and $y$ for deleting and adding an edge, respectively, and a nonnegative integer budget $k$. The task is to transform $G$ into an interval graph by deleting and adding edges at a total cost of at most $k$. WIEE generalizes three classical graph modification problems: Interval Edge Editing (IEE), Interval Edge Deletion (IED), and Interval Edge Completion (IEC), by setting $(x,y)=(1,1)$, $(1,k+1)$, and $(k+1,1)$, respectively. In this paper, we present the first polynomial kernel for WIEE, which is deterministic and has $O(k^{17})$ vertices and $O(k^{23})$ edges. Our result yields the first polynomial kernels for both IEE and IED, thereby resolving two open questions simultaneously. For IEC, it improves the vertex bound of the best known deterministic kernel from $O(k^{36})$ to $O(k^{17})$. Our kernelization exploits the existence of an interval vertex modulator of size at most $k$ in every yes-instance and the consecutive ordering of maximal cliques in interval graphs. The key idea is to bound both the size of each maximal clique and the length of such an ordering.",
+        "url": "http://arxiv.org/abs/2612.48732v1",
+        "date": "2026-12-30",
+        "author": "Zimo Sheng",
+        "type": "Paper"
+      },
+      {
+        "title": "Steerable convolution kernels for a single linear operator: an elementary linear-algebraic account",
+        "summary": "Let a linear operator $A$ act on image patches, and let a family of convolution kernels be applied to a patch. We ask when the vector of kernel responses on the transformed patch is a fixed linear function, with matrix $Λ$, of the responses on the original patch, for every patch. We describe all matrices $Λ$ that can occur for a given $A$, and for each of them the linear space of kernel families that realise it. The admissible $Λ$ are exactly the matrices of restrictions of $A$ to its invariant subspaces; their Jordan structures are characterised by a simple block-counting criterion; every admissible $Λ$ is, up to a change of basis, a direct sum of companion matrices of powers of the irreducible factors of the minimal polynomial of $A$; and for these building blocks the kernel families are given explicitly by Krylov chains. Only elementary linear algebra is used, and $A$ is not assumed to be invertible, diagonalisable, or part of a group. The criterion on Jordan structures is a classical fact about invariant subspaces, and for finite groups of lattice symmetries the resulting kernels coincide with those of steerable CNNs; the purpose of this note is a short self-contained derivation together with worked examples (flips and rotations of $3\\times 3$ patches, their combination, and a hexagonal neighbourhood). The note is an English account of results from the first author's thesis.",
+        "url": "http://arxiv.org/abs/2612.48701v1",
+        "date": "2026-12-30",
+        "author": "Viacheslav Dudar",
+        "type": "Paper"
+      },
+      {
+        "title": "Microlocal analysis of the divergent beam transform",
+        "summary": "The principal object of this study is the divergent beam transform in the plane that maps a function to a two-parameter family of its integrals along closed rays (half-lines). Each ray originates at a point in the plane, and it extends in a direction determined by this point of origin. We analyze the microlocal properties of this transform. In particular, we establish an inclusion relating the wave front set of the transform data to that of the underlying image function. We further show that the wave front set of the Schwartz kernel is contained in the union of two Lagrangian submanifolds of $T^{*}\\mathbb{R}^2\\times T^{*}\\mathbb{R}^2$ and that the kernel belongs to an $I^{p,l}$ class of paired Lagrangian distributions. Using our microlocal results, we discuss the Sobolev mapping properties of the transform. Numerical simulations are presented to illustrate and validate the theoretical results. In addition, we discuss the implications of our analysis for V-line transforms arising in certain imaging applications.",
+        "url": "http://arxiv.org/abs/2612.48542v1",
+        "date": "2026-12-30",
+        "author": "Gaik Ambartsoumian",
+        "type": "Paper"
+      },
+      {
+        "title": "An Arithmetic Chevalley--Weil Theorem and Kida Formulas for Higher Algebraic $K$-Groups",
+        "summary": "Let $p>2$ be an odd prime, $q\\ge2$ an integer, and $E/F$ a finite Galois $p$-extension of number fields in the rank-zero regime governed by the standard parity condition $(\\mathbf P_q)$ (totally real fields with $q$ even, or CM fields with either parity of $q$). Assuming $μ\\big(K_{2q-2}(F_\\infty)^{\\varepsilon_q}\\big)=0$, we establish an arithmetic analogue of the Chevalley--Weil theorem in the representation ring $R_{\\mathbb Q_p}(G)$ of $G=\\Gal(E_\\infty/F_\\infty)$ for both the $p$-primary higher even algebraic $K$-groups $K_{2q-2}(\\mathcal O_{E_n})\\{p\\}^{\\varepsilon_q}$ and the étale wild kernels $WK_{2q-2}^{\\et}(E_n)^{\\varepsilon_q}$. Viewing the $p$-extension along the cyclotomic $\\mathbb Z_p$-tower as an arithmetic analogue of a branched Galois covering of curves, we replace the sheaf of differentials by the relative differential module $Ω_{\\mathcal G/Q}$ and its second fundamental sequence. Coupling this sequence with the Kummer bridge and arithmetic localization sequences produces a single commutative diagram whose snake-lemma analysis yields the Chevalley--Weil representation formula, the numerical Kida formulas for arbitrary finite $p$-groups, and uniform finite-layer control.",
+        "url": "http://arxiv.org/abs/2612.48534v1",
+        "date": "2026-12-30",
+        "author": "Haoyu Ran",
+        "type": "Paper"
+      },
+      {
+        "title": "Compositional Semantics and Verified Compilation for Finite-Buffer Dynamic Dataflow Hardware",
+        "summary": "Accelerators from dynamically scheduled high-level synthesis (HLS) and dataflow arrays execute control- and memory-intensive code efficiently by firing processing elements (PEs) asynchronously. Compiling C to such hardware uses multi-pass graph rewrites, where any pass bug risks wrong results, memory races, or deadlocks. Modular verification needs isolated subcircuit semantics, yet finite-FIFO back-pressure, stateful control gates, and banked memory tie subcircuits to external buffers and firing orders. Operational proofs thus lack local substitution, Kahn streams assume unbounded queues, and putting concurrency in one denotation re-couples subcircuits globally. Since dataflow hardware runs each kernel from empty buffers to a clean reset, we evaluate behavior along a structured serial schedule and lift to asynchronous firing orders separately. At FIFO capacity two or more, our semantics drops queues and PE states with exact bidirectional adequacy to finite-FIFO serial runs, modeling subcircuits as partial functions on boundary ports and memory for local substitution. Under clean reset, finite capacity excludes cyclic loop dependencies, so any connected, normally wired unscheduled graph admits a covering schedule if and only if it avoids three local controller anomalies. In Rocq 9.1 without admitted proofs or custom axioms, we verify a four-pass C compiler: port-renaming transport and computed-address logs verify multi-bank lowering, copy elimination, and constant folding, and trace projection verifies dead-PE pruning. Terminating runs accessing their declared banks finish without deadlock or races, preserving memory and outputs across all asynchronous firing orders. On 13 C kernels across FPGA synthesis and a dataflow simulator, our passes cut lowered PEs by 49.3% and average within 4% of an unverified LLVM compiler's LUT area.",
+        "url": "http://arxiv.org/abs/2612.48525v1",
+        "date": "2026-12-30",
+        "author": "Yi Huang",
+        "type": "Paper"
+      },
+      {
+        "title": "Difference-based estimation and inference for the long-run variance function",
+        "summary": "The long-run variance function plays a central role in inference for locally stationary time series with an unknown trend. We propose a class of difference-based locally smoothed estimators. The proposed estimator is consistent under a broad class of nonstationary time series and mean functions. We derive a closed-form expression for their asymptotic mean integrated squared error (MISE), yielding jointly optimal bandwidths for lag truncation and local smoothing. These optimal bandwidths, however, complicate direct inference on the long-run variance function as the bias can be of the same order as the standard error. Motivated by our bias expansion, we develop a class of doubly converging kernel estimators whose leading bias is a known multiple of the long-run variance function. This multiplicative structure yields asymptotically MISE-optimal bandwidths free of unknown parameters. A maximum-deviation result, combined with a simple rescaling, yields simultaneous confidence bands for the long-run variance function itself while retaining the optimal bandwidths. We further introduce the anchored risk contrast for selecting the differencing order. Using the expectation of the first-order difference-based estimator as a common target, it captures the trade-off between asymptotic efficiency and robustness to mean variation. We establish the consistency of the selector.",
+        "url": "http://arxiv.org/abs/2612.48510v1",
+        "date": "2026-12-30",
+        "author": "Yi Ho Ngan",
+        "type": "Paper"
+      },
+      {
+        "title": "The axial-vector Ward--Takahashi identity from the $n$PI effective action: quarks, the massless pion, and chromomagnetic mass generation",
+        "summary": "Beyond Rainbow-Ladder, the quark gap equation and meson Bethe-Salpeter kernel must remain mutually consistent. We show this follows automatically from complete differentiation of the $n$-particle irreducible ($n$PI) effective action. Because its vertices are internal variational variables rather than external Green's functions, the consistent kernel is the total derivative of the quark self-energy along the stationary manifold: ladder exchange plus the implicit response of the internal quark-gluon vertex. We prove this preserves the flavour non-singlet axial-vector Ward-Takahashi identity at any $n$PI truncation, loop order, total momentum, and quark mass. Because pure-glue response decouples in the flavour non-singlet channel (and everywhere when quenched), the identity holds for any gluon propagator, three-gluon vertex, or coupling. In quenched QCD, we solve the quark propagator and full transverse quark-gluon vertex of the four-loop 3PI action (omitting the negligible $K_{3,3}$ topology) for three inputs: the lattice-matched four-loop 3PI gauge sector of a companion paper, the same sector plus a one-parameter four-gluon vertex model as a proxy for missing attraction, and lattice propagators for comparison. Without the model, no matter-sector parameter enters, yielding $M(0) = 183$ MeV (3PI) and $184$ MeV (lattice) with $f_π\\approx 68$ and $67$ MeV; tuning the model to $f_π= 90$ MeV gives $M(0) = 344$ MeV. At least three quarters of $M(0)$ arise from chirally odd chromomagnetic vertex structures, generating an emergent anomalous chromomagnetic moment. The ladder term alone yields a pion Bethe-Salpeter eigenvalue of only $0.24$-$0.29$; the vertex response supplies the remaining $0.71$-$0.76$ to reach unity within $10^{-6}$ (a massless chiral pion within $1$ MeV).",
+        "url": "http://arxiv.org/abs/2612.48456v1",
+        "date": "2026-12-30",
+        "author": "Walter Heupel",
+        "type": "Paper"
+      },
+      {
+        "title": "Finite-Data Exactness of JetEDMD",
+        "summary": "Data-driven estimation of the Koopman operator is usually justified in the limit of infinitely many data. From finitely many data, Extended Dynamic Mode Decomposition (EDMD) recovers the matrix representing the operator on a finite-dimensional space of observables exactly if this space is invariant, a condition rarely satisfied by nonlinear systems. We prove that Jet Extended Dynamic Mode Decomposition (JetEDMD), a generalization of EDMD based on jets in a reproducing kernel Hilbert space, is exact under a weaker condition: the Koopman generator only needs to map the space into a larger finite-dimensional one. For suitable kernels, including the Gaussian and exponential kernels, every polynomial vector field with an equilibrium satisfies this condition, and finitely many samples in general position suffice for exact estimation. This class contains genuinely nonlinear systems, such as multistable systems and systems with a limit cycle. The estimated matrix then provides the exact Taylor coefficients of analytic Koopman eigenfunctions at the equilibrium up to a finite order. Combining these local coefficients with Padé approximation, we recover limit cycles as singularities of the eigenfunctions, exactly for the Hopf normal form and approximately for the van der Pol oscillator.",
+        "url": "http://arxiv.org/abs/2612.48444v1",
+        "date": "2026-12-30",
+        "author": "Taiki Yamada",
+        "type": "Paper"
+      }
+    ]
+  },
+  "Pre-training & Distributed Infrastructure": {
+    "keywords": [
+      "pre-training",
+      "pretraining",
+      "foundation model",
+      "megatron",
+      "deepspeed",
+      "fsdp",
+      "tensor parallel",
+      "pipeline parallel",
+      "sequence parallel",
+      "3d parallelism",
+      "context parallelism",
+      "data parallel",
+      "cluster scheduling",
+      "collective communication",
+      "nccl"
+    ],
+    "items": [
+      {
+        "title": "Dutch ModernBERT: Pretraining, Design Ablations, and Text-and-Data-Mining Opt-Out Filtering",
+        "summary": "We present dmbert, four 1,024-token Dutch ModernBERT encoders (230M and 317M parameters) pretrained from scratch in JAX/Flax for ~162B tokens on either Dutch CulturaX or an opt-out-filtered Dutch FineWeb-2 subset that excludes domains with machine-readable text-and-data-mining (TDM) reservations and redacts personal-data patterns. Pre-registered 230M ablations show that a minimal recipe---15% single-token masking, a two-pass warmup-stable-decay schedule, and float32 attention logits with a $10^{-4}$ masked-token z-loss for bfloat16 stability---matches or outperforms more complex span-denoiser mixtures, multi-head denoisers, low-masking cooldowns, instruction-masked decay phases, and corpus rehydration on downstream fine-tuning. At 230M parameters, training on opt-out-filtered FineWeb-2 rather than CulturaX lowers NLI, QA, and NER scores by 1.7--3.0 points (roughly half from corpus choice and half from opt-out filtering); scaling on the exact same filtered corpus to 317M recovers nearly the entire gap, yielding an openly accessible Dutch encoder with no measurable training-document memorization.",
+        "url": "http://arxiv.org/abs/2612.48583v1",
+        "date": "2026-12-30",
+        "author": "Yeb Havinga",
+        "type": "Paper"
+      }
+    ]
+  },
+  "Post-training, Alignment & RL": {
+    "keywords": [
+      "post-training",
+      "post training",
+      "rlhf",
+      "dpo",
+      "ppo",
+      "grpo",
+      "reinforcement learning from human feedback",
+      "instruction tuning",
+      "sft",
+      "preference optimization",
+      "reasoning models",
+      "distillation",
+      "lora",
+      "qlora"
+    ],
+    "items": [
+      {
+        "title": "Reprise: Adapting Post-Trained Reasoning Language Models for Looping",
+        "summary": "Looping offers a parameter-efficient approach for scaling language models. Through repeatedly applying a range of layers in latent space, the computational depth of the model can be expanded without increasing the model size. However, prior work primarily focuses on either training looped language models from scratch or adapting pre-trained base models. Training from scratch requires enormous computational resources, while adapting base models fails to meet the performance of post-trained models. Instead, we present Reprise, a novel approach to convert existing language models into looped models. To the best of our knowledge, this is the first approach to adapt existing post-trained reasoning language models into looped models that outperform them on challenging reasoning tasks. Reprise comprises (1) Loop Residual Injection, an architectural mechanism to enable looping within existing models, and (2) Initial-policy Distillation, a training method to adapt models via distillation on their own reasoning traces. Across a diverse suite of reasoning benchmarks, our approach improves average accuracy by 10.5 points over Qwen3-0.6B and 5.0 points over Qwen3-1.7B.",
+        "url": "http://arxiv.org/abs/2612.48999v1",
+        "date": "2026-12-30",
+        "author": "Miles Williams",
+        "type": "Paper"
+      }
+    ]
+  }
+}
